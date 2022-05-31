@@ -27,6 +27,9 @@ Property | Required | Description | Default
 `AnimalDoorOpenSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is opened. Disabled by default. | `N/A`
 `AnimalDoorCloseSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is closed. Disabled by default. | `N/A`
 `TunnelDoors` | `false` | A list of points which, if walked on, will warp the player into the building interior. Masured in tiles relative to the top-left corner tile. | `N/A`
+`IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Interior-Maps) | `N/A`
+`IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Interior-Map-Type) | `N/A`
+`MaxOccupants` | `false` |  The maximum number of animals who can live in this building. | `20`
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
@@ -34,7 +37,6 @@ Property | Required | Description | Default
 2. <a name="optionallyRequired"> Only required if the `building.png` contains more sprites than the building's base sprite (i.e. it contains any animations or overlays). Otherwise `SourceRect` will default to the total size of `building.png`.
 
 
-&nbsp;
 ## Properties Not Backported
 These building properties **are not** backported from the upcoming Stardew Valley v1.6 update, due to limitations:
-* `NonInstancedIndoorLocation` (use `IndoorMap` and `IndoorMapType` instead)
+* NonInstancedIndoorLocation (use `IndoorMap` and `IndoorMapType` instead)
