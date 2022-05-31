@@ -12,7 +12,7 @@
   * [Overview][building_overview]
 #### Detailed Pages
   * [Collision Map][collision_map]
-  * [Draws Layer][draws_layer]
+  * [Draw Layer][draw_layer]
   * [Skins][skins]
   * [Item Conversions][item_conversions]
 
@@ -36,7 +36,7 @@
 
 [building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties
 [collision_map]: https://github.com/Floogen/SolidFoundations/wiki/CollisionMap-Property
-[draws_layer]: https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property
+[draw_layer]: https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property
 [skins]: https://github.com/Floogen/SolidFoundations/wiki/Skins-Properties
 [item_conversions]: https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property
 
