@@ -12,7 +12,7 @@ Property | Required | Description | Default
 `SeasonOffset` | `false` |  A pixel offset to apply each season. This is applied to the SourceRect position by multiplying the offset by 0 (spring), 1 (summer), 2 (fall), or 3 (winter). Default 0, so all seasons use the same source rect.  | `0, 0`
 `DrawOffset` | `false` | A pixel offset applied to the building sprite's placement in the world. | `0`
 `SortTileOffset` | `false` |  The Y tile offset applied when figuring out render layering (e.g. a value of 2.5 will treat the building as if it was 2.5 tiles further up the screen for the purposes of layering). | `0`
-`CollisionMap` | `false` |  An ASCII text block which indicates which of the building's tiles the players can walk onto, where each character can be `X` (blocked) or `O` (passable).<br/>[See this page for more details.](https://github.com/Floogen/SolidFoundations/wiki/CollisionMap-Property) | `All tiles blocked`
+`CollisionMap` | `false` |  An ASCII text block which indicates which of the building's tiles the players can walk onto, where each character can be `X` (blocked) or `O` (passable).<br/>[See this page for more details.](https://github.com/Floogen/SolidFoundations/wiki/CollisionMap-Property) | All tiles blocked
 
 
 1. <a name="optionallyRequired"> Only required if the `building.png` contains more sprites than the building's base sprite (i.e. it contains any animations or overlays). Otherwise `SourceRect` will default to the total size of `building.png`.
