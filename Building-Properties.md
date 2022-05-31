@@ -19,7 +19,7 @@ Property | Required | Description | Default
 `BuildDays` <sup>[1](#backported)</sup> | `false` | The days required to construct the building. If using 0, the building will be built immediately. | `0`
 `BuildCost` <sup>[1](#backported)</sup> | `false` | The gold required to construct the building. | `0`
 `BuildMaterials` <sup>[1](#backported)</sup> | `false` | The materials required to construct the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials) | `N/A`
-`BuildingToUpgrade` <sup>[1](#backported)</sup> | `false` | The ID of the building for which this is an upgrade, or omit to allow constructing it as a new building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Building-To-Upgrade) | `N/A`
+`BuildingToUpgrade` <sup>[1](#backported)</sup> | `false` | The ID of the building for which this is an upgrade, or omit to allow constructing it as a new building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildingToUpgrade) | `N/A`
 `HumanDoor` <sup>[1](#backported)</sup> | `false` | The position of the door that can be clicked to warp into the building interior. Measured in tiles relative to the top-left corner tile. | `N/A`
 `AnimalDoor` <sup>[1](#backported)</sup> | `false` | The position and size of the door that animals use to enter/exit the building, if the building interior is an animal location, specified in the form "x y width height". Masured in tiles relative to the top-left corner tile. | `N/A`
 `AnimalDoorOpenDuration` <sup>[1](#backported)</sup> | `false` | The duration of the open animation for the animal door, measured in milliseconds. If omitted, the door switches to the open state instantly.  | `N/A`
@@ -67,5 +67,9 @@ These building properties **are not** backported from the upcoming Stardew Valle
 
 
 ## BuildMaterials
+...
+
+
+## BuildingToUpgrade
 ...
 
