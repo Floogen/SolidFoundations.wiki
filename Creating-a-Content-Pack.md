@@ -49,3 +49,50 @@ If this is your first time creating a content pack, it may be useful to read the
 The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[SF] Example Pack`.
 
 After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/manifest.json) as a reference.
+
+For example:
+```
+[SF] Example Pack
+└──  manifest.json
+```
+<br/><br/>
+It is important to note that the `manifest.json` file must contain the following for it to be a content pack by Solid Foundations:
+```json
+"ContentPackFor": {
+    "UniqueID": "PeacefulEnd.SolidFoundations",
+    "MinimumVersion": "USE.LATEST.VERSION"
+}
+```
+
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/SolidFoundations.csproj#L3).
+
+&nbsp;
+# Creating Buildings
+
+### The folder structure
+You will first need to create a `Buildings` folder underneath your main content pack folder.
+
+After creating the `Buildings` folder you'll want to create a sub-folder **for every building** you want to add, like so:
+```
+.
+└── Buildings
+    ├── Camping Tent
+    │
+    ├── Forge
+    │
+    └── Warp Pad
+```
+
+You can also have sub-folders under the `Buildings` folder for organizing, like so:
+```
+.
+└── Buildings
+    ├── Standard Buildings
+    │   ├── Camping Tent
+    │   └── Warp Pad
+    │
+    └── Buildings That Make Stuff
+        └── Forge
+```
+
+&nbsp;
