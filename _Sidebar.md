@@ -1,6 +1,6 @@
 # Overview
 * [Creating a Content Pack][content_pack]
-  * [File Structure][pack_file_structure]
+  * [Pack Structure][pack_file_structure]
   * [Basic Example][basic_example]
   * [Animated Example][animated_example]
   * [Multiple Skins Example][skins_example]
