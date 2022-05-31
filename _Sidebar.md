@@ -7,13 +7,13 @@
   * [Factory Example][factory_example]
 * [Content Patcher Integration][content_patcher]
 
-# Building Properties Overview
-  * [All Properties][building_overview]
+# Properties
   * [Collision Map][collision_map]
   * [Skins][skins]
   * [Item Conversions][item_conversions]
 
 # Resources
+  * [Building Properties][building_overview]
   * [Solid Foundations API][api]
   * [Forward Compatibility][forward_compatibility]
   * [Framework Limitations][framework_limitations]
