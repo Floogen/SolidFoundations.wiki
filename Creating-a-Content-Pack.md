@@ -330,6 +330,155 @@ The corresponding sprites for the given skins.
 
 
 ***
+
+
+### Factory JSON example
+This `building.json` is a "factory" (i.e. a building that produces items via the `ItemConversions` property, like the [Mill](https://stardewvalleywiki.com/Mill)), which produces 1 to 5 [Iron Bars](https://stardewvalleywiki.com/Iron_Bar) for every piece of [Iron Ore](https://stardewvalleywiki.com/Iron_Ore) inputted.
+
+The `ItemConversions` in this instance converts up to 10 pieces of Iron Ore every 20 in-game minutes (e.g. from 6:00 AM to 6:20 AM it will process a max of 10 Iron Ores). Since it also utilizes the `RefreshMaxDailyConversions` property, this "factory" will continue to process Iron Ores every 20 in-game minutes, so long as it has the ore within its `SourceChest`.
+
+```jsonc
+{
+  "Name": "Forge",
+  "Description": "...",
+  "DrawShadow": false,
+
+  "SourceRect": "0 0 160 160",
+  "Size": {
+    "X": 10,
+    "Y": 10
+  },
+  "CollisionMap": "XXXXXXXXXX\nXXXXXXXXXX\nXXXXXXXXXX\nXXXXXXXXXX\nXXXXOOXXXX\nXXOOOOOOXX\nXXXOOOOXXX\nXXXXOOXXXX\nXXXXOOXXXX\nXXXXOOXXXX",
+  "DrawLayers": [
+    {
+      "SourceRect": "0 160 160 160",
+      "DrawPosition": {
+        "X": 0,
+        "Y": 0
+      },
+      "DrawInBackground": true,
+      "SortTileOffset": 0,
+      "FrameCount": 10,
+      "FramesPerRow": 1,
+      "FrameDuration": 150
+    },
+    {
+      "SourceRect": "160 0 32 16",
+      "DrawPosition": {
+        "X": 64,
+        "Y": 32
+      },
+      "DrawInBackground": false,
+      "SortTileOffset": 10,
+      "FrameCount": 4,
+      "FramesPerRow": 1,
+      "FrameDuration": 100
+    },
+    {
+      "SourceRect": "160 64 32 16",
+      "DrawPosition": {
+        "X": 64,
+        "Y": 48
+      },
+      "DrawInBackground": false,
+      "SortTileOffset": 10,
+      "FramesPerRow": 1,
+      "Sequences": [
+        {
+          "Frame": 0,
+          "Duration": 250
+        },
+        {
+          "Frame": 1,
+          "Duration": 500
+        },
+        {
+          "Frame": 0,
+          "Duration": 250
+        },
+        {
+          "Frame": 2,
+          "Duration": 250
+        }
+      ],
+      "OnlyDrawIfChestHasContents":  "Input"
+    }
+  ],
+  "SortTileOffset": 10,
+
+  "ActionTiles": [
+    {
+      "Tile": {
+        "X": 4,
+        "Y": 3
+      },
+      "Action": "BuildingChest Input"
+    },
+    {
+      "Tile": {
+        "X": 5,
+        "Y": 3
+      },
+      "Action": "BuildingChest Output"
+    }
+  ],
+  "Chests": [
+    {
+      "Name": "Input",
+      "Type": "Load",
+      "Sound": "Ship",
+      "InvalidItemMessage": "The forge can't process this.",
+      "InvalidCountMessage": "You don't have the minimum required amount for this to be processed.",
+      "ChestFullMessage": "The forge is full.",
+      "DisplayTile": "-1, -1",
+      "DisplayHeight": 0.0
+    },
+    {
+      "Name": "Output",
+      "Type": "Collect",
+      "Sound": null,
+      "InvalidItemMessage": null,
+      "InvalidCountMessage": null,
+      "ChestFullMessage": null,
+      "DisplayTile": "4.4, 3.5",
+      "DisplayHeight": 1.5
+    }
+  ],
+  "ItemConversions": [
+    {
+      "RequiredTags": [
+        "id_o_380"
+      ],
+      "RequiredCount": 1,
+      "MaxDailyConversions": 10,
+      "MinutesPerConversion": 20,
+      "RefreshMaxDailyConversions": true,
+      "SourceChest": "Input",
+      "DestinationChest": "Output",
+      "ProducedItems": [
+        {
+          "ItemID": "335",
+          "MinCount": 1,
+          "MaxCount": 5,
+          "Chance": 1.0,
+          "Condition": null
+        }
+      ]
+    }
+  ]
+}
+```
+
+See the [ItemConversions Property]() page for more details.
+
+### Basic building example
+The corresponding `building.png`
+
+![](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Forge/building.png)
+
+
+***
+
 # Next Step
 If you're looking for examples, see the [example pack](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings).
 
