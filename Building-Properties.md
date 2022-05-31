@@ -55,6 +55,11 @@ Property | Required | Description | Default
 3. <a name="extendedFeature"> This backported property contains features that are extended by Solid Foundations.
 
 
-## Properties Not Backported
+### Properties Not Backported
 These building properties **are not** backported from the upcoming Stardew Valley v1.6 update, due to limitations:
 * NonInstancedIndoorLocation (use `IndoorMap` and `IndoorMapType` instead)
+
+*** 
+
+### AdditionalPlacementTiles
+...
