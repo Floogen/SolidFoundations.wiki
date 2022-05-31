@@ -179,6 +179,65 @@ See the [example pack](https://github.com/Floogen/SolidFoundations/blob/developm
 
 ***
 
+### Interior JSON example
+This is a simple `building.json`, which utilizes the `IndoorMap` property to warp the player into the "StripedTent" map.
+
+```jsonc
+{
+  "Name": "Striped Tent",
+  "Description": "A striped tent. Can be used to store things.",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 6,
+    "Y": 3
+  },
+  "CollisionMap": "XXXXXX\nXXOOXX\nXXOOXX",
+
+  "IndoorMap": "StripedTent",
+  "TunnelDoors": [
+    {
+      "X": 2,
+      "Y": 2
+    },
+    {
+      "X": 3,
+      "Y": 2
+    }
+  ],
+
+  "BuildCost": 2000,
+  "BuildMaterials": [
+    {
+      "ItemID": 428,
+      "Amount": 25
+    },
+    {
+      "ItemID": 388,
+      "Amount": 25
+    }
+  ]
+}
+```
+
+The `IndoorMap` property can accept vanilla maps (such as "Barn3"), maps loaded via Content Patcher or maps listed under the `Interiors` folder.
+
+
+Example folder structure utilizing the `Interiors` folder:
+```
+[SF] Example Pack
+├── manifest.json
+│
+├── Buildings
+│   └── Striped Tent
+│       ├── building.json
+│       └── building.png
+└── Interiors
+    └── StripedTent.tmx
+```
+
+***
+
 
 ### Animated JSON example
 This is an animated `building.json`, which only plays when the current location has sunny weather.
