@@ -225,11 +225,11 @@ This is an animated `building.json`, which only plays when the current location 
 }
 ```
 
-You can see `DrawLayers` was given, which handles the overlays (animated or static) for the building. It requires the `SourceRect` and `DrawPosition` to be given, the former determining the dimensions to extract from `building.png` and the latter setting the location of the overlay.
+You can see `DrawLayers` was given, which handles the overlays (animated or static) for the building.
 
 For more details on overlaying static or animated layers, see the [DrawLayers Property](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property) page.
 
-You'll notice that the example is using the `Condition` property under `DrawLayers`, with the value of `"WEATHER Here sunny"`. This forces the animation to only play when the current location's weather is sunny.
+The example is using the `Condition` property under `DrawLayers`, with the value of `"WEATHER Here sunny"`. This forces the animation to only play when the current location's weather is sunny.
 
 For more details on conditions, see the [Condition Property](https://github.com/Floogen/SolidFoundations/wiki/Condition-Property) page.
 
