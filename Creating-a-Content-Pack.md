@@ -165,7 +165,7 @@ This is a simple `building.json`, which adds a static (non-animated) building th
 
 The `Size` property determines the "physical" size of the building for collision and placement. This size can be smaller or larger (in tiles) than the actual `building.png`, which can be seen in the above example with the `Size.Y` value being shorter (by 4 tiles) to allow characters to move behind the building.
 
-The optional `CollisionMap` property is used to determine which tiles within the building that the farmer can walk through. `X` values prevent movement, while `O` values allow for movement. See the [CollisionMap Property]() page for more details.
+The optional `CollisionMap` property is used to determine which tiles within the building that the farmer can walk through. `X` values prevent movement, while `O` values allow for movement. See the [CollisionMap Property](https://github.com/Floogen/SolidFoundations/wiki/CollisionMap-Property) page for more details.
 
 ### Basic building example
 The corresponding `building.png`
@@ -414,7 +414,7 @@ This `building.json` is a "factory" (i.e. a building that produces items via the
 
 The `ItemConversions` in this instance converts up to 10 pieces of Iron Ore every 20 in-game minutes (e.g. from 6:00 AM to 6:20 AM it will process a max of 10 Iron Ores). Since it also utilizes the `RefreshMaxDailyConversions` property, this "factory" will continue to process Iron Ores every 20 in-game minutes, so long as it has the ore within its `SourceChest`.
 
-See the [ItemConversions Property]() page for more details.
+See the [ItemConversions Property](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) page for more details.
 
 ***
 
