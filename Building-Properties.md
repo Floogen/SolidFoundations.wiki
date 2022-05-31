@@ -32,7 +32,11 @@ Property | Required | Description | Default
 `MaxOccupants` | `false` |  The maximum number of animals who can live in this building. | `20`
 `ValidOccupantTypes` <sup>[1](#backported)</sup> | `false` | A list of building IDs whose animals to allow in this building too (e.g. [ "Barn", "Coop" ] will allow barn and coop animals). | `N/A`
 `AllowAnimalPregnancy` <sup>[1](#backported)</sup> | `false` | Determines if animals can get pregnant and produce offspring in this building. | `false`
-`IndoorItemMoves` <sup>[1](#backported)</sup> | `false` | When this building is built as upgrade, items will be moved according to the given values.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves-Property) | `N/A`
+`IndoorItemMoves` <sup>[1](#backported)</sup> | `false` | When this building is built as upgrade, interior items will be moved according to the given values.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves-Property) | `N/A`
+`IndoorItems` <sup>[1](#backported)</sup> | `false` | A list of items to place (in the building's interior) when construction or upgrading.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItems-Property) | `N/A`
+`AddMailOnBuild` <sup>[1](#backported)</sup> | `false` | A list of [letter IDs](https://stardewvalleywiki.com/Modding:Mail_data) to send to all players when the building is constructed for the first time. | `N/A`
+`Metadata` <sup>[1](#backported)</sup> | `false` | A list of custom properties applied to the building on construction, which can optionally be overridden per-skin in the Skins field. | `N/A`
+`ModData` <sup>[1](#backported)</sup> | `false` | A dictionary of string to string values, which are attached when the building is constructed. | `N/A`
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
