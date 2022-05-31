@@ -11,7 +11,7 @@
   * [Forward Compatibility][forward_compatibility]
   * [Framework Limitations][framework_limitations]
 <br/><br/>
-* SMAPI
+# SMAPI Commands
   * [Reloading Content Packs][smapi_reload]
 
 
