@@ -60,6 +60,7 @@ These building properties **are not** backported from the upcoming Stardew Valle
 * NonInstancedIndoorLocation (use `IndoorMap` and `IndoorMapType` instead)
 
 *** 
+# Property Details
 
 ### AdditionalPlacementTiles
 ...
