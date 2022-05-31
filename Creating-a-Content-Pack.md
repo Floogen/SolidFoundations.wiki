@@ -471,12 +471,6 @@ The `ItemConversions` in this instance converts up to 10 pieces of Iron Ore ever
 
 See the [ItemConversions Property]() page for more details.
 
-### Basic building example
-The corresponding `building.png`
-
-![](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Forge/building.png)
-
-
 ***
 
 # Next Step
