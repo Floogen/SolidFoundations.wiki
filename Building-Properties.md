@@ -32,3 +32,8 @@ Property | Required | Description | Default
 
     a. Backported custom building features can be read about on the [official Stardew Valley wiki](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_buildings).
 2. <a name="optionallyRequired"> Only required if the `building.png` contains more sprites than the building's base sprite (i.e. it contains any animations or overlays). Otherwise `SourceRect` will default to the total size of `building.png`.
+
+
+## Properties Not Backported
+These building properties **are not** backported from the upcoming Stardew Valley v1.6 update, due to limitations:
+* NonInstancedIndoorLocation (use `IndoorMap` and `IndoorMapType` instead)
