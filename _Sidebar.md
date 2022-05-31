@@ -11,16 +11,16 @@
 
 # Building Properties
   * [Overview][building_overview]
+    * [ActionTiles][action_tiles]
     * [AdditionalPlacementTiles][additional_placement_tiles]
     * [BuildMaterials][build_materials]
     * [BuildingToUpgrade][building_to_upgrade]
+    * [EventTiles][event_tiles]
+    * [IndoorItems][indoor_items]
+    * [IndoorItemMoves][indoor_item_moves]
     * [IndoorMap][indoor_map]
     * [IndoorMapType][indoor_map_type]
-    * [IndoorItemMoves][indoor_item_moves]
-    * [IndoorItems][indoor_items]
-    * [ActionTiles][action_tiles]
     * [TileProperties][tile_properties]
-    * [EventTiles][event_tiles]
 #### Detailed Pages
   * [Collision Map][collision_map]
   * [Draw Layer][draw_layer]
