@@ -61,6 +61,45 @@ These building properties **are not** backported from the upcoming Stardew Valle
 
 # Property Details
 
+### ActionTiles
+A list of clickable tiles that utilize the vanilla `Action` map tile properties and Solid Framework's [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).
+
+Each tile under `ActionTiles` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Tile` | `true` | The tile location, starting from the top-left of the building. | `0, 0`
+`Action` | `false` | The vanilla map tile [Action](https://stardewvalleywiki.com/Modding:Maps#Tile_properties). | `N/A`
+`SpecialAction` | `false` | See [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions). | `N/A`
+
+Example usage of `ActionTiles`, utilizing the vanilla `Dialogue` `Action`:
+```jsonc
+{
+  "Name": "Action Tiles Example",
+  "Description": "...",
+  "Size": {
+    "X": 3,
+    "Y": 3
+  },
+
+  "ActionTiles": [
+    {
+      "Tile": {
+        "X": 0,
+        "Y": 0
+      },
+      "Action": "Dialogue Hello world!"
+    },
+    {
+      "Tile": {
+        "X": 0,
+        "Y": 1
+      },
+      "Action": "Dialogue Test 123 test 123"
+    }
+  ]
+}
+```
+
 ### AdditionalPlacementTiles
 A list of tiles that will be treated as part of the building when being placed. The farmhouse, for example, uses this to make sure the stairs are clear.
 
@@ -105,46 +144,6 @@ Example usage:
     {
       "X": 3,
       "Y": 2
-    }
-  ]
-}
-```
-
-
-### ActionTiles
-A list of clickable tiles that utilize the vanilla `Action` map tile properties and Solid Framework's [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).
-
-Each tile under `ActionTiles` has the following properties:
-Property | Required | Description | Default
------------- | ------------- | ------------- | -------------
-`Tile` | `true` | The tile location, starting from the top-left of the building. | `0, 0`
-`Action` | `false` | The vanilla map tile [Action](https://stardewvalleywiki.com/Modding:Maps#Tile_properties). | `N/A`
-`SpecialAction` | `false` | See [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions). | `N/A`
-
-Example usage of `ActionTiles`, utilizing the vanilla `Dialogue` `Action`:
-```jsonc
-{
-  "Name": "Action Tiles Example",
-  "Description": "...",
-  "Size": {
-    "X": 3,
-    "Y": 3
-  },
-
-  "ActionTiles": [
-    {
-      "Tile": {
-        "X": 0,
-        "Y": 0
-      },
-      "Action": "Dialogue Hello world!"
-    },
-    {
-      "Tile": {
-        "X": 0,
-        "Y": 1
-      },
-      "Action": "Dialogue Test 123 test 123"
     }
   ]
 }
