@@ -238,7 +238,98 @@ The corresponding `building.png`
 
 ![](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Balloon/building.png)
 
+***
 
+### Skins JSON example
+This is an example `building.json`, which utilizes the `Skins` property to allow for different appearance options when purchasing your building via Robin.
+
+```jsonc
+{
+  "Name": "Camping Tent",
+  "Description": "A camping tent.",
+  "DrawShadow": false,
+  "UpgradeSignTile": "1, 3",
+  "UpgradeSignHeight": 24.0,
+
+  "Skins": [
+    {
+      "ID": "Stardrop",
+      "Name": "Stardrop Camping Tent",
+      "Description": "First skin.",
+      "Texture": "skin_1"
+    },
+    {
+      "ID": "Leather",
+      "Name": "Leather Camping Tent",
+      "Description": "...",
+      "Texture": "skin_2"
+    },
+    {
+      "ID": "Monster",
+      "Name": "Monster Leather Camping Tent",
+      "Description": "...",
+      "Texture": "skin_3"
+    }
+  ],
+
+  "Size": {
+    "X": 3,
+    "Y": 4
+  },
+  "CollisionMap": "XXX\nXXX\nXXX\nXOX",
+
+  "IndoorMap": "CustomTent",
+  "TunnelDoors": [
+    {
+      "X": 1,
+      "Y": 3
+    }
+  ],
+
+  "BuildCost": 1000,
+  "BuildMaterials": [
+    {
+      "ItemID": 428,
+      "Amount": 25
+    },
+    {
+      "ItemID": 388,
+      "Amount": 25
+    }
+  ]
+}
+```
+
+The `Skins` property accepts a list of skins with unique `ID` values. Each `Texture` value should match a file name (without extension) of the images underneath the `Skins` folder.
+
+The building's folder structure: 
+```
+.
+└── Buildings
+    └── Camping Tent
+        ├── building.json
+        ├── building.png
+        └── Skins
+            ├── skin_1.png
+            ├── skin_2.png
+            └── skin_3.png
+```
+
+**Note:** The file name of the skin doesn't matter, so long as it matches to the given `Skins.Texture` value (excluding file extensions).
+
+[See the Skins Properties page](https://github.com/Floogen/SolidFoundations/wiki/Skins-Properties) for more details.
+
+### Building skins example
+The corresponding sprites for the given skins.
+
+![](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Camping%20Tent/Skins/skin_1.png)
+
+![](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Camping%20Tent/Skins/skin_2.png)
+
+![](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Camping%20Tent/Skins/skin_3.png)
+
+
+***
 # Next Step
 If you're looking for examples, see the [example pack](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings).
 
