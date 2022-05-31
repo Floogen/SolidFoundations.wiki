@@ -37,6 +37,9 @@ Property | Required | Description | Default
 `AddMailOnBuild` <sup>[1](#backported)</sup> | `false` | A list of [letter IDs](https://stardewvalleywiki.com/Modding:Mail_data) to send to all players when the building is constructed for the first time. | `N/A`
 `Metadata` <sup>[1](#backported)</sup> | `false` | A list of custom properties applied to the building on construction, which can optionally be overridden per-skin in the Skins field. | `N/A`
 `ModData` <sup>[1](#backported)</sup> | `false` | A dictionary of string to string values, which are attached when the building is constructed. | `N/A`
+`Chests` <sup>[1](#backported)</sup> | `false` | The input/output inventories that can be accessed from a tile on the building exterior.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chests-Property) | `N/A`
+`DefaultAction` <sup>[1](#backported)</sup> | `false` | The default tile action if the clicked tile isn't in `ActionTiles`. | `N/A`
+`ActionTiles` <sup>[1](#backported)</sup> | `false` | A list of tiles which the player can click to trigger an [Action map tile property](https://stardewvalleywiki.com/Modding:Maps#Action).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles-Property) | `N/A`
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
