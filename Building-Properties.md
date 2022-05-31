@@ -138,7 +138,34 @@ Example usage of `ActionTiles`, utilizing the vanilla `Dialogue` `Action`:
 }
 ```
 
-Example usage of `ActionTiles, utilizing a `SpecialAction`:
+Example usage of `ActionTiles`, utilizing a `SpecialAction`:
+```jsonc
+{
+  "Name": "Odd Tree",
+  "Description": "...",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 7,
+    "Y": 3
+  },
+  "CollisionMap": "OOOOOOO\nOOXXXOO\nOOXXXOO",
+  "ActionTiles": [
+    {
+      "SpecialAction": {
+        "OpenShop": {
+          "Name": "Dwarf",
+          "Type": "Vanilla"
+        }
+      },
+      "Tile": {
+        "X": 3,
+        "Y": 2
+      }
+    }
+  ]
+}
+```
 
 Example usage of `DefaultAction`, utilizing the vanilla `Dialogue` `Action`:
 ```jsonc
