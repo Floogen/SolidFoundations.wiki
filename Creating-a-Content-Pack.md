@@ -48,4 +48,4 @@ If this is your first time creating a content pack, it may be useful to read the
 # First Steps
 The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[SF] Example Pack`.
 
-After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/FashionSense/blob/development/SolidFoundations/Examples/%5BFS%5D%20Example%20Pack/manifest.json) as a reference.
+After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/manifest.json) as a reference.
