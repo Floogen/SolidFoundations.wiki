@@ -8,7 +8,7 @@
 * [Content Patcher Integration][content_patcher]
 
 # Building Properties
-  * [Overview][building_overview]
+  * [Properties Overview][building_overview]
 #### Detailed Pages
   * [Collision Map][collision_map]
   * [Skins][skins]
