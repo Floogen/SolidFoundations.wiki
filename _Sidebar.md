@@ -5,7 +5,7 @@
   * [Animated Example][animated_example]
   * [Multiple Skins Example][skins_example]
   * [Factory Example][factory_example]
-<br>
+<br/>
 * [Content Patcher Integration][content_patcher]
 
 # Building Properties
