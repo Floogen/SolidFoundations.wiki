@@ -531,6 +531,26 @@ An incomplete list of location classes are as follows:
 * StardewValley.Locations.Shed
 * StardewValley.Locations.SlimeHutch
 
+Example usage:
+```jsonc
+{
+  "Name": "Expanded Barn",
+  "Description": "...",
+
+  "Size": {
+    "X": 7,
+    "Y": 7
+  },
+
+  "IndoorMap": "Barn3",
+  "IndoorMapType": "StardewValley.AnimalHouse",
+  "HumanDoor": {
+    "X": 1,
+    "Y": 7
+  }
+}
+```
+
 
 ### TileProperties   
 The [map tile properties](https://stardewvalleywiki.com/Modding:Maps#Known_tile_properties) to be set.
