@@ -39,16 +39,20 @@ Property | Required | Description | Default
 `ModData` <sup>[1](#backported)</sup> | `false` | A dictionary of string to string values, which are attached when the building is constructed. | `N/A`
 `Chests` <sup>[1](#backported)</sup> | `false` | The input/output inventories that can be accessed from a tile on the building exterior.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chests-Property) | `N/A`
 `DefaultAction` <sup>[1](#backported)</sup> | `false` | The default tile action if the clicked tile isn't in `ActionTiles`. | `N/A`
-`ActionTiles` <sup>[1](#backported)</sup> | `false` | A list of tiles which the player can click to trigger an Action map tile property.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles-Property) | `N/A`
+`DefaultSpecialAction` | `false` | The default [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) if the clicked tile isn't in `ActionTiles`. | `N/A`
+`DefaultSpecialEventAction` | `false` | The default [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) if the walked on tile isn't in `EventTiles`. | `N/A`
+`ActionTiles` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of tiles which the player can click to trigger an action.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles-Property) | `N/A`
 `TileProperties` <sup>[1](#backported)</sup> | `false` | The map tile properties to set.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties-Property) | `N/A`
+`EventTiles` | `false` | A list of tiles which the player can walk on to trigger an action.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles-Property) | `N/A`
 `AdditionalTilePropertyRadius` <sup>[1](#backported)</sup> | `false` | Extends the detection radius (in tiles) when checking whether the player clicked on a `TileProperties` tile. | `0`
-`ItemConversions` <sup>[1](#backported)</sup> | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) | `N/A`
-`DrawLayers` <sup>[1](#backported)</sup> | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property) | `N/A`
+`ItemConversions` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) | `N/A`
+`DrawLayers` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup> | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property) | `N/A`
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
     a. Backported custom building features can be read about on the [official Stardew Valley wiki](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_buildings).
 2. <a name="optionallyRequired"> Only required if the `building.png` contains more sprites than the building's base sprite (i.e. it contains any animations or overlays). Otherwise `SourceRect` will default to the total size of `building.png`.
+3. <a name="extendedFeature"> This backported property contains features that are extended by Solid Foundations.
 
 
 ## Properties Not Backported
