@@ -1,6 +1,7 @@
 # Overview
 * [Creating a Content Pack][content_pack]
-  * [Pack Structure][pack_file_structure]
+  * [Pack Structure][pack_file_structure]]
+  * [Required Properties][required_properties]
   * [Basic Example][basic_example]
   * [Animated Example][animated_example]
   * [Multiple Skins Example][skins_example]
@@ -26,6 +27,7 @@
 
 [content_pack]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack
 [pack_file_structure]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#structure
+[required_properties]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#adding-the-building
 [basic_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#basic-json-example
 [animated_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#animated-json-example
 [skins_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#skins-json-example
