@@ -561,9 +561,48 @@ Property | Required | Description | Default
 `LayerName` | `true` | The name of the map layer whose tiles to change. | `N/A`
 `Tiles` | `true` | A list of tiles. | `N/A`
 
+
 Each tile under `Tiles` has the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Tile` | `true` | The tile position, starting from the top-left of the building | `0, 0`
 `Key` | `true` | The tile property name. | `N/A`
 `Value` | `false` | The optional tile value to set (omitting will result it in being null). | `N/A`
+
+
+Example usage:
+```jsonc
+{
+  "Name": "Camping Tent",
+  "Description": "A camping tent.",
+
+  "Size": {
+    "X": 3,
+    "Y": 4
+  },
+  "CollisionMap": "XXX\nXXX\nXXX\nXOX",
+  "TileProperties": [
+    {
+      "LayerName": "Back",
+      "Tiles": [
+        {
+          "Tile": {
+            "X": 0,
+            "Y": 3
+          },
+          "Key": "WaterSource",
+          "Value": "T"
+        }
+      ]
+    }
+  ],
+
+  "IndoorMap": "CustomTent",
+  "TunnelDoors": [
+    {
+      "X": 1,
+      "Y": 3
+    }
+  ]
+}
+```
