@@ -125,6 +125,9 @@ Property |  | Description | Default
 `Name` | **Required** | Name of the building, which **can** contain spaces. | `N/A`
 `Description` | **Required** | The description of the building. | `N/A`
 `Size` | **Required** | The "physical" dimensions of the building, measured in tiles. | `N/A`
+`SourceRect` | **Optional** <sup>[1](#optionallyRequired)</sup> | The building's base texture in pixels, given in the form "<x> <y> <width> <height>" (e.g. "0 0 112 128"). | `The size of building.png`
+
+1. <a name="optionallyRequired"> Only required if `building.png` contains more than the building's base sprite (i.e. it contains any animations or overlays). Otherwise `SourceRect` will default to the total size of `building.png`.
 
 With just the above properties (and the required `building.png`), your static (and cost free) building will be added to Robin's shop.
 
@@ -173,3 +176,70 @@ See the [example pack](https://github.com/Floogen/SolidFoundations/blob/developm
 
 
 ***
+
+
+### Animated JSON example
+This is an animated `building.json`, which only plays when the current location has sunny weather.
+
+```jsonc
+{
+  "Name": "Balloon",
+  "Description": "...",
+  "DrawShadow": false,
+
+  "SourceRect": "0 0 96 176",
+  "Size": {
+    "X": 6,
+    "Y": 2
+  },
+  "CollisionMap": "OOXXOO\nOXXXXO",
+  "DrawLayers": [
+    {
+      "SourceRect": "0 0 96 176",
+      "DrawPosition": {
+        "X": 0,
+        "Y": 0
+      },
+      "HideBaseTexture": true,
+      "Sequences": [
+        {
+          "Frame": 0,
+          "Duration": 250
+        },
+        {
+          "Frame": 2,
+          "Duration": 500
+        },
+        {
+          "Frame": 1,
+          "Duration": 500
+        },
+        {
+          "Frame": 2,
+          "Duration": 250
+        }
+      ],
+      "Condition": "WEATHER Here sunny"
+    }
+  ]
+}
+```
+
+You can see `DrawLayers` was given, which handles the overlays (animated or static) for the building. It requires the `SourceRect` and `DrawPosition` to be given, the former determining the dimensions to extract from `building.png` and the latter setting the location of the overlay.
+
+For more details on overlaying static or animated layers, see the [DrawLayers Property](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property) page.
+
+You'll notice that the example is using the `Condition` property under `DrawLayers`, with the value of `"WEATHER Here sunny"`. This forces the animation to only play when the current location's weather is sunny.
+
+For more details on conditions, see the [Condition Property](https://github.com/Floogen/SolidFoundations/wiki/Condition-Property) page.
+
+### Animated building example
+The corresponding `building.png`
+
+![](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Balloon/building.png)
+
+
+# Next Step
+If you're looking for examples, see the [example pack](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings).
+
+See this page for a [full list of building properties](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties).
