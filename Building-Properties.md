@@ -64,6 +64,11 @@ These building properties **are not** backported from the upcoming Stardew Valle
 ### AdditionalPlacementTiles
 A list of tiles that will be treated as part of the building when being placed. The farmhouse, for example, uses this to make sure the stairs are clear.
 
+Each value under `AdditionalPlacementTiles` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Tile` | `true` | The tile location, starting from the top-left of the building. | `0, 0`
+
 Example usage:
 ```jsonc
 {
@@ -190,7 +195,14 @@ Example usage of `DefaultAction`, utilizing the vanilla `Dialogue` `Action`:
 
 
 ### BuildMaterials
-A list of materials required to construct the building. Note that the given `ItemID` values must be an [object number](https://stardewcommunitywiki.com/Modding:Object_data) as [qualified ids](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items) are not supported for `BuildMaterials` until Stardew Valley v1.6.
+A list of materials required to construct the building. Note that the given `ItemID` values must be an [object id](https://stardewcommunitywiki.com/Modding:Object_data) as [qualified ids](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items) are not supported for `BuildMaterials` until Stardew Valley v1.6.
+
+Each value under `BuildMaterials` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`ItemID` | `true` | The item's object id (such as 428 for [Cloth](https://stardewvalleywiki.com/Cloth)). | `N/A`
+`Amount` | `true` | The amount of the item required. | `0`
+
 
 Example usage:
 ```jsonc
@@ -235,9 +247,106 @@ Example usage, which upgrades from the "Camping Tent" in the example pack:
 ```
 
 
-### EventTiles   
-...
+### EventTiles
+A list of tiles (which trigger upon walking on) that utilize the vanilla `Action` map tile properties and Solid Framework's [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).
 
+Example usage of `EventTiles`, utilizing the various vanilla `Action` tiles:
+```jsonc
+{
+  "Name": "Warp Pad",
+  "Description": "A warp pad.",
+
+  "Size": {
+    "X": 5,
+    "Y": 4
+  },
+  "SortTileOffset": 3,
+  "CollisionMap": "OXXXO\nXOOOX\nXOOOX\nXOXXX",
+  "FadeWhenBehind": false,
+
+  "EventTiles": [
+    {
+      "Tile": {
+        "X": 1,
+        "Y": 1
+      },
+      "Action": "Dialogue Hello there, @"
+    },
+    {
+      "Tile": {
+        "X": 2,
+        "Y": 2
+      },
+      "Action": "MagicWarp Farmhouse 2 2"
+    },
+    {
+      "Tile": {
+        "X": 3,
+        "Y": 1
+      },
+      "Action": "Warp 2 2 Farmhouse"
+    },
+    {
+      "Tile": {
+        "X": 1,
+        "Y": 2
+      },
+      "Action": "Dialogue [LocalizedText Strings\\StringsFromCSFiles:ShopMenu.cs.11488] This is raw text"
+    }
+  ]
+}
+```
+
+Example usage of `EventTiles`, utilizing a `SpecialAction`:
+```jsonc
+{
+  "Name": "Odd Tree",
+  "Description": "...",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 7,
+    "Y": 3
+  },
+  "CollisionMap": "OOOOOOO\nOOXXXOO\nOOXXXOO",
+  "EventTiles": [
+    {
+      "SpecialAction": {
+        "OpenShop": {
+          "Name": "Dwarf",
+          "Type": "Vanilla"
+        }
+      },
+      "Tile": {
+        "X": 3,
+        "Y": 3
+      }
+    }
+  ]
+}
+```
+
+Example usage of `DefaultSpecialEventAction`, utilizing a `SpecialAction`:
+```jsonc
+{
+  "Name": "Warp Pad",
+  "Description": "....",
+
+  "Size": {
+    "X": 5,
+    "Y": 4
+  },
+  "DefaultSpecialEventAction": {
+    "Warp": {
+      "Map": "Mountain",
+      "DestinationTile": {
+        "X": 99,
+        "Y": 27
+      }
+    }
+  }
+}
+```
 
 ### IndoorItemMoves 
 ...
