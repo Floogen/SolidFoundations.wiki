@@ -335,8 +335,6 @@ The corresponding sprites for the given skins.
 ### Factory JSON example
 This `building.json` is a "factory" (i.e. a building that produces items via the `ItemConversions` property, like the [Mill](https://stardewvalleywiki.com/Mill)), which produces 1 to 5 [Iron Bars](https://stardewvalleywiki.com/Iron_Bar) for every piece of [Iron Ore](https://stardewvalleywiki.com/Iron_Ore) inputted.
 
-The `ItemConversions` in this instance converts up to 10 pieces of Iron Ore every 20 in-game minutes (e.g. from 6:00 AM to 6:20 AM it will process a max of 10 Iron Ores). Since it also utilizes the `RefreshMaxDailyConversions` property, this "factory" will continue to process Iron Ores every 20 in-game minutes, so long as it has the ore within its `SourceChest`.
-
 ```jsonc
 {
   "Name": "Forge",
@@ -468,6 +466,8 @@ The `ItemConversions` in this instance converts up to 10 pieces of Iron Ore ever
   ]
 }
 ```
+
+The `ItemConversions` in this instance converts up to 10 pieces of Iron Ore every 20 in-game minutes (e.g. from 6:00 AM to 6:20 AM it will process a max of 10 Iron Ores). Since it also utilizes the `RefreshMaxDailyConversions` property, this "factory" will continue to process Iron Ores every 20 in-game minutes, so long as it has the ore within its `SourceChest`.
 
 See the [ItemConversions Property]() page for more details.
 
