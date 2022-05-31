@@ -356,11 +356,117 @@ Example usage of `DefaultSpecialEventAction`, utilizing a `SpecialAction`:
 ```
 
 ### IndoorItemMoves 
-...
+When this building is built as upgrade, interior items will be moved according to the given values.
 
+Each item under `EventTiles` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Source` | `true` | The tile position on which any item will be moved, starting from the top-left of the building. | `0, 0`
+`Destination` | `true` | The tile position to which to move the item, starting from the top-left of the building. | `0, 0`
+`Size` | `false` | The tile size of the area to move, specified as a model with X and Y fields. | `1, 1`
+
+Example usage of `IndoorItemMoves`:
+```jsonc
+{
+  "Name": "Expanded Barn",
+  "Description": "...",
+
+  "Size": {
+    "X": 7,
+    "Y": 7
+  },
+
+  "IndoorMap": "Barn3",
+  "IndoorMapType": "StardewValley.AnimalHouse",
+  "HumanDoor": {
+    "X": 1,
+    "Y": 7
+  },
+
+  "IndoorItemMoves": [
+    {
+      "Source": {
+        "X": 2,
+        "Y": 3
+      },
+      "Destination": {
+        "X": 14,
+        "Y": 8
+      },
+      "Size": {
+        "X": 1,
+        "Y": 1
+      }
+    },
+    {
+      "Source": {
+        "X": 1,
+        "Y": 3
+      },
+      "Destination": {
+        "X": 14,
+        "Y": 7
+      },
+      "Size": {
+        "X": 1,
+        "Y": 2
+      }
+    }
+  ]
+}
+```
 
 ### IndoorItems
-...
+A list of items to place (in the building's interior) when construction or upgrading. The `ItemID` can be given as an integer (it will be treated as object) or a [valid qualified item](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items).
+
+Each item under `IndoorItems` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`ItemID` | `true` | An [object id](https://stardewcommunitywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items). | `N/A`
+`Tile` | `true` | The tile position to which to move the item, starting from the top-left of the building. | `0, 0`
+`Indestructible` | `false` | If true, prevents the player from destroying, picking up or moving the item. Only applicable to BigCraftables. | `false`
+
+**Note:** The currently supported qualified item types are: (O) Objects, (BC) BigCraftables and (F) Furniture.
+
+
+Example usage of `IndoorItems`:
+```jsonc
+{
+  "Name": "Expanded Barn",
+  "Description": "...",
+
+  "Size": {
+    "X": 7,
+    "Y": 7
+  },
+
+  "IndoorMap": "Barn3",
+  "IndoorMapType": "StardewValley.AnimalHouse",
+  "HumanDoor": {
+    "X": 1,
+    "Y": 7
+  },
+
+  "IndoorItems": [
+    {
+      "ItemID": "(BC)99",
+      "Tile": {
+        "X": 3,
+        "Y": 3
+      },
+      "Indestructible": true
+    },
+    {
+      "ItemID": "(BC)101",
+      "Tile": {
+        "X": 2,
+        "Y": 3
+      },
+      "Indestructible": false
+    }
+  ]
+}
+```
 
 
 ### IndoorMap
