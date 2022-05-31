@@ -26,22 +26,25 @@ A **Solid Foundations** content pack consists of the following structure:
 [SF] Example Pack
 ├── manifest.json
 │
-└── Buildings
-    ├── Camping Tent
-    │   ├── building.json
-    │   ├── building.png
-    │   └── Skins
-    │       ├── example_skin_1.png
-    │       ├── SkinNamesCanBeAnything.png
-    │       └── other_skin_example.png
-    │
-    ├── Forge
-    │   ├── building.json
-    │   └── building.png
-    │
-    └── Warp Pad
-        ├── building.json
-        └── building.png
+├── Buildings
+│   ├── Camping Tent
+│   │   ├── building.json
+│   │   ├── building.png
+│   │   └── Skins
+│   │       ├── example_skin_1.png
+│   │       ├── SkinNamesCanBeAnything.png
+│   │       └── other_skin_example.png
+│   │
+│   ├── Forge
+│   │   ├── building.json
+│   │   └── building.png
+│   │
+│   └── Warp Pad
+│       ├── building.json
+│       └── building.png
+└── Interiors
+    ├── CustomTent.tmx
+    └── StripedTent.tmx
 ```
 
 If this is your first time creating a content pack, it may be useful to read the [Stardew Valley Wiki for creating a content pack](https://stardewvalleywiki.com/Modding:Content_packs).
