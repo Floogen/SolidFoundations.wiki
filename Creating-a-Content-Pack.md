@@ -7,6 +7,8 @@ Solid Foundations content packs are compatible with other SF packs, meaning you 
 1. Create a parent folder with the content pack's name.
 2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
 3. Create a `Buildings` folder, add it under the content pack's main folder.
+
+    a. Optionally create an `Interiors` folder besides the `Buildings` folder, to store any maps (TMX) files.
 4. Create a sub-folder under `Buildings` with the name of the building.
 
     a. The name of the folder(s) under `Buildings` do not matter.
