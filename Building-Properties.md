@@ -3,7 +3,7 @@ Property | Required | Description | Default
 `Name` | `true` | Name of the building, which **can** contain spaces. | `N/A`
 `Description` | `true` | The description of the building. | `N/A`
 `Size` | `true` | The "physical" dimensions of the building, measured in tiles. | `N/A`
-`SourceRect` | `true`<sup>[1](#optionallyRequired)</sup> | The building's base texture in pixels, given in the form "x y width height" (e.g. "0 0 112 128"). | `The size of building.png`
+`SourceRect` | `true`<sup>[1](#optionallyRequired)</sup> | The building's base texture in pixels, given in the form "x y width height" (e.g. "0 0 112 128"). | The size of building.png
 `Skins` | `false` | A list of alternative appearances for the building, which can be selected via Robin's construction menu.<br/>[See this page for more details.](https://github.com/Floogen/FashionSense/wiki/Skins-Properties) | `N/A`
 `DrawShadow` | `false` | If true, the building will be drawn with the vanilla shadow according to its `Size.X` property. Otherwise if false, no shadow will be drawn. | `false`
 `UpgradeSignTile` | `false` |  The tile position relative to the top-left corner of the building where the upgrade sign will be placed when Robin is building an upgrade, in the form "x, y". | `0, 0`
