@@ -62,7 +62,48 @@ These building properties **are not** backported from the upcoming Stardew Valle
 # Property Details
 
 ### AdditionalPlacementTiles
-...
+A list of tiles that will be treated as part of the building when being placed. The farmhouse, for example, uses this to make sure the stairs are clear.
+
+Example usage:
+```jsonc
+{
+  "Name": "Striped Tent",
+  "Description": "A striped tent. Can be used to store things.",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 6,
+    "Y": 3
+  },
+  "CollisionMap": "XXXXXX\nXXOOXX\nXXOOXX",
+  "AdditionalPlacementTiles": [
+      {
+        "Tile": {
+          "X": 2,
+          "Y": 5
+        }
+      },
+      {
+        "Tile": {
+          "X": 3,
+          "Y": 5
+        }
+      }
+    ],
+
+  "IndoorMap": "StripedTent",
+  "TunnelDoors": [
+    {
+      "X": 2,
+      "Y": 2
+    },
+    {
+      "X": 3,
+      "Y": 2
+    }
+  ]
+}
+```
 
 
 ### BuildMaterials
