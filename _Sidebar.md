@@ -49,17 +49,17 @@
 [factory_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#factory-json-example
 
 [building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AdditionalPlacementTiles
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildingToUpgrade
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMap
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItems
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chests
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties
-[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles
+[additional_placement_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AdditionalPlacementTiles
+[build_materials]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials
+[building_to_upgrade]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildingToUpgrade
+[indoor_map]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMap
+[indoor_map_type]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType
+[indoor_item_moves]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves
+[indoor_items]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItems
+[chests]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chests
+[action_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles
+[tile_properties]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties
+[event_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles
 
 [collision_map]: https://github.com/Floogen/SolidFoundations/wiki/CollisionMap-Property
 [draw_layer]: https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property
