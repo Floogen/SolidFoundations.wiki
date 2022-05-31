@@ -27,23 +27,23 @@ Property | Required | Description | Default
 `AnimalDoorOpenSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is opened. Disabled by default. | `N/A`
 `AnimalDoorCloseSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is closed. Disabled by default. | `N/A`
 `TunnelDoors` | `false` | A list of points which, if walked on, will warp the player into the building interior. Masured in tiles relative to the top-left corner tile. | `N/A`
-`IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InteriorMap-Property) | `N/A`
-`IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType-Property) | `N/A`
+`IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InteriorMap) | `N/A`
+`IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType) | `N/A`
 `MaxOccupants` | `false` |  The maximum number of animals who can live in this building. | `20`
 `ValidOccupantTypes` <sup>[1](#backported)</sup> | `false` | A list of building IDs whose animals to allow in this building too (e.g. [ "Barn", "Coop" ] will allow barn and coop animals). | `N/A`
 `AllowAnimalPregnancy` <sup>[1](#backported)</sup> | `false` | Determines if animals can get pregnant and produce offspring in this building. | `false`
-`IndoorItemMoves` <sup>[1](#backported)</sup> | `false` | When this building is built as upgrade, interior items will be moved according to the given values.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves-Property) | `N/A`
-`IndoorItems` <sup>[1](#backported)</sup> | `false` | A list of items to place (in the building's interior) when construction or upgrading.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItems-Property) | `N/A`
+`IndoorItemMoves` <sup>[1](#backported)</sup> | `false` | When this building is built as upgrade, interior items will be moved according to the given values.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves) | `N/A`
+`IndoorItems` <sup>[1](#backported)</sup> | `false` | A list of items to place (in the building's interior) when construction or upgrading.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItems) | `N/A`
 `AddMailOnBuild` <sup>[1](#backported)</sup> | `false` | A list of [letter IDs](https://stardewvalleywiki.com/Modding:Mail_data) to send to all players when the building is constructed for the first time. | `N/A`
 `Metadata` <sup>[1](#backported)</sup> | `false` | A list of custom properties applied to the building on construction, which can optionally be overridden per-skin in the Skins field. | `N/A`
 `ModData` <sup>[1](#backported)</sup> | `false` | A dictionary of string to string values, which are attached when the building is constructed. | `N/A`
-`Chests` <sup>[1](#backported)</sup> | `false` | The input/output inventories that can be accessed from a tile on the building exterior.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chests-Property) | `N/A`
+`Chests` <sup>[1](#backported)</sup> | `false` | The input/output inventories that can be accessed from a tile on the building exterior.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chests) | `N/A`
 `DefaultAction` <sup>[1](#backported)</sup> | `false` | The default tile action if the clicked tile isn't in `ActionTiles`. | `N/A`
 `DefaultSpecialAction` | `false` | The default [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) if the clicked tile isn't in `ActionTiles`. | `N/A`
 `DefaultSpecialEventAction` | `false` | The default [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) if the walked on tile isn't in `EventTiles`. | `N/A`
-`ActionTiles` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of tiles which the player can click to trigger a [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles-Property) | `N/A`
-`TileProperties` <sup>[1](#backported)</sup> | `false` | The map tile properties to set.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties-Property) | `N/A`
-`EventTiles` | `false` | A list of tiles which the player can walk on to trigger a [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles-Property) | `N/A`
+`ActionTiles` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of tiles which the player can click to trigger a [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles) | `N/A`
+`TileProperties` <sup>[1](#backported)</sup> | `false` | The map tile properties to set.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties) | `N/A`
+`EventTiles` | `false` | A list of tiles which the player can walk on to trigger a [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles) | `N/A`
 `AdditionalTilePropertyRadius`<sup>[1](#backported)</sup> | `false` | Extends the detection radius (in tiles) when checking whether the player clicked on a `TileProperties` tile. | `0`
 `ItemConversions` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) | `N/A`
 `DrawLayers` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup> | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property) | `N/A`
@@ -59,17 +59,32 @@ Property | Required | Description | Default
 These building properties **are not** backported from the upcoming Stardew Valley v1.6 update, due to limitations:
 * NonInstancedIndoorLocation (use `IndoorMap` and `IndoorMapType` instead)
 
-*** 
-### Property Details
+# Property Details
 
-## AdditionalPlacementTiles
+### AdditionalPlacementTiles
 ...
 
 
-## BuildMaterials
+### BuildMaterials
 ...
 
 
-## BuildingToUpgrade
+### BuildingToUpgrade
+...
+
+
+### IndoorMap
+...
+
+
+### IndoorMapType
+...
+
+
+### IndoorItemMoves 
+...
+
+
+### IndoorItems
 ...
 
