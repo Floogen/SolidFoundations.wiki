@@ -7,8 +7,11 @@
   * [Factory Example][factory_example]
 * [Content Patcher Integration][content_patcher]
 
-# Building Properties
-  * [Overview][building_overview]
+# Building Properties Overview
+  * [All Properties][building_overview]
+  * [Collision Map][collision_map]
+  * [Skins][skins]
+  * [Item Conversions][item_conversions]
 
 # Resources
   * [Solid Foundations API][api]
@@ -28,6 +31,9 @@
 [factory_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#factory-json-example
 
 [building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties
+[collision_map]: https://github.com/Floogen/SolidFoundations/wiki/CollisionMap-Property
+[skins]: https://github.com/Floogen/SolidFoundations/wiki/Skins-Properties
+[item_conversions]: https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property
 
 [content_patcher]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration
 [smapi_reload]: https://github.com/Floogen/SolidFoundations/wiki/SMAPI-Commands#reloading
