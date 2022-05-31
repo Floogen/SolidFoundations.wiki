@@ -34,6 +34,7 @@ Property | Required | Description | Default
 2. <a name="optionallyRequired"> Only required if the `building.png` contains more sprites than the building's base sprite (i.e. it contains any animations or overlays). Otherwise `SourceRect` will default to the total size of `building.png`.
 
 
+&nbsp;
 ## Properties Not Backported
 These building properties **are not** backported from the upcoming Stardew Valley v1.6 update, due to limitations:
-* NonInstancedIndoorLocation (use `IndoorMap` and `IndoorMapType` instead)
+* `NonInstancedIndoorLocation` (use `IndoorMap` and `IndoorMapType` instead)
