@@ -250,6 +250,13 @@ Example usage, which upgrades from the "Camping Tent" in the example pack:
 ### EventTiles
 A list of tiles (which trigger upon walking on) that utilize the vanilla `Action` map tile properties and Solid Framework's [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).
 
+Each tile under `EventTiles` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Tile` | `true` | The tile location, starting from the top-left of the building. | `0, 0`
+`Action` | `false` | The vanilla map tile [Action](https://stardewvalleywiki.com/Modding:Maps#Tile_properties). | `N/A`
+`SpecialAction` | `false` | See [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions). | `N/A`
+
 Example usage of `EventTiles`, utilizing the various vanilla `Action` tiles:
 ```jsonc
 {
