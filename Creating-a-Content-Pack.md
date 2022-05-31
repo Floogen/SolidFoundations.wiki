@@ -15,7 +15,7 @@ Solid Foundations content packs are compatible with other SF packs, meaning you 
 7. Optionally create a `Skins` folder under the created sub-folder. See the [building skins]() section for more details.
 
 ### Tip: Reloading SF Packs
-It is highly recommended to utilize the [SMAPI command](https://github.com/Floogen/SolidFoundations/wiki/SMAPI-Commands#reloading) `sf_reload` while building your Solid Foundations content pack. This allows for reloading your content pack while you're playing Stardew Valley, skipping the need to restart the game for every change you make.
+It is highly recommended to utilize the [SMAPI command](https://github.com/Floogen/SolidFoundations/wiki/SMAPI-Commands#reloading) `sf_reload` while building your Solid Foundations content pack. This allows for reloading your content pack while playing Stardew Valley, skipping the need to restart the game for every change you make.
 
 ***
 # Structure
