@@ -14,8 +14,9 @@
 #### Detailed Pages
   * [Collision Map][collision_map]
   * [Draw Layer][draw_layer]
-  * [Skins][skins]
   * [Item Conversions][item_conversions]
+  * [Skins][skins]
+  * [Special Actions][special_actions]
 
 # Resources
   * [Solid Foundations API][api]
@@ -41,6 +42,7 @@
 [draw_layer]: https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property
 [skins]: https://github.com/Floogen/SolidFoundations/wiki/Skins-Properties
 [item_conversions]: https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property
+[special_actions]: https://github.com/Floogen/SolidFoundations/wiki/Special-Actions
 
 [content_patcher]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration
 [smapi_reload]: https://github.com/Floogen/SolidFoundations/wiki/SMAPI-Commands#reloading
