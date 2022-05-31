@@ -124,7 +124,42 @@ Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the building, which **can** contain spaces. | `N/A`
 `Description` | **Required** | The description of the building. | `N/A`
+`Size` | **Required** | The "physical" dimensions of the building, measured in tiles. | `N/A`
 
 With just the above properties (and the required `building.png`), your static (and cost free) building will be added to Robin's shop.
 
 [See the Building Properties page](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties) for details on all the available properties.
+
+
+### Basic JSON example
+This is a simple `building.json`, which adds a static (non-animated) building that requires 50 wood, 25 hardwood and 2000 gold.
+
+```jsonc
+{
+  "Name": "Worn Down Building",
+  "Description": "...",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 7,
+    "Y": 3
+  },
+  "CollisionMap": "XOXXXXX\nXOXXXXX\nXOXXXXX"
+
+  "BuildCost": 2000,
+  "BuildMaterials": [
+    {
+      "ItemID": 709,
+      "Amount": 25
+    },
+    {
+      "ItemID": 388,
+      "Amount": 50
+    }
+  ]
+}
+```
+
+The `Size` property determines the "physical" size of the building for collision and placement. This size can be smaller or larger (in tiles) than the actual `building.png`, which can be seen in the above example with the `Size.Y` value being shorter (by 4 tiles) to allow characters to move behind the building.
+
+The optional `CollisionMap` property is used to determine which tiles within the building that the farmer can walk through. `X` values prevent movement, while `O` values allow for movement. See the [CollisionMap Property]() page for more details.
