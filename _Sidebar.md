@@ -7,10 +7,9 @@
   * [Factory Example][factory_example]
 * [Content Patcher Integration][content_patcher]
 
-# Models
-  * [Building][building_overview]
-
-# Properties
+# Building Properties
+  * [Overview][building_overview]
+## Detailed Pages
   * [Collision Map][collision_map]
   * [Skins][skins]
   * [Item Conversions][item_conversions]
