@@ -18,8 +18,8 @@ Property | Required | Description | Default
 `BuildCondition` <sup>[1](#backported)</sup> | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which indicates if the building should be available in the construction menu. Defaults to always available. | `N/A`
 `BuildDays` <sup>[1](#backported)</sup> | `false` | The days required to construct the building. If using 0, the building will be built immediately. | `0`
 `BuildCost` <sup>[1](#backported)</sup> | `false` | The gold required to construct the building. | `0`
-`BuildMaterials` <sup>[1](#backported)</sup> | `false` | The materials required to construct the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials) | `N/A`
-`BuildingToUpgrade` <sup>[1](#backported)</sup> | `false` | The ID of the building for which this is an upgrade, or omit to allow constructing it as a new building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildingToUpgrade) | `N/A`
+`BuildMaterials` <sup>[1](#backported)</sup> | `false` | The materials required to construct the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials-Property) | `N/A`
+`BuildingToUpgrade` <sup>[1](#backported)</sup> | `false` | The ID of the building for which this is an upgrade, or omit to allow constructing it as a new building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Building-To-Upgrade) | `N/A`
 `HumanDoor` <sup>[1](#backported)</sup> | `false` | The position of the door that can be clicked to warp into the building interior. Measured in tiles relative to the top-left corner tile. | `N/A`
 `AnimalDoor` <sup>[1](#backported)</sup> | `false` | The position and size of the door that animals use to enter/exit the building, if the building interior is an animal location, specified in the form "x y width height". Masured in tiles relative to the top-left corner tile. | `N/A`
 `AnimalDoorOpenDuration` <sup>[1](#backported)</sup> | `false` | The duration of the open animation for the animal door, measured in milliseconds. If omitted, the door switches to the open state instantly.  | `N/A`
@@ -27,11 +27,12 @@ Property | Required | Description | Default
 `AnimalDoorOpenSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is opened. Disabled by default. | `N/A`
 `AnimalDoorCloseSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is closed. Disabled by default. | `N/A`
 `TunnelDoors` | `false` | A list of points which, if walked on, will warp the player into the building interior. Masured in tiles relative to the top-left corner tile. | `N/A`
-`IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Interior-Maps) | `N/A`
-`IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Interior-Map-Type) | `N/A`
+`IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InteriorMap-Property) | `N/A`
+`IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType-Property) | `N/A`
 `MaxOccupants` | `false` |  The maximum number of animals who can live in this building. | `20`
 `ValidOccupantTypes` <sup>[1](#backported)</sup> | `false` | A list of building IDs whose animals to allow in this building too (e.g. [ "Barn", "Coop" ] will allow barn and coop animals). | `N/A`
 `AllowAnimalPregnancy` <sup>[1](#backported)</sup> | `false` | Determines if animals can get pregnant and produce offspring in this building. | `false`
+`IndoorItemMoves` <sup>[1](#backported)</sup> | `false` | When this building is built as upgrade, items will be moved according to the given values.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves-Property) | `N/A`
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
