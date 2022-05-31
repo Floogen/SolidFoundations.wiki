@@ -2,15 +2,15 @@
 * [Creating a Content Pack][content_pack]
   * [Texture Exceptions][exceptions]
 * [Content Patcher Integration][content_patcher]
-<br/><br/>
+
 # Building Properties
   * [Overview][building_overview]
-<br/><br/>
+
 # Resources
   * [Solid Foundations API][api]
   * [Forward Compatibility][forward_compatibility]
   * [Framework Limitations][framework_limitations]
-<br/><br/>
+
 # SMAPI Commands
   * [Reloading Content Packs][smapi_reload]
 
