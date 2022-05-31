@@ -9,3 +9,5 @@ Property | Required | Description | Default
 `ChestFullMessage` | `false` | A [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) when attempting to add to a full chest. | `N/A`
 `DisplayTile` | `false` | Displays a "item ready to collet" bubble at the given tile. Does not display if the value isn't given.  | `-1.0, -1.0`
 `DisplayHeight` | `false` | Adjusts the height of the `DisplayTile`. | `0.0`
+
+## Chest Types
