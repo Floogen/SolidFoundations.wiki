@@ -28,7 +28,7 @@ Property | Required | Description | Default
 `AnimalDoorCloseSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is closed. Disabled by default. | `N/A`
 `TunnelDoors` | `false` | A list of points which, if walked on, will warp the player into the building interior. Masured in tiles relative to the top-left corner tile. | `N/A`
 `IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InteriorMap) | `N/A`
-`IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType) | `N/A`
+`IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType) | `StardewValley.GameLocation`
 `MaxOccupants` | `false` |  The maximum number of animals who can live in this building. | `20`
 `ValidOccupantTypes` <sup>[1](#backported)</sup> | `false` | A list of building IDs whose animals to allow in this building too (e.g. [ "Barn", "Coop" ] will allow barn and coop animals). | `N/A`
 `AllowAnimalPregnancy` <sup>[1](#backported)</sup> | `false` | Determines if animals can get pregnant and produce offspring in this building. | `false`
@@ -470,12 +470,81 @@ Example usage of `IndoorItems`:
 
 
 ### IndoorMap
-...
+The name of the map to load, without any file extension. This can be the name of a vanilla map (such as "Barn3"), a map loaded via Content Patcher or maps loaded via the `Interiors` folder from Solid Foundation packs.
 
+Example of using a vanilla map:
+```jsonc
+{
+  "Name": "Expanded Barn",
+  "Description": "...",
+
+  "Size": {
+    "X": 7,
+    "Y": 7
+  },
+
+  "IndoorMap": "Barn3",
+  "IndoorMapType": "StardewValley.AnimalHouse",
+  "HumanDoor": {
+    "X": 1,
+    "Y": 7
+  }
+}
+```
+
+Example of using a map loaded via the `Interiors` folder:
+```jsonc
+{
+  "Name": "Striped Tent",
+  "Description": "A striped tent. Can be used to store things.",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 6,
+    "Y": 3
+  },
+  "CollisionMap": "XXXXXX\nXXOOXX\nXXOOXX",
+
+  "IndoorMap": "StripedTent",
+  "TunnelDoors": [
+    {
+      "X": 2,
+      "Y": 2
+    },
+    {
+      "X": 3,
+      "Y": 2
+    }
+  ]
+}
+```
 
 ### IndoorMapType
-...
+The full name of the C# location class which will manage the building's interior location. The default value is "StardewValley.GameLocation".
+
+An incomplete list of location classes are as follows:
+* StardewValley.AnimalHouse
+* StardewValley.Locations.Cabin
+* StardewValley.Locations.Cellar
+* StardewValley.Locations.DecoratableLocation
+* StardewValley.Locations.FarmCave
+* StardewValley.Locations.FarmHouse
+* StardewValley.Locations.Shed
+* StardewValley.Locations.SlimeHutch
 
 
 ### TileProperties   
-...
+The [map tile properties](https://stardewvalleywiki.com/Modding:Maps#Known_tile_properties) to be set.
+
+Each property under `TileProperties` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`LayerName` | `true` | The name of the map layer whose tiles to change. | `N/A`
+`Tiles` | `true` | A list of tiles. | `N/A`
+
+Each tile under `Tiles` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Tile` | `true` | The tile position, starting from the top-left of the building | `0, 0`
+`Key` | `true` | The tile property name. | `N/A`
+`Value` | `false` | The optional tile value to set (omitting will result it in being null). | `N/A`
