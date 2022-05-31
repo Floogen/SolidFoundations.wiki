@@ -17,6 +17,7 @@
 
 # SMAPI Commands
   * [Reloading Content Packs][smapi_reload]
+<br/><br/>
 
 
 [content_pack]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack
