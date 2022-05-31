@@ -44,7 +44,7 @@ Property | Required | Description | Default
 `ActionTiles` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of tiles which the player can click to trigger an action.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles-Property) | `N/A`
 `TileProperties` <sup>[1](#backported)</sup> | `false` | The map tile properties to set.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties-Property) | `N/A`
 `EventTiles` | `false` | A list of tiles which the player can walk on to trigger an action.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles-Property) | `N/A`
-`AdditionalTilePropertyRadius` <sup>[1](#backported)</sup> | `false` | Extends the detection radius (in tiles) when checking whether the player clicked on a `TileProperties` tile. | `0`
+`AdditionalTilePropertyRadius`<sup>[1](#backported)</sup> | `false` | Extends the detection radius (in tiles) when checking whether the player clicked on a `TileProperties` tile. | `0`
 `ItemConversions` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) | `N/A`
 `DrawLayers` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup> | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property) | `N/A`
 
