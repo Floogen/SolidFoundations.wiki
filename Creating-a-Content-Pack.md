@@ -163,3 +163,13 @@ This is a simple `building.json`, which adds a static (non-animated) building th
 The `Size` property determines the "physical" size of the building for collision and placement. This size can be smaller or larger (in tiles) than the actual `building.png`, which can be seen in the above example with the `Size.Y` value being shorter (by 4 tiles) to allow characters to move behind the building.
 
 The optional `CollisionMap` property is used to determine which tiles within the building that the farmer can walk through. `X` values prevent movement, while `O` values allow for movement. See the [CollisionMap Property]() page for more details.
+
+### Basic building example
+The corresponding `building.png`
+
+![](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Worn%20Down%20Building/building.png)
+
+See the [example pack](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings) for references on how to create your buildings.
+
+
+***
