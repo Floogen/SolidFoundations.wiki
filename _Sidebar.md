@@ -8,7 +8,7 @@
 * [Content Patcher Integration][content_patcher]
 
 # Models
-  * [Building Properties][building_overview]
+  * [Building][building_overview]
 
 # Properties
   * [Collision Map][collision_map]
