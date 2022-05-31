@@ -129,7 +129,7 @@ Property |  | Description | Default
 
 1. <a name="optionallyRequired"> Only required if the `building.png` contains more sprites than the building's base sprite (i.e. it contains any animations or overlays). Otherwise `SourceRect` will default to the total size of `building.png`.
 
-With just the above properties (and the required `building.png`), your static (and cost free) building will be added to Robin's shop.
+With just the above properties (and the required `building.png`), your static and cost free building will be added to Robin's shop.
 
 [See the Building Properties page](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties) for details on all the available properties.
 
