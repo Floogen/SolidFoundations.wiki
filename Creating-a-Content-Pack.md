@@ -96,3 +96,35 @@ You can also have sub-folders under the `Buildings` folder for organizing, like 
 ```
 
 &nbsp;
+## Adding the building
+To add a building to your content pack, the framework requires a `building.json` under each sub-folder of `Buildings`.
+
+For example: 
+```
+.
+└── Buildings
+    ├── Camping Tent
+    │   ├── building.json
+    │   └── building.png
+    │
+    ├── Forge
+    │   ├── building.json
+    │   └── building.png
+    │
+    └── Warp Pad
+        ├── building.json
+        └── building.png
+```
+
+The file `building.json` determines the appearance and behavior for the building.
+
+An overview of the required properties for `building.json`:
+
+Property |  | Description | Default
+------------ | ------------- | ------------- | -------------
+`Name` | **Required** | Name of the building, which **can** contain spaces. | `N/A`
+`Description` | **Required** | The description of the building. | `N/A`
+
+With just the above properties (and the required `building.png`), your static (and cost free) building will be added to Robin's shop.
+
+[See the Building Properties page](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties) for details on all the available properties.
