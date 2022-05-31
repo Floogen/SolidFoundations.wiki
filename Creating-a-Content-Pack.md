@@ -9,7 +9,7 @@ Solid Foundations content packs are compatible with other SF packs, meaning you 
 3. Create a `Buildings` folder, add it under the content pack's main folder.
 4. Create a sub-folder under `Buildings` with the name of the building.
 
-    a. The name of the folder(s) under `Accessories` do not matter.
+    a. The name of the folder(s) under `Buildings` do not matter.
 5. Create a `building.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties).
 6. Create a `building.png` under the same sub-folder.
 7. Optionally create a `Skins` folder under the created sub-folder. See the [building skins]() section for more details.
@@ -64,7 +64,7 @@ It is important to note that the `manifest.json` file must contain the following
 }
 ```
 
-**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Fashion Sense [found here](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/SolidFoundations.csproj#L3).
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Solid Foundations [found here](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/SolidFoundations.csproj#L3).
 
 &nbsp;
 # Creating Buildings
