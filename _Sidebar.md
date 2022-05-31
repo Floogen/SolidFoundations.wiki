@@ -1,6 +1,6 @@
 # Overview
 * [Creating a Content Pack][content_pack]
-  * [Pack Structure][pack_file_structure]]
+  * [Pack Structure][pack_file_structure]
   * [Required Properties][required_properties]
   * [Basic Example][basic_example]
   * [Animated Example][animated_example]
