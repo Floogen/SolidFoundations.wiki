@@ -88,3 +88,18 @@ These building properties **are not** backported from the upcoming Stardew Valle
 ### IndoorItems
 ...
 
+
+### Chests 
+...
+
+
+### ActionTiles  
+...
+
+
+### TileProperties   
+...
+
+
+### EventTiles   
+...
