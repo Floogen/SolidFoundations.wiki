@@ -19,6 +19,7 @@ Property | Required | Description | Default
 `BuildDays` <sup>[1](#backported)</sup> | `false` | The days required to construct the building. If using 0, the building will be built immediately. | `0`
 `BuildCost` <sup>[1](#backported)</sup> | `false` | The gold required to construct the building. | `0`
 `BuildMaterials` <sup>[1](#backported)</sup> | `false` | The materials required to construct the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials) | `N/A`
+`BuildingToUpgrade` <sup>[1](#backported)</sup> | `false` | The ID of the building for which this is an upgrade, or omit to allow constructing it as a new building. For example, the "Big Coop" building sets this to "Coop". Any numbers of buildings can be an upgrade for the same building, in which case the player can choose one upgrade path. | `N/A`
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
