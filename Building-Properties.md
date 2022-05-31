@@ -107,7 +107,14 @@ Example usage:
 
 
 ### ActionTiles
-A list of vanilla `Action` map tile properties and Solid Framework's [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).
+A list of clickable tiles that utilize the vanilla `Action` map tile properties and Solid Framework's [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).
+
+Each tile under `ActionTiles` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Tile` | `true` | The tile location, starting from the top-left of the building. | `0, 0`
+`Action` | `false` | The vanilla map tile [Action](https://stardewvalleywiki.com/Modding:Maps#Tile_properties). | `N/A`
+`SpecialAction` | `false` | See [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions). | `N/A`
 
 Example usage of `ActionTiles`, utilizing the vanilla `Dialogue` `Action`:
 ```jsonc
