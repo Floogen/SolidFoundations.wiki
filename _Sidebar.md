@@ -9,7 +9,7 @@
 
 # Building Properties
   * [Overview][building_overview]
-## Detailed Pages
+### Detailed Pages
   * [Collision Map][collision_map]
   * [Skins][skins]
   * [Item Conversions][item_conversions]
