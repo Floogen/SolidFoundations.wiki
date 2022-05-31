@@ -107,7 +107,27 @@ Example usage:
 
 
 ### BuildMaterials
-...
+A list of materials required to construct the building. Note that the given `ItemID` values must be an [object number](https://stardewcommunitywiki.com/Modding:Object_data) as [qualified ids](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items) are not supported for `BuildMaterials` until Stardew Valley v1.6.
+
+Example usage:
+```jsonc
+{
+  "Name": "Camping Tent",
+  "Description": "A camping tent.",
+
+  "BuildCost": 1000, // Cost in gold
+  "BuildMaterials": [
+    {
+      "ItemID": 428, // This is cloth
+      "Amount": 25
+    },
+    {
+      "ItemID": 388, // This is wood
+      "Amount": 25
+    }
+  ]
+}
+```
 
 
 ### BuildingToUpgrade
