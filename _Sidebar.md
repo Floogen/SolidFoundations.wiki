@@ -18,13 +18,13 @@
     * [IndoorMapType][indoor_map_type]
     * [IndoorItemMoves][indoor_item_moves]
     * [IndoorItems][indoor_items]
-    * [Chests][chests]
     * [ActionTiles][action_tiles]
     * [TileProperties][tile_properties]
     * [EventTiles][event_tiles]
 #### Detailed Pages
   * [Collision Map][collision_map]
   * [Draw Layer][draw_layer]
+  * [Chests][chests]
   * [Item Conversions][item_conversions]
   * [Skins][skins]
   * [Special Actions][special_actions]
@@ -56,7 +56,7 @@
 [indoor_map_type]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType
 [indoor_item_moves]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves
 [indoor_items]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItems
-[chests]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chests
+[chests]: https://github.com/Floogen/SolidFoundations/wiki/Chests-Property
 [action_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles
 [tile_properties]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties
 [event_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles
