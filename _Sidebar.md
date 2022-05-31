@@ -11,6 +11,17 @@
 
 # Building Properties
   * [Overview][building_overview]
+    * [AdditionalPlacementTiles][additional_placement_tiles]
+    * [BuildMaterials][build_materials]
+    * [BuildingToUpgrade][building_to_upgrade]
+    * [IndoorMap][indoor_map]
+    * [IndoorMapType][indoor_map_type]
+    * [IndoorItemMoves][indoor_item_moves]
+    * [IndoorItems][indoor_items]
+    * [Chests][chests]
+    * [ActionTiles][action_tiles]
+    * [TileProperties][tile_properties]
+    * [EventTiles][event_tiles]
 #### Detailed Pages
   * [Collision Map][collision_map]
   * [Draw Layer][draw_layer]
@@ -38,6 +49,18 @@
 [factory_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#factory-json-example
 
 [building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AdditionalPlacementTiles
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildingToUpgrade
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMap
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItems
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chests
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties
+[building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles
+
 [collision_map]: https://github.com/Floogen/SolidFoundations/wiki/CollisionMap-Property
 [draw_layer]: https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property
 [skins]: https://github.com/Floogen/SolidFoundations/wiki/Skins-Properties
