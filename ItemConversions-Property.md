@@ -131,7 +131,7 @@ Can optionally be paired with `RefreshMaxDailyConversions` to allow for vanilla 
 
 If `RefreshMaxDailyConversions` isn't used, the machine will process inputs until `MaxDailyConversions` is reached. Once the limit is hit, the rule won't resume until the next day.
 
-For example, this `ItemConversions` converts 1 [Iron Ore](https://stardewvalleywiki.com/Iron_Ore) into 1 [Iron Bars](https://stardewvalleywiki.com/Iron_Bar) every 20 in-game minutes and will stop once it has processed the ores 5 times:
+For example, this converts 1 [Iron Ore](https://stardewvalleywiki.com/Iron_Ore) into 1 [Iron Bars](https://stardewvalleywiki.com/Iron_Bar) every 20 in-game minutes and won't resume (until the next day) after it has been processed 5 times:
 ```jsonc
 {
   ...
