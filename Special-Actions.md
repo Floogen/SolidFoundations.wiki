@@ -114,7 +114,7 @@ Example usage:
 ## ModifyInventory
 Can give or take items to the player who triggers the `SpecialAction`.
 
-`ModifyModDataAction` accepts the following properties:
+`ModifyInventory` accepts the following properties:
 Property | Description | Default
 ------------ | ------------- | -------------
 `ItemId` | An [object id](https://stardewcommunitywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items). | `N/A`
