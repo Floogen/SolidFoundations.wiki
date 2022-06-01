@@ -10,18 +10,28 @@ Property | Required | Description | Default
 `DrawInBackground` <sup>[1](#backported)</sup> | `false` | If true, this layer will be drawn under the base sprite. | `false`
 `FrameCount` <sup>[1](#backported)</sup> | `false` | If greater than 1, then the overlay will be animated automatically. | `1`
 `FrameDuration` <sup>[1](#backported)</sup> | `false` | The duration that each frame will be played at in milliseconds. | `90`
-`FramesPerRow` <sup>[1](#backported)</sup> | `false` | If greater than 1, determines how many "frames" to use per row (based on SourceRect).<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#framesperrow-details). | `-1`
+`FramesPerRow` <sup>[1](#backported)</sup> | `false` | If greater than 1, determines how many "frames" to use per row (based on SourceRect).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#framesperrow-details) | `-1`
 `HideBaseTexture` <sup>[2](#extendedFeature)</sup> | `false` | If true, the original building texture will be hidden. | `-1`
 `ModDataFlags` <sup>[2](#extendedFeature)</sup> | `false` | A list of arbitrary flags to check for. If any fail to match, the overlay will be skipped<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags). | `N/A`
 `OnlyDrawIfChestHasContents`<sup>[1](#backported)</sup> | `false` | Accepts a name of a chest within [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property).<br/>If the given chest doesn't have items, then this layer will be skipped. | `N/A`
 `Sequences` <sup>[2](#extendedFeature)</sup> | `false` | A list of [Sequences](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#Sequences), which can be used for more control of the frames played (overrides `FrameCount`). | `0`
 `SortTileOffset` <sup>[1](#backported)</sup> | `false` | Applies a Y tile offset when rendering the layer (e.g. using a value of 1.1 will treat the layer as if it were 1.1 tiles up the screen). | `0`
-`Texture` <sup>[1](#backported)</sup> | `false` | The name of the texture to use (without the file extension), located under the building's `Sprites` folder or optionally a vanilla / Content Patcher loaded sprite.<br/>If not given, it will utilize the building's base texture. | `N/A`
+`Texture` <sup>[1](#backported)</sup> | `false` | The optional name of the texture to use (without the file extension).<br/>If not given, it will utilize the building's base texture.[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#layer-texture) | `N/A`
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
     a. Backported custom building features can be read about on the [official Stardew Valley wiki](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_buildings).
 2. <a name="extendedFeature"> This backported property contains features that are extended by Solid Foundations.
+
+&nbsp;
+## Layer Texture
+Each layer has its own **optional** `Texture` property that can be specified.
+
+If it is given, the framework checks the building's `Sprites` folder to find it match. If there are no matches, it will assume the texture is a vanilla texture (such as `LooseSprites/Cursors`) or a custom texture loaded via some external mod.
+
+If it isn't given, the layer will use the building's base texture.
+
+**Note: The texture's name should not contain the file's extension.
 
 &nbsp;
 ## Sequences
