@@ -1,43 +1,608 @@
-This property consists of a list of rules which define how to process input items and output converted items into invetories defined by the [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property) property.
-
-**Note:** By default (without using `MinutesPerConversion`), items are converted at the start of each game day.
-
-`ItemConversions` has the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`RequiredTags` <sup>[1](#backported)</sup> | `true` | A list of [context tags](https://stardewvalleywiki.com/Modding:Items#Context_tags) that the input item must have to be accepted.  | `N/A`
-`SourceChest` <sup>[1](#backported)</sup> | `true` | The name of the inventory defined in `Chests` to take input items. | `N/A`
-`DestinationChest` <sup>[1](#backported)</sup> | `true` | The name of the inventory defined in `Chests` to store output items. | `N/A`
-`ProducedItems` <sup>[1](#backported)</sup> | `true` | The output items produced when an input item is converted.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#ProducedItems) | `N/A`
-`RequiredCount` <sup>[1](#backported)</sup> | `false` | The number of the input item to consume. | `1`
-`MaxDailyConversions` <sup>[1](#backported)</sup> | `false` | The maximum number of the input item which can be processed each day.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#MaxDailyConversions) | `1`
-
+`Name` <sup>[1](#backported)</sup> | `true` | Name of the building, which **can** contain spaces. | `N/A`
+`Description` <sup>[1](#backported)</sup> | `true` | The description of the building. | `N/A`
+`Size` <sup>[1](#backported)</sup> | `true` | The "physical" dimensions of the building, measured in tiles. | `N/A`
+`SourceRect` <sup>[1](#backported)</sup> | `true`<sup>[2](#optionallyRequired)</sup> | The building's base texture in pixels, given in the form "x y width height" (e.g. "0 0 112 128"). | The size of `building.png`
+`ActionTiles` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of tiles which the player can click to trigger an `Action` map tile property or a [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles) | `N/A`
+`AddMailOnBuild` <sup>[1](#backported)</sup> | `false` | A list of [letter IDs](https://stardewvalleywiki.com/Modding:Mail_data) to send to all players when the building is constructed for the first time. | `N/A`
+`AdditionalTilePropertyRadius`<sup>[1](#backported)</sup> | `false` | Extends the detection radius (in tiles) when checking whether the player clicked on a `TileProperties` tile. | `0`
+`AdditionalPlacementTiles`<sup>[1](#backported)</sup> | `false` | A list of tiles that will be treated as part of the building when being placed (e.g. the farmhouse uses this to make sure the stairs are clear).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AdditionalPlacementTiles) | `N/A`
+`AllowAnimalPregnancy` <sup>[1](#backported)</sup> | `false` | Determines if animals can get pregnant and produce offspring in this building. | `false`
+`AnimalDoor` <sup>[1](#backported)</sup> | `false` | The position and size of the door that animals use to enter/exit the building, if the building interior is an animal location, specified in the form "x y width height". Masured in tiles relative to the top-left corner tile. | `N/A`
+`AnimalDoorCloseDuration` <sup>[1](#backported)</sup> | `false` | The duration of the close animation for the animal door, measured in milliseconds. If omitted, the door switches to the close state instantly.  | `N/A`
+`AnimalDoorCloseSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is closed. Disabled by default. | `N/A`
+`AnimalDoorOpenDuration` <sup>[1](#backported)</sup> | `false` | The duration of the open animation for the animal door, measured in milliseconds. If omitted, the door switches to the open state instantly.  | `N/A`
+`AnimalDoorOpenSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is opened. Disabled by default. | `N/A`
+`BuildCondition` <sup>[1](#backported)</sup> | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which indicates if the building should be available in the construction menu. Defaults to always available. | `N/A`
+`BuildCost` <sup>[1](#backported)</sup> | `false` | The gold required to construct the building. | `0`
+`BuildDays` <sup>[1](#backported)</sup> | `false` | The days required to construct the building. If using 0, the building will be built immediately. | `0`
+`Builder` <sup>[1](#backported)</sup> | `false` | The NPC from whom you can request construction (either Carpenter or Wizard). If omitted, it won't appear in any menu.  | `Carpenter`
+`BuildingToUpgrade` <sup>[1](#backported)</sup> | `false` | The ID of the building for which this is an upgrade, or omit to allow constructing it as a new building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildingToUpgrade) | `N/A`
+`BuildMaterials` <sup>[1](#backported)</sup> | `false` | The materials required to construct the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials) | `N/A`
+`Chests` <sup>[1](#backported)</sup> | `false` | The input/output inventories that can be accessed from a tile on the building exterior.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property) | `N/A`
+`CollisionMap` <sup>[1](#backported)</sup> | `false` | An ASCII text block which indicates which of the building's tiles the players can walk onto, where each character can be `X` (blocked) or `O` (passable).<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/CollisionMap-Property) | All tiles blocked
+`DefaultAction` <sup>[1](#backported)</sup> | `false` | The default Action map tile property to trigger if the clicked tile isn't in `ActionTiles`. | `N/A`
+`DefaultSpecialAction` | `false` | The default [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) if the clicked tile isn't in `ActionTiles`. | `N/A`
+`DefaultSpecialEventAction` | `false` | The default [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) if the walked on tile isn't in `EventTiles`. | `N/A`
+`DrawLayers` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup> | `false` | A list of textures to draw over or under the base sprite of the building, which can include conditional animations.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property) | `N/A`
+`DrawOffset` <sup>[1](#backported)</sup> | `false` | A pixel offset applied to the building sprite's placement in the world. | `0`
+`DrawShadow` <sup>[1](#backported)</sup> | `false` | If true, the building will be drawn with the vanilla shadow according to its `Size.X` property. Otherwise if false, no shadow will be drawn. | `false`
+`EventTiles` | `false` | A list of tiles which the player can walk on to trigger an `Action` map tile property or a [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles) | `N/A`
+`FadeWhenBehind` <sup>[1](#backported)</sup> | `false` | If true, the building will fade partially when the player is behind it. | `true`
+`HumanDoor` <sup>[1](#backported)</sup> | `false` | The position of the door that can be clicked to warp into the building interior. Measured in tiles relative to the top-left corner tile. | `N/A`
+`IndoorItems` <sup>[1](#backported)</sup> | `false` | A list of items to place (in the building's interior) when construction or upgrading.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItems) | `N/A`
+`IndoorItemMoves` <sup>[1](#backported)</sup> | `false` | When this building is built as upgrade, interior items will be moved according to the given values.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves) | `N/A`
+`IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InteriorMap) | `N/A`
+`IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType) | `StardewValley.GameLocation`
+`ItemConversions` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) | `N/A`
+`MaxOccupants` | `false` |  The maximum number of animals who can live in this building. | `20`
+`Metadata` <sup>[1](#backported)</sup> | `false` | A list of custom properties applied to the building on construction, which can optionally be overridden per-skin in the Skins field. | `N/A`
+`ModData` <sup>[1](#backported)</sup> | `false` | A dictionary of string to string values, which are attached when the building is constructed. | `N/A`
+`SeasonOffset` <sup>[1](#backported)</sup> | `false` |  A pixel offset to apply each season. This is applied to the SourceRect position by multiplying the offset by 0 (spring), 1 (summer), 2 (fall), or 3 (winter). Default 0, so all seasons use the same source rect.  | `0, 0`
+`Skins` <sup>[1](#backported)</sup> | `false` | A list of alternative appearances for the building, which can be selected via Robin's construction menu.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/Skins-Properties) | `N/A`
+`SortTileOffset` <sup>[1](#backported)</sup> | `false` | The Y tile offset applied when figuring out render layering (e.g. a value of 2.5 will treat the building as if it was 2.5 tiles further up the screen for the purposes of layering). | `0`
+`TileProperties` <sup>[1](#backported)</sup> | `false` | The map tile properties to set.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties) | `N/A`
+`TunnelDoors` | `false` | A list of points which, if walked on, will warp the player into the building interior. Masured in tiles relative to the top-left corner tile. | `N/A`
+`UpgradeSignHeight` <sup>[1](#backported)</sup> | `false` | The pixel height of the upgrade sign when Robin is building an upgrade. | `0`
+`UpgradeSignTile` <sup>[1](#backported)</sup> | `false` | The tile position relative to the top-left corner of the building where the upgrade sign will be placed when Robin is building an upgrade, in the form "x, y". | `0, 0`
+`ValidOccupantTypes` <sup>[1](#backported)</sup> | `false` | A list of building IDs whose animals to allow in this building too (e.g. [ "Barn", "Coop" ] will allow barn and coop animals). | `N/A`
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
     a. Backported custom building features can be read about on the [official Stardew Valley wiki](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_buildings).
-2. <a name="extendedFeature"> This backported property contains features that are extended by Solid Foundations.
+2. <a name="optionallyRequired"> Only required if the `building.png` contains more sprites than the building's base sprite (i.e. it contains any animations or overlays). Otherwise `SourceRect` will default to the total size of `building.png`.
+3. <a name="extendedFeature"> This backported property contains features that are extended by Solid Foundations.
 
-&nbsp;
-## ProducedItems
+
+### Properties Not Backported
+These building properties **are not** backported from the upcoming Stardew Valley v1.6 update, due to limitations:
+* NonInstancedIndoorLocation (use `IndoorMap` and `IndoorMapType` instead)
+
+# Property Details
+
+### ActionTiles
+A list of clickable tiles that utilize the vanilla `Action` map tile properties and Solid Framework's [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).
+
+Each tile under `ActionTiles` has the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`ItemID` <sup>[1](#backported)</sup> | `true` | An [object id](https://stardewcommunitywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items).  | `N/A`
-`MinCount` <sup>[1](#backported)</sup> | `true` | The minimum of the item to produce. | `0`
-`MaxCount` <sup>[1](#backported)</sup> | `true` | The maximum of the item to produce. | `0`
-`Chance` <sup>[1](#backported)</sup> | `false` | The probability that the item will be produced, as a value between 0.0 (never drops) and 1.0 (always drops). | `1.0`
-`Condition` <sup>[1](#backported)</sup> | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which determines if the output should be created. Defaults to always available. | `N/A`
-`Quality` <sup>[2](#extendedFeature)</sup> | `false` | Determines the "star" value of the item. Can be one of the following values: 0 (no star), 1 (silver), 2 (gold) or 4 (iridium) | `0`
+`Tile` | `true` | The tile location, starting from the top-left of the building. | `0, 0`
+`Action` | `false` | The vanilla map tile [Action](https://stardewvalleywiki.com/Modding:Maps#Tile_properties). | `N/A`
+`SpecialAction` | `false` | See [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions). | `N/A`
 
-1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
+Example usage of `ActionTiles`, utilizing the vanilla `Dialogue` `Action`:
+```jsonc
+{
+  "Name": "Action Tiles Example",
+  "Description": "...",
+  "Size": {
+    "X": 3,
+    "Y": 3
+  },
 
-    a. Backported custom building features can be read about on the [official Stardew Valley wiki](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_buildings).
-2. <a name="extendedFeature"> This backported property contains features that are extended by Solid Foundations.
+  "ActionTiles": [
+    {
+      "Tile": {
+        "X": 0,
+        "Y": 0
+      },
+      "Action": "Dialogue Hello world!"
+    },
+    {
+      "Tile": {
+        "X": 0,
+        "Y": 1
+      },
+      "Action": "Dialogue Test 123 test 123"
+    }
+  ]
+}
+```
+
+### AdditionalPlacementTiles
+A list of tiles that will be treated as part of the building when being placed. The farmhouse, for example, uses this to make sure the stairs are clear.
+
+Each value under `AdditionalPlacementTiles` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Tile` | `true` | The tile location, starting from the top-left of the building. | `0, 0`
+
+Example usage:
+```jsonc
+{
+  "Name": "Striped Tent",
+  "Description": "A striped tent. Can be used to store things.",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 6,
+    "Y": 3
+  },
+  "CollisionMap": "XXXXXX\nXXOOXX\nXXOOXX",
+  "AdditionalPlacementTiles": [
+      {
+        "Tile": {
+          "X": 2,
+          "Y": 5
+        }
+      },
+      {
+        "Tile": {
+          "X": 3,
+          "Y": 5
+        }
+      }
+    ],
+
+  "IndoorMap": "StripedTent",
+  "TunnelDoors": [
+    {
+      "X": 2,
+      "Y": 2
+    },
+    {
+      "X": 3,
+      "Y": 2
+    }
+  ]
+}
+```
+
+Example usage of `ActionTiles`, utilizing a `SpecialAction`:
+```jsonc
+{
+  "Name": "Odd Tree",
+  "Description": "...",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 7,
+    "Y": 3
+  },
+  "CollisionMap": "OOOOOOO\nOOXXXOO\nOOXXXOO",
+  "ActionTiles": [
+    {
+      "SpecialAction": {
+        "OpenShop": {
+          "Name": "Dwarf",
+          "Type": "Vanilla"
+        }
+      },
+      "Tile": {
+        "X": 3,
+        "Y": 2
+      }
+    }
+  ]
+}
+```
+
+Example usage of `DefaultAction`, utilizing the vanilla `Dialogue` `Action`:
+```jsonc
+{
+  "Name": "Balloon",
+  "Description": "...",
+
+  "Size": {
+    "X": 6,
+    "Y": 2
+  },
+  "DefaultAction": "Dialogue This is a buildable air balloon. Neat!"
+}
+```
 
 
-## MaxDailyConversions
-The maximum number of the input item which can be processed each day.
+### BuildMaterials
+A list of materials required to construct the building. Note that the given `ItemID` values must be an [object id](https://stardewcommunitywiki.com/Modding:Object_data) as [qualified ids](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items) are not supported for `BuildMaterials` until Stardew Valley v1.6.
 
-Each conversion rule has its own individual maximum. For example, you can have one rule that converts 2 items per day and another that converts 5 per day (for a total of 7 items converted daily).
+Each value under `BuildMaterials` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`ItemID` | `true` | The item's object id (such as 428 for [Cloth](https://stardewvalleywiki.com/Cloth)). | `N/A`
+`Amount` | `true` | The amount of the item required. | `0`
 
-**Note:** You can set this to -1 to allow unlimited conversions.
+
+Example usage:
+```jsonc
+{
+  "Name": "Camping Tent",
+  "Description": "A camping tent.",
+
+  "BuildCost": 1000, // Cost in gold
+  "BuildMaterials": [
+    {
+      "ItemID": 428, // This is cloth
+      "Amount": 25
+    },
+    {
+      "ItemID": 388, // This is wood
+      "Amount": 25
+    }
+  ]
+}
+```
+
+
+### BuildingToUpgrade
+The string ID of the building for which this is an upgrade to. You can omit this property to allow constructing it as a new building (i.e not an upgrade).
+
+For a vanilla example, the "Big Coop" building sets this to "Coop".
+
+Example usage, which upgrades from the "Camping Tent" in the example pack:
+```jsonc
+{
+  "Name": "Alternative Camping Tent",
+  "Description": "Another camping tent.",
+
+  "Size": {
+    "X": 5,
+    "Y": 3
+  },
+
+  "BuildDays": 1,
+  "BuildingToUpgrade": "Camping Tent"
+}
+```
+
+
+### EventTiles
+A list of tiles (which trigger upon walking on) that utilize the vanilla `Action` map tile properties and Solid Framework's [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).
+
+Each tile under `EventTiles` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Tile` | `true` | The tile location, starting from the top-left of the building. | `0, 0`
+`Action` | `false` | The vanilla map tile [Action](https://stardewvalleywiki.com/Modding:Maps#Tile_properties). | `N/A`
+`SpecialAction` | `false` | See [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions). | `N/A`
+
+Example usage of `EventTiles`, utilizing the various vanilla `Action` tiles:
+```jsonc
+{
+  "Name": "Warp Pad",
+  "Description": "A warp pad.",
+
+  "Size": {
+    "X": 5,
+    "Y": 4
+  },
+  "SortTileOffset": 3,
+  "CollisionMap": "OXXXO\nXOOOX\nXOOOX\nXOXXX",
+  "FadeWhenBehind": false,
+
+  "EventTiles": [
+    {
+      "Tile": {
+        "X": 1,
+        "Y": 1
+      },
+      "Action": "Dialogue Hello there, @"
+    },
+    {
+      "Tile": {
+        "X": 2,
+        "Y": 2
+      },
+      "Action": "MagicWarp Farmhouse 2 2"
+    },
+    {
+      "Tile": {
+        "X": 3,
+        "Y": 1
+      },
+      "Action": "Warp 2 2 Farmhouse"
+    },
+    {
+      "Tile": {
+        "X": 1,
+        "Y": 2
+      },
+      "Action": "Dialogue [LocalizedText Strings\\StringsFromCSFiles:ShopMenu.cs.11488] This is raw text"
+    }
+  ]
+}
+```
+
+Example usage of `EventTiles`, utilizing a `SpecialAction`:
+```jsonc
+{
+  "Name": "Odd Tree",
+  "Description": "...",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 7,
+    "Y": 3
+  },
+  "CollisionMap": "OOOOOOO\nOOXXXOO\nOOXXXOO",
+  "EventTiles": [
+    {
+      "SpecialAction": {
+        "OpenShop": {
+          "Name": "Dwarf",
+          "Type": "Vanilla"
+        }
+      },
+      "Tile": {
+        "X": 3,
+        "Y": 3
+      }
+    }
+  ]
+}
+```
+
+Example usage of `DefaultSpecialEventAction`, utilizing a `SpecialAction`:
+```jsonc
+{
+  "Name": "Warp Pad",
+  "Description": "....",
+
+  "Size": {
+    "X": 5,
+    "Y": 4
+  },
+  "DefaultSpecialEventAction": {
+    "Warp": {
+      "Map": "Mountain",
+      "DestinationTile": {
+        "X": 99,
+        "Y": 27
+      }
+    }
+  }
+}
+```
+
+### IndoorItemMoves 
+When this building is built as upgrade, interior items will be moved according to the given values.
+
+Each item under `EventTiles` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Source` | `true` | The tile position on which any item will be moved, starting from the top-left of the building. | `0, 0`
+`Destination` | `true` | The tile position to which to move the item, starting from the top-left of the building. | `0, 0`
+`Size` | `false` | The tile size of the area to move, specified as a model with X and Y fields. | `1, 1`
+
+Example usage of `IndoorItemMoves`:
+```jsonc
+{
+  "Name": "Expanded Barn",
+  "Description": "...",
+
+  "Size": {
+    "X": 7,
+    "Y": 7
+  },
+
+  "IndoorMap": "Barn3",
+  "IndoorMapType": "StardewValley.AnimalHouse",
+  "HumanDoor": {
+    "X": 1,
+    "Y": 7
+  },
+
+  "IndoorItemMoves": [
+    {
+      "Source": {
+        "X": 2,
+        "Y": 3
+      },
+      "Destination": {
+        "X": 14,
+        "Y": 8
+      },
+      "Size": {
+        "X": 1,
+        "Y": 1
+      }
+    },
+    {
+      "Source": {
+        "X": 1,
+        "Y": 3
+      },
+      "Destination": {
+        "X": 14,
+        "Y": 7
+      },
+      "Size": {
+        "X": 1,
+        "Y": 2
+      }
+    }
+  ]
+}
+```
+
+### IndoorItems
+A list of items to place (in the building's interior) when construction or upgrading. The `ItemID` can be given as an integer (it will be treated as object) or a [valid qualified item](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items).
+
+Each item under `IndoorItems` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`ItemID` | `true` | An [object id](https://stardewcommunitywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items). | `N/A`
+`Tile` | `true` | The tile position to which to move the item, starting from the top-left of the building. | `0, 0`
+`Indestructible` | `false` | If true, prevents the player from destroying, picking up or moving the item. Only applicable to BigCraftables. | `false`
+
+**Note:** The currently supported qualified item types are: (O) Objects, (BC) BigCraftables and (F) Furniture.
+
+
+Example usage of `IndoorItems`:
+```jsonc
+{
+  "Name": "Expanded Barn",
+  "Description": "...",
+
+  "Size": {
+    "X": 7,
+    "Y": 7
+  },
+
+  "IndoorMap": "Barn3",
+  "IndoorMapType": "StardewValley.AnimalHouse",
+  "HumanDoor": {
+    "X": 1,
+    "Y": 7
+  },
+
+  "IndoorItems": [
+    {
+      "ItemID": "(BC)99",
+      "Tile": {
+        "X": 3,
+        "Y": 3
+      },
+      "Indestructible": true
+    },
+    {
+      "ItemID": "(BC)101",
+      "Tile": {
+        "X": 2,
+        "Y": 3
+      },
+      "Indestructible": false
+    }
+  ]
+}
+```
+
+
+### IndoorMap
+The name of the map to load, without any file extension. This can be the name of a vanilla map (such as "Barn3"), a map loaded via Content Patcher or maps loaded via the `Interiors` folder from Solid Foundation packs.
+
+Example of using a vanilla map:
+```jsonc
+{
+  "Name": "Expanded Barn",
+  "Description": "...",
+
+  "Size": {
+    "X": 7,
+    "Y": 7
+  },
+
+  "IndoorMap": "Barn3",
+  "IndoorMapType": "StardewValley.AnimalHouse",
+  "HumanDoor": {
+    "X": 1,
+    "Y": 7
+  }
+}
+```
+
+Example of using a map loaded via the `Interiors` folder:
+```jsonc
+{
+  "Name": "Striped Tent",
+  "Description": "A striped tent. Can be used to store things.",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 6,
+    "Y": 3
+  },
+  "CollisionMap": "XXXXXX\nXXOOXX\nXXOOXX",
+
+  "IndoorMap": "StripedTent",
+  "TunnelDoors": [
+    {
+      "X": 2,
+      "Y": 2
+    },
+    {
+      "X": 3,
+      "Y": 2
+    }
+  ]
+}
+```
+
+### IndoorMapType
+The full name of the C# location class which will manage the building's interior location. The default value is "StardewValley.GameLocation".
+
+An incomplete list of location classes are as follows:
+* StardewValley.AnimalHouse
+* StardewValley.Locations.Cabin
+* StardewValley.Locations.Cellar
+* StardewValley.Locations.DecoratableLocation
+* StardewValley.Locations.FarmCave
+* StardewValley.Locations.FarmHouse
+* StardewValley.Locations.Shed
+* StardewValley.Locations.SlimeHutch
+
+Example usage:
+```jsonc
+{
+  "Name": "Expanded Barn",
+  "Description": "...",
+
+  "Size": {
+    "X": 7,
+    "Y": 7
+  },
+
+  "IndoorMap": "Barn3",
+  "IndoorMapType": "StardewValley.AnimalHouse",
+  "HumanDoor": {
+    "X": 1,
+    "Y": 7
+  }
+}
+```
+
+
+### TileProperties   
+The [map tile properties](https://stardewvalleywiki.com/Modding:Maps#Known_tile_properties) to be set.
+
+Each property under `TileProperties` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`LayerName` | `true` | The name of the map layer whose tiles to change. | `N/A`
+`Tiles` | `true` | A list of tiles. | `N/A`
+
+
+Each tile under `Tiles` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Tile` | `true` | The tile position, starting from the top-left of the building | `0, 0`
+`Key` | `true` | The tile property name. | `N/A`
+`Value` | `false` | The optional tile value to set (omitting will result it in being null). | `N/A`
+
+
+Example usage:
+```jsonc
+{
+  "Name": "Camping Tent",
+  "Description": "A camping tent.",
+
+  "Size": {
+    "X": 3,
+    "Y": 4
+  },
+  "CollisionMap": "XXX\nXXX\nXXX\nXOX",
+  "TileProperties": [
+    {
+      "LayerName": "Back",
+      "Tiles": [
+        {
+          "Tile": {
+            "X": 0,
+            "Y": 3
+          },
+          "Key": "WaterSource",
+          "Value": "T"
+        }
+      ]
+    }
+  ],
+
+  "IndoorMap": "CustomTent",
+  "TunnelDoors": [
+    {
+      "X": 1,
+      "Y": 3
+    }
+  ]
+}
+```
