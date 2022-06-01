@@ -1,3 +1,19 @@
+`SpecialAction` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`ConditionalActions` | `false` | ... | `N/A`
+`Dialogue` | `false` | ... | `N/A`
+`DialogueWithChoices` | `false` | ... | `N/A`
+`Message` | `false` | ... | `N/A`
+`ModifyFlags` | `false` | ... | `N/A`
+`ModifyInventory` | `false` | ... | `N/A`
+`OpenShop` | `false` | ... | `N/A`
+`Warp` | `false` | ... | `N/A`
+`Condition` | `false` | ... | `N/A`
+`ModDataFlags` | `false` | ... | `N/A`
+
+&nbsp;
+## Usage
 This property is unique to Solid Foundations, allowing for special behaviors when used with the following building properties:
 Property | Description
 ------------ | -------------
