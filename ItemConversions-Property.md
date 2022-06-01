@@ -160,6 +160,8 @@ For example, this converts 1 [Iron Ore](https://stardewvalleywiki.com/Iron_Ore) 
 }
 ```
 
+If `MaxDailyConversions` is set to -1 and `MinutesPerConversion` is used, then every interval of `MinutesPerConversion` will result in all the input being processed.
+
 **Note:** As the in-game time updates in a 10 minute interval, the given value for `MinutesPerConversion` should be an interval of 10.
 
 **Additional Note:** By default, this property is disabled by setting the value -1.
