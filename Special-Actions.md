@@ -42,6 +42,7 @@ Property | Description
 Example usage:
 ```jsonc
 {
+...
   "Dialogue": {
     "Text": "[LocalizedText Strings\\StringsFromCSFiles:ShopMenu.cs.11488] This is raw text"
   }
@@ -69,6 +70,7 @@ Property | Description
 Example usage:
 ```jsonc
 {
+...
   "DialogueWithChoices": {
     "ShuffleResponseOrder": true,
     "Question": "Which is correct?",
