@@ -21,7 +21,7 @@ Property | Description
 `DefaultSpecialAction` <sup>[2](#extendedFeature)</sup> | The default `SpecialAction` if the clicked tile isn't in `ActionTiles`.
 `DefaultSpecialEventAction` <sup>[2](#extendedFeature)</sup> | The default `SpecialAction` if the walked on tile isn't in `EventTiles`.
 `EventTiles` <sup>[2](#extendedFeature)</sup> | [See this page for details](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles).
-`ResponseAction` <sup>[2](#extendedFeature)</sup> | [See this sectrion for details](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ResponseAction).
+`ResponseAction` <sup>[2](#extendedFeature)</sup> | [See this section for details](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ResponseAction).
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
@@ -56,3 +56,24 @@ Property | Description
 ------------ | -------------
 `Text` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
 `SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute.
+
+
+## Message
+Displays a message with an icon, similar to what appears when picking up an item.
+
+`Message` accepts the following properties:
+Property | Description
+------------ | -------------
+`Text` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
+`Icon` | The `MessageType` to display before the message.
+
+### MessageType
+`MessageType` can be one of the following options:
+Name | Description
+------------ | -------------
+`Achievement` | Displays a golden star.
+`Quest` | Displays a gold "!" symbol.
+`Error` | Displays a red "X" symbol.
+`Stamina` | Displays a green "+" symbol.
+`Health` | Displays a red "+" symbol.
+
