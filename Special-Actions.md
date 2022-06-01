@@ -124,12 +124,12 @@ Property | Description | Default
 
 
 ## OpenShop
-Open a vanilla or [Shop Tile Framework](https://www.nexusmods.com/stardewvalley/mods/5005) store.
+Open a vanilla or [Shop Tile Framework](https://www.nexusmods.com/stardewvalley/mods/5005) store (the latter requires STF be installed).
 
 `OpenShop` accepts the following properties:
 Property | Description | Default
 ------------ | ------------- | -------------
-`Name` | The name of the shop to open.<br/>[See this section for a list of vanilla shop names]() | `N/A`
+`Name` | The name of the shop to open.<br/>[See this section for a list of vanilla shop names](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Vanilla-Shop-Names) | `N/A`
 `Type` | Can either be `Vanilla` (for vanilla shops) or `STF` (for Shop Tile Framework shops).  | `Vanilla`
 
 
@@ -153,3 +153,14 @@ Name | Description
 `TravellingMerchant` | ...
 `ToolUpgrades` | Opens Clint's tool upgrade menu.
 `WillyShop` | ...
+
+
+## Warp
+Teleports the player who triggers the `SpecialAction`.
+
+`OpenShop` accepts the following properties:
+Property | Description | Default
+------------ | ------------- | -------------
+`Map` | The name of map to warp to. | `N/A`
+`DestinationTile` | The tile to warp to.  | `0, 0`
+`FacingDirection` | The direction the player will face after warping.  | `1`
