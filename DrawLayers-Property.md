@@ -25,7 +25,7 @@ Property | Required | Description | Default
 
 &nbsp;
 ## Layer Texture
-Each layer has its own= `Texture` property that can be **optionally** specified.
+Each layer has its own `Texture` property that can be **optionally** specified.
 
 If it is given, the framework checks the building's `Sprites` folder to find it match. If there are no matches, it will assume the texture is a vanilla texture (such as `LooseSprites/Cursors`) or a custom texture loaded via some external mod.
 
