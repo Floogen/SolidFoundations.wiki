@@ -8,7 +8,7 @@ Property | Required | Description | Default
 `Texture` <sup>[1](#backported)</sup> | `false` | The name of the texture to use, located under the building's folder.<br/>The name must omit any file extensions. | `N/A`
 `DrawInBackground` <sup>[1](#backported)</sup> | `false` | If true, this layer will be drawn under the base sprite. | `false`
 `SortTileOffset` <sup>[1](#backported)</sup> | `false` | Applies a Y tile offset when rendering the layer (e.g. using a value of 1.1 will treat the layer as if it were 1.1 tiles up the screen). | `0`
-`OnlyDrawIfChestHasContents` <sup>[1](#backported)</sup> | `false` | Accepts a name of a chest within [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property).<br/>If the given chest doesn't have items, then this layer will be skipped. | `N/A`
+`OnlyDrawIfChestHasContents`<sup>[1](#backported)</sup> | `false` | Accepts a name of a chest within [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property).<br/>If the given chest doesn't have items, then this layer will be skipped. | `N/A`
 `FrameCount` <sup>[1](#backported)</sup> | `false` | If greater than 1, then the overlay will be animated automatically. | `1`
 `FramesPerRow` <sup>[1](#backported)</sup> | `false` | If greater than 1, determines how many "frames" to use per row (based on SourceRect). | `-1`
 `FrameDuration` <sup>[1](#backported)</sup> | `false` | The duration that each frame will be played at in milliseconds. | `90`
