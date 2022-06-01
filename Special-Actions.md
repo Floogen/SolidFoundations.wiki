@@ -91,6 +91,7 @@ Property | Description
 Example usage:
 ```jsonc
 {
+...
   "SpecialAction": {
     "ModifyFlags": [
       {
@@ -118,9 +119,39 @@ Can give or take items to the player who triggers the `SpecialAction`.
 Property | Description | Default
 ------------ | ------------- | -------------
 `ItemId` | An [object id](https://stardewcommunitywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items). | `N/A`
-`Quantity` | Determines the amount of the item to give or take. | `1`
+`MinCount` | The minimum of the item to produce. | `1`
+`MaxCount` | The maximum of the item to produce. | `1`
+`Quantity` | Determines the amount of the item to give or take.<br/>Overrides `MinCount` and `MaxCount` if given. | `0`
 `Quality` | Determines the "star" value of the item and can be one of the following values:<br/>0 (no star)<br/>1 (silver)<br/>2 (gold)<br/>4 (iridium) | `0`
 `Operation` | Can either be `Add` (to add the item) or `Remove` (to remove the item). | `Add`
+
+Example usage (adds 1 to 5 gold quality [Starfruits](https://stardewvalleywiki.com/Starfruit)):
+```jsonc
+{
+...
+  "SpecialAction": {
+    "ModifyInventory": {
+      "ItemId": 268,
+      "MinCount": 1,
+      "MinCount": 5,
+      "Quality": 2,
+      "Operation": "Add"
+    },
+    "ModifyFlags": [
+      {
+        "Name": "AttemptedTest",
+        "Type": "Temporary",
+        "Operation": "Add"
+      },
+      {
+        "Name": "PassedTest",
+        "Type": "Temporary",
+        "Operation": "Add"
+      }
+    ]
+  }
+}
+```
 
 
 ## OpenShop
