@@ -49,7 +49,7 @@ Example of a `content.json` targeting the [Balloon](https://github.com/Floogen/S
 }
 ```
 
-### `Data/BuildingsData`
+### About `Data/BuildingsData`
 You'll note in the above example that the Content Patcher `content.json` is targeting `Data/BuildingsData`. This path contains the list of all custom buildings added by Solid Foundations.
 
 **Note:** Targeting `Data/BuildingsData` is [forwards compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility), as it is the game file that will contain the vanilla and custom buildings added via the custom building support coming with [Stardew Valley's v1.6 update](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_buildings).
