@@ -10,4 +10,10 @@ Property | Required | Description | Default
 `DisplayTile` | `false` | Displays a "item ready to collet" bubble at the given tile. Does not display if the value isn't given.  | `-1.0, -1.0`
 `DisplayHeight` | `false` | Adjusts the height of the `DisplayTile`. | `0.0`
 
+&nbsp;
 ## Chest Types
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`Chest` | `true` | Shows the standard chest UI on click. | `N/A`
+`Collect` | `true` | Provides items for the player to collect. Clicking the tile will do nothing (if empty), grab the item directly (if it only contains one item), else show a grab-only inventory UI. | `N/A`
+`Load` | `false` | Accepts items from players for the building to process. | `N/A`
