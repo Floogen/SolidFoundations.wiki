@@ -12,7 +12,7 @@ Property | Required | Description | Default
 `FrameDuration` <sup>[1](#backported)</sup> | `false` | The duration that each frame will be played at in milliseconds. | `90`
 `FramesPerRow` <sup>[1](#backported)</sup> | `false` | If greater than 1, determines how many "frames" to use per row (based on SourceRect).<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#framesperrow-details). | `-1`
 `HideBaseTexture` <sup>[2](#extendedFeature)</sup> | `false` | If true, the original building texture will be hidden. | `-1`
-`ModDataFlags` <sup>[2](#extendedFeature)</sup> | `false` | An list of arbitrary flags to check for. If any fail to match, the overlay will be skipped<br/>[See this section for details](). | `N/A`
+`ModDataFlags` <sup>[2](#extendedFeature)</sup> | `false` | An list of arbitrary flags to check for. If any fail to match, the overlay will be skipped<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags). | `N/A`
 `OnlyDrawIfChestHasContents`<sup>[1](#backported)</sup> | `false` | Accepts a name of a chest within [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property).<br/>If the given chest doesn't have items, then this layer will be skipped. | `N/A`
 `Sequences` <sup>[2](#extendedFeature)</sup> | `false` | A list of [Sequences](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#Sequences), which can be used for more control of the frames played (overrides `FrameCount`). | `0`
 `SortTileOffset` <sup>[1](#backported)</sup> | `false` | Applies a Y tile offset when rendering the layer (e.g. using a value of 1.1 will treat the layer as if it were 1.1 tiles up the screen). | `0`
@@ -31,6 +31,9 @@ Property | Required | Description | Default
 `Duration` | `true` | The duration that each frame will be played at in milliseconds. | `N/A`
 `Condition` | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which determines if the frame will be played or skipped. | `N/A`
 `ModDataFlags` | `false` | An input list of arbitrary flags (often set by [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions)) to check the building for.<br/>The check can be inverted by prefixing `!` before the flag's name (i.e. "!Test" would check if the building doesn't have the "Test" flag). | `N/A`
+
+## ModDataFlags
+
 
 ## FramesPerRow Details
 To give a visual aid for the `FramesPerRow` property, take the example of having a `FrameCount` of 4 and a `FramesPerRow` of 2:
