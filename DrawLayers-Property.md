@@ -25,6 +25,10 @@ Property | Required | Description | Default
 
 &nbsp;
 ## Sequences
+This property allows users to better control how long individual frames are played and whether certain frames played at all (via `Condition` and `ModDataFlags`).
+
+The `Sequence.Frame` property also allows for playing frames out of order, whereas `FrameCount` requires the frames to be played in sequence.
+
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Frame` | `true` | The index of the frame (zero-indexed) to play.<br/>Can utilize `FramesPerRow` to which frames are played. | `N/A`
