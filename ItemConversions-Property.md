@@ -20,7 +20,19 @@ Property | Required | Description | Default
 
 &nbsp;
 ## ProducedItems
-...
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`ItemID` <sup>[1](#backported)</sup> | `true` | An [object id](https://stardewcommunitywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items).  | `N/A`
+`MinCount` <sup>[1](#backported)</sup> | `true` | The minimum of the item to produce. | `0`
+`MaxCount` <sup>[1](#backported)</sup> | `true` | The maximum of the item to produce. | `0`
+`Chance` <sup>[1](#backported)</sup> | `false` | The probability that the item will be produced, as a value between 0.0 (never drops) and 1.0 (always drops). | `1.0`
+`Condition` <sup>[1](#backported)</sup> | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which determines if the output should be created. Defaults to always available. | `N/A`
+`Quality` <sup>[2](#extendedFeature)</sup> | `false` | Determines the "star" value of the item. Can be one of the following values: 0 (no star), 1 (silver), 2 (gold) or 4 (iridium) | `0`
+
+1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
+
+    a. Backported custom building features can be read about on the [official Stardew Valley wiki](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_buildings).
+2. <a name="extendedFeature"> This backported property contains features that are extended by Solid Foundations.
 
 
 ## MaxDailyConversions
