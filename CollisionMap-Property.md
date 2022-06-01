@@ -1,4 +1,4 @@
-`CollisionMap` is an ASCII text block which indicates which of the building's tiles the players can walk onto, where each character can be X (blocked) or O (passable). By default, all tiles are not passable (X).
+`CollisionMap` is a text block which indicates which of the building's tiles the players can walk onto, where each character can be X (blocked) or O (passable). By default, all tiles are not passable (X).
 
 **Note:**  Each "row" of the `CollisionMap` should be separated by a newline `\n` character.
 
