@@ -10,13 +10,94 @@ Property | Required | Description | Default
 `DestinationChest` <sup>[1](#backported)</sup> | `true` | The name of the inventory defined in `Chests` to store output items. | `N/A`
 `ProducedItems` <sup>[1](#backported)</sup> | `true` | The output items produced when an input item is converted.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#ProducedItems) | `N/A`
 `RequiredCount` <sup>[1](#backported)</sup> | `false` | The number of the input item to consume. | `1`
-`MaxDailyConversions` <sup>[1](#backported)</sup> | `false` | The maximum number of the input item which can be processed each day.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#MaxDailyConversions) | `1`
+`MaxDailyConversions`<sup>[1](#backported)</sup> | `false` | The maximum number of the input item which can be processed each day.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#MaxDailyConversions) | `1`
+`MinutesPerConversion`<sup>[2](#extendedFeature)</sup> | `false` | If given, this will be processed every X in-game minutes (in intervals of 10).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#MinutesPerConversion) | `-1`
+`RefreshMaxDailyConversions`<sup>[2](#extendedFeature)</sup> | `false` | If true, this `ItemConversions` will refresh once `MaxDailyConversions` has been reached.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#RefreshMaxDailyConversions) | `false`
+
 
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
     a. Backported custom building features can be read about on the [official Stardew Valley wiki](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_buildings).
 2. <a name="extendedFeature"> This backported property contains features that are extended by Solid Foundations.
+
+
+Example usage (converts 1 Iron Ore into 1 to 5 Iron Bars up to 10 times every 20 in-game minutes):
+```jsonc
+{
+  "Name": "Forge",
+  "Description": "...",
+  "DrawShadow": false,
+
+  "SourceRect": "0 0 160 160",
+  "Size": {
+    "X": 10,
+    "Y": 10
+  },
+  "SortTileOffset": 10,
+
+  "ActionTiles": [
+    {
+      "Tile": {
+        "X": 4,
+        "Y": 3
+      },
+      "Action": "BuildingChest Input"
+    },
+    {
+      "Tile": {
+        "X": 5,
+        "Y": 3
+      },
+      "Action": "BuildingChest Output"
+    }
+  ],
+  "Chests": [
+    {
+      "Name": "Input",
+      "Type": "Load",
+      "Sound": "Ship",
+      "InvalidItemMessage": "The forge can't process this.",
+      "InvalidCountMessage": "You don't have the minimum required amount for this to be processed.",
+      "ChestFullMessage": "The forge is full.",
+      "DisplayTile": "-1, -1",
+      "DisplayHeight": 0.0
+    },
+    {
+      "Name": "Output",
+      "Type": "Collect",
+      "Sound": null,
+      "InvalidItemMessage": null,
+      "InvalidCountMessage": null,
+      "ChestFullMessage": null,
+      "DisplayTile": "4.4, 3.5",
+      "DisplayHeight": 1.5
+    }
+  ],
+  "ItemConversions": [
+    {
+      "RequiredTags": [
+        "id_o_380"
+      ],
+      "RequiredCount": 1,
+      "MaxDailyConversions": 10,
+      "MinutesPerConversion": 20,
+      "RefreshMaxDailyConversions": true,
+      "SourceChest": "Input",
+      "DestinationChest": "Output",
+      "ProducedItems": [
+        {
+          "ItemID": "335",
+          "MinCount": 1,
+          "MaxCount": 5,
+          "Chance": 1.0,
+          "Condition": null
+        }
+      ]
+    }
+  ]
+}
+```
 
 &nbsp;
 ## ProducedItems
@@ -41,3 +122,52 @@ The maximum number of the input item which can be processed each day.
 Each conversion rule has its own individual maximum. For example, you can have one rule that converts 2 items per day and another that converts 5 per day (for a total of 7 items converted daily).
 
 **Note:** You can set this to -1 to allow unlimited conversions.
+
+
+## MinutesPerConversion
+The number of in-game minutes required for the `ItemConversions` rule to be processed.
+
+Can optionally be paired with `RefreshMaxDailyConversions` to allow for vanilla machine-like behavior (like the [Charcoal Kiln](https://stardewvalleywiki.com/Charcoal_Kiln)).
+
+If `RefreshMaxDailyConversions` isn't used, the machine will process inputs until `MaxDailyConversions` is reached.
+
+For example:
+```jsonc
+{
+  ...
+  "ItemConversions": [
+    {
+      "RequiredTags": [
+        "id_o_380"
+      ],
+      "RequiredCount": 1,
+      "MaxDailyConversions": 10,
+      "MinutesPerConversion": 20,
+      "RefreshMaxDailyConversions": true,
+      "SourceChest": "Input",
+      "DestinationChest": "Output",
+      "ProducedItems": [
+        {
+          "ItemID": "335",
+          "MinCount": 1,
+          "MaxCount": 5,
+          "Chance": 1.0,
+          "Condition": null
+        }
+      ]
+    }
+  ]
+}
+```
+
+**Note:** As the in-game time updates in a 10 minute interval, the given value for `MinutesPerConversion` should be an interval of 10.
+
+**Additional Note:** By default, this property is disabled by setting the value -1.
+
+
+## RefreshMaxDailyConversions
+Refreshes the `ItemConversions` rule once `MaxDailyConversions` has been reached.
+
+This property is useful when paired with `MinutesPerConversion`, as it is allows for machine-like behavior in that it can produce items continiously throughout the day (rather than just at the start of the day).
+
+**Note:** `RefreshMaxDailyConversions` does nothing if `MaxDailyConversions` is set to -1.
