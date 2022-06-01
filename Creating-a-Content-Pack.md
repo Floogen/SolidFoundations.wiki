@@ -37,7 +37,9 @@ A **Solid Foundations** content pack consists of the following structure:
 │   │
 │   ├── Forge
 │   │   ├── building.json
-│   │   └── building.png
+│   │   ├── building.png
+│   │   └── Sprites
+│   │       └── lava_animations.png
 │   │
 │   └── Warp Pad
 │       ├── building.json
@@ -115,6 +117,8 @@ For example:
     ├── Forge
     │   ├── building.json
     │   └── building.png
+    │   └── Sprites
+    │       └── lava_animations.png
     │
     └── Warp Pad
         ├── building.json
