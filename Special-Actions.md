@@ -58,6 +58,78 @@ Property | Description
 `SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute.
 
 
+Example usage:
+```jsonc
+{
+  "DialogueWithChoices": {
+    "ShuffleResponseOrder": true,
+    "Question": "Which is correct?",
+    "Responses": [
+      {
+        "Text": "This is correct!",
+        "SpecialAction": {
+          "ModifyFlags": [
+            {
+              "Name": "AttemptedTest",
+              "Type": "Temporary",
+              "Operation": "Add"
+            },
+            {
+              "Name": "PassedTest",
+              "Type": "Temporary",
+              "Operation": "Add"
+            }
+          ],
+          "Dialogue": {
+            "Text": "Well done!"
+          },
+          "ModifyInventory": {
+            "ItemId": 268,
+            "Quantity": 5,
+            "Quality": 2,
+            "Operation": "Add"
+          }
+        }
+      },
+      {
+        "Text": "This isn't correct!",
+        "SpecialAction": {
+          "Dialogue": {
+            "Text": "Hm, that isn't right. Try again tomorrow!"
+          },
+          "ModifyFlags": [
+            {
+              "Name": "AttemptedTest",
+              "Type": "Temporary",
+              "Operation": "Add"
+            }
+          ]
+        }
+      },
+      {
+        "Text": "This is also not correct...",
+        "SpecialAction": {
+          "Dialogue": {
+            "Text": "Hm, that isn't right. Try again tomorrow!"
+          },
+          "ModifyFlags": [
+            {
+              "Name": "AttemptedTest",
+              "Type": "Temporary",
+              "Operation": "Add"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ModDataFlags": [
+    "!AttemptedTest"
+  ]
+}
+```
+
+
 ## Message
 Displays a message with an icon, similar to what appears when picking up an item.
 
@@ -186,6 +258,19 @@ Name | Description
 `WillyShop` | ...
 
 
+Example usage (opens the `DwarfShop`):
+```jsonc
+{
+...
+  "SpecialAction": {
+    "OpenShop": {
+      "Name": "DwarfShop",
+      "Type": "Vanilla"
+    }
+  }
+}
+```
+
 ## Warp
 Teleports the player who triggers the `SpecialAction`.
 
@@ -195,3 +280,25 @@ Property | Description | Default
 `Map` | The name of map to warp to. | `N/A`
 `DestinationTile` | The tile to warp to.  | `0, 0`
 `FacingDirection` | The direction the player will face after warping.  | `1`
+
+Example usage (teleports the player to the Mountain):
+```jsonc
+{
+...
+  "Warp": {
+    "Map": "Mountain",
+    "DestinationTile": {
+      "X": 99,
+      "Y": 27
+    }
+  },
+  "SpecialAction": {
+    "ModifyFlags": [
+      {
+        "Name": "PassedTest",
+        "Operation": "Remove"
+      }
+    ]
+  }
+}
+```
