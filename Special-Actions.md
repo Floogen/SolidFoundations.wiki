@@ -77,3 +77,13 @@ Name | Description
 `Stamina` | Displays a green "+" symbol.
 `Health` | Displays a red "+" symbol.
 
+
+## ModifyFlags
+Accepts a list of `ModifyModDataAction`.
+
+`ModifyModDataAction` accepts the following properties:
+Property | Description
+------------ | -------------
+`Name` | The arbitrary name of the flag to change.
+`Type` | Can either be `Temporary` (removed at the start of the day) or `Permanent` (kept until removed).<br/>Only used with `Operation.Add`
+`Operation` | Can either be `Add` (to add the flag) or `Remove` (to remove the flag).
