@@ -39,6 +39,15 @@ Property | Description
 ------------ | -------------
 `Text` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
 
+Example usage:
+```jsonc
+{
+  "Dialogue": {
+    "Text": "[LocalizedText Strings\\StringsFromCSFiles:ShopMenu.cs.11488] This is raw text"
+  }
+}
+```
+
 
 ## DialogueWithChoices
 Displays a question with a list of `ResponseAction` that the user can pick from.
@@ -56,7 +65,6 @@ Property | Description
 ------------ | -------------
 `Text` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
 `SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute.
-
 
 Example usage:
 ```jsonc
@@ -257,7 +265,6 @@ Name | Description
 `ToolUpgrades` | Opens Clint's tool upgrade menu.
 `WillyShop` | ...
 
-
 Example usage (opens the `DwarfShop`):
 ```jsonc
 {
@@ -270,6 +277,7 @@ Example usage (opens the `DwarfShop`):
   }
 }
 ```
+
 
 ## Warp
 Teleports the player who triggers the `SpecialAction`.
