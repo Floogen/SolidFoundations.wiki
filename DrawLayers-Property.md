@@ -10,7 +10,7 @@ Property | Required | Description | Default
 `DrawInBackground` <sup>[1](#backported)</sup> | `false` | If true, this layer will be drawn under the base sprite. | `false`
 `FrameCount` <sup>[1](#backported)</sup> | `false` | If greater than 1, then the overlay will be animated automatically. | `1`
 `FrameDuration` <sup>[1](#backported)</sup> | `false` | The duration that each frame will be played at in milliseconds. | `90`
-`FramesPerRow` <sup>[1](#backported)</sup> | `false` | If greater than 1, determines how many "frames" to use per row (based on SourceRect).<br/>[See this section for more details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#framesperrow-details). | `-1`
+`FramesPerRow` <sup>[1](#backported)</sup> | `false` | If greater than 1, determines how many "frames" to use per row (based on SourceRect).<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#framesperrow-details). | `-1`
 `HideBaseTexture` <sup>[2](#extendedFeature)</sup> | `false` | If true, the original building texture will be hidden. | `-1`
 `ModDataFlags` <sup>[2](#extendedFeature)</sup> | `false` | An list of arbitrary flags to check for. If any fail to match, the overlay will be skipped<br/>[See this section for details](). | `N/A`
 `OnlyDrawIfChestHasContents`<sup>[1](#backported)</sup> | `false` | Accepts a name of a chest within [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property).<br/>If the given chest doesn't have items, then this layer will be skipped. | `N/A`
