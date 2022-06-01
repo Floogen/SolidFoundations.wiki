@@ -15,5 +15,5 @@ Property | Required | Description | Default
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Chest` | `true` | Shows the standard chest UI on click. | `N/A`
-`Collect` | `true` | Provides items for the player to collect. Clicking the tile will do nothing (if empty), grab the item directly (if it only contains one item), else show a grab-only inventory UI. | `N/A`
+`Collect` | `true` | Provides items for the player to collect. If empty, nothing will happen. Otherwise the player will grab the item directly (if it only contains one item) or be shown a grab-only inventory UI. | `N/A`
 `Load` | `false` | Accepts items from players for the building to process. | `N/A`
