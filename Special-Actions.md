@@ -1,4 +1,4 @@
-This property is a feature unique to Solid Foundations, allowing for special behaviors when used with the following building properties:
+This property is unique to Solid Foundations, allowing for special behaviors when used with the following building properties:
 Property | Description
 ------------ | -------------
 `ActionTile` <sup>[1](#backported)</sup> | [See this page for details](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles).
