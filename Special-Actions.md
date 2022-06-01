@@ -21,6 +21,7 @@ Property | Description
 `DefaultSpecialAction` <sup>[2](#extendedFeature)</sup> | The default `SpecialAction` if the clicked tile isn't in `ActionTiles`.
 `DefaultSpecialEventAction` <sup>[2](#extendedFeature)</sup> | The default `SpecialAction` if the walked on tile isn't in `EventTiles`.
 `EventTiles` <sup>[2](#extendedFeature)</sup> | [See this page for details](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles).
+`ResponseAction` <sup>[2](#extendedFeature)</sup> | [See this sectrion for details](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ResponseAction).
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
@@ -31,7 +32,27 @@ Property | Description
 &nbsp;
 # Details
 ## Dialogue
+Displays simple message according to the given `Text` property.
+
 `Dialogue` accepts the following properties:
 Property | Description
 ------------ | -------------
 `Text` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
+
+
+## DialogueWithChoices
+Displays a question with a list of `ResponseAction` that the user can pick from.
+
+`DialogueWithChoices` accepts the following properties:
+Property | Description | Default
+------------ | ------------- | -------------
+`Question` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display. | `N/A`
+`Responses` | A list of `ResponseAction` to offer to the player. | `N/A`
+`ShuffleResponseOrder` | If true, will arbitrarily shuffle the order of the responses.<br/>Otherwise the order will be how they are listed in `Responses`. | `false`
+
+### ResponseAction
+`ResponseAction` accepts the following properties:
+Property | Description
+------------ | -------------
+`Text` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
+`SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute.
