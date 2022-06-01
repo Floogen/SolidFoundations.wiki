@@ -38,6 +38,56 @@ This property accepts a list of arbitary strings which are validated to see if t
 
 Flag checks can be inverted by prefixing `!` before the flag's name (i.e. "!Test" would check if the building **does not** have the "Test" flag).
 
+Example usage:
+```jsonc
+{
+  "Name": "Forgotten Shrine",
+  "Description": "???",
+  "DrawShadow": false,
+  "FadeWhenBehind": false,
+
+  "SourceRect": "0 0 48 48",
+  "Size": {
+    "X": 3,
+    "Y": 2
+  },
+  "DrawLayers": [
+    {
+      "SourceRect": "48 32 16 16",
+      "DrawPosition": {
+        "X": 16,
+        "Y": 28
+      },
+      "DrawInBackground": false,
+      "SortTileOffset": 0,
+      "Sequences": [
+        {
+          "Frame": 0,
+          "Duration": 100
+        },
+        {
+          "Frame": 1,
+          "Duration": 100
+        },
+        {
+          "Frame": 2,
+          "Duration": 100
+        },
+        {
+          "Frame": 3,
+          "Duration": 100
+        }
+      ],
+      "ModDataFlags": [
+        "PassedTest"
+      ]
+    }
+  ]
+}
+```
+
+The above example only plays the `Sequence` if the building contains the "PassedTest" flag, which is set by a response within `DefaultSpecialAction`.
+
 &nbsp;
 ## FramesPerRow Details
 To give a visual aid for the `FramesPerRow` property, take the example of having a `FrameCount` of 4 and a `FramesPerRow` of 2:
