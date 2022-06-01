@@ -15,6 +15,7 @@ Solid Foundations content packs are compatible with other SF packs, meaning you 
 5. Create a `building.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties).
 6. Create a `building.png` under the same sub-folder.
 7. Optionally create a `Skins` folder under the created sub-folder. See the [building skins](https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#skins-json-example) section for more details.
+8. Optionally create a `Sprites` folder under the created sub-folder. See the [draw layers](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property) page for more details.
 
 ### Tip: Reloading SF Packs
 It is highly recommended to utilize the [SMAPI command](https://github.com/Floogen/SolidFoundations/wiki/SMAPI-Commands#reloading) `sf_reload` while building your Solid Foundations content pack. This allows for reloading your content pack while playing Stardew Valley, skipping the need to restart the game for every change you make.
