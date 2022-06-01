@@ -87,3 +87,26 @@ Property | Description
 `Name` | The arbitrary name of the flag to change.
 `Type` | Can either be `Temporary` (removed at the start of the day) or `Permanent` (kept until removed).<br/>Only used with `Operation.Add`
 `Operation` | Can either be `Add` (to add the flag) or `Remove` (to remove the flag).
+
+Example usage:
+```jsonc
+{
+  "SpecialAction": {
+    "ModifyFlags": [
+      {
+        "Name": "AttemptedTest",
+        "Type": "Temporary",
+        "Operation": "Add"
+      },
+      {
+        "Name": "FailedTest",
+        "Type": "Permanent",
+        "Operation": "Remove"
+      }
+    ],
+    "Dialogue": {
+      "Text": "Well done!"
+    }
+  }
+}
+```
