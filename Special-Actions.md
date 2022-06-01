@@ -31,3 +31,7 @@ Property | Description
 &nbsp;
 # Details
 ## Dialogue
+`Dialogue` accepts the following properties:
+Property | Description
+------------ | -------------
+`Text` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
