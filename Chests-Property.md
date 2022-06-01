@@ -12,8 +12,8 @@ Property | Required | Description | Default
 
 &nbsp;
 ## Chest Types
-Property | Required | Description | Default
------------- | ------------- | ------------- | -------------
-`Chest` | `true` | Shows the standard chest UI on click. | `N/A`
-`Collect` | `true` | Provides items for the player to collect. If empty, nothing will happen. Otherwise the player will grab the item directly (if it only contains one item) or be shown a grab-only inventory UI. | `N/A`
-`Load` | `false` | Accepts items from players for the building to process. | `N/A`
+Property | Description
+------------ | -------------
+`Chest` | Shows the standard chest UI on click.
+`Collect` | Provides items for the player to collect. If empty, nothing will happen. Otherwise the player will grab the item directly (if it only contains one item) or be shown a grab-only inventory UI.
+`Load` | Accepts items from players for the building to process.
