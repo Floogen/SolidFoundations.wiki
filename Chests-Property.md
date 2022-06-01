@@ -1,4 +1,4 @@
-Chests have the following properties:
+`Chests` have the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | `true` | The name of the chest, to be used by [ItemConversion](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property).<br/>Must be unique against other chests for this building. | `N/A`
