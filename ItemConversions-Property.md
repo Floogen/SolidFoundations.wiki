@@ -22,7 +22,7 @@ Property | Required | Description | Default
 2. <a name="extendedFeature"> This backported property contains features that are extended by Solid Foundations.
 
 
-Example usage (converts 1 Iron Ore into 1 to 5 Iron Bars up to 10 times every 20 in-game minutes):
+Example usage (converts 1 [Iron Ore](https://stardewvalleywiki.com/Iron_Ore) into 1 to 5 [Iron Bars](https://stardewvalleywiki.com/Iron_Bar) up to 10 times every 20 in-game minutes):
 ```jsonc
 {
   "Name": "Forge",
@@ -129,9 +129,9 @@ The number of in-game minutes required for the `ItemConversions` rule to be proc
 
 Can optionally be paired with `RefreshMaxDailyConversions` to allow for vanilla machine-like behavior (like the [Charcoal Kiln](https://stardewvalleywiki.com/Charcoal_Kiln)).
 
-If `RefreshMaxDailyConversions` isn't used, the machine will process inputs until `MaxDailyConversions` is reached.
+If `RefreshMaxDailyConversions` isn't used, the machine will process inputs until `MaxDailyConversions` is reached. Once the limit is hit, the rule won't resume until the next day.
 
-For example:
+For example, this `ItemConversions` converts 1 [Iron Ore](https://stardewvalleywiki.com/Iron_Ore) into 1 [Iron Bars](https://stardewvalleywiki.com/Iron_Bar) every 20 in-game minutes and will stop once it has processed the ores 5 times:
 ```jsonc
 {
   ...
@@ -141,16 +141,16 @@ For example:
         "id_o_380"
       ],
       "RequiredCount": 1,
-      "MaxDailyConversions": 10,
+      "MaxDailyConversions": 5,
       "MinutesPerConversion": 20,
-      "RefreshMaxDailyConversions": true,
+      "RefreshMaxDailyConversions": false,
       "SourceChest": "Input",
       "DestinationChest": "Output",
       "ProducedItems": [
         {
           "ItemID": "335",
           "MinCount": 1,
-          "MaxCount": 5,
+          "MaxCount": 1,
           "Chance": 1.0,
           "Condition": null
         }
