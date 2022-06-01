@@ -9,3 +9,7 @@ Property | Required | Description | Default
 `ProducedItems` <sup>[1](#backported)</sup> | `true` | The output items produced when an input item is converted.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#ProducedItems) | `N/A`
 `RequiredCount` <sup>[1](#backported)</sup> | `false` | ... | `N/A`
 `MaxDailyConversions` <sup>[1](#backported)</sup> | `false` | ... | `N/A`
+
+&nbsp;
+## ProducedItems
+...
