@@ -13,3 +13,15 @@ Property | Required | Description | Default
 `FramesPerRow` | `false` | If greater than 1, determines how many "frames" to use per row (based on SourceRect). | `-1`
 `FrameDuration` | `false` | The duration that each frame will be played at in milliseconds. | `90`
 `AnimalDoorOffset` | `false` | A pixel offset applied to the draw layer when the animal door is open.<br/>While the door is opening, the percentage open is applied to the offset (e.g. 50% open = 50% offset). | `0, 0`
+
+### FramesPerRow Details
+To give a visual aid for the `FramesPerRow` property, take the example of having a `FrameCount` of 4 and a `FramesPerRow` of 2:
+
+```
+┌───┬───┐
+│ 1 │ 2 │
+├───┼───┤
+│ 3 │ 4 │
+└───┴───┘
+```
+
