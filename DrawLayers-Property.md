@@ -31,7 +31,7 @@ If it is given, the framework checks the building's `Sprites` folder to find it 
 
 If it isn't given, the layer will use the building's base texture.
 
-**Note: The texture's name should not contain the file's extension.
+**Note:** The texture's name should not contain the file's extension.
 
 &nbsp;
 ## Sequences
