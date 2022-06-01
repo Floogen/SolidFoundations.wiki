@@ -12,7 +12,7 @@ Property | Required | Description
 `Condition` | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which determines if the frame will be played or skipped.
 `ModDataFlags` | `false` | A list of arbitrary flags to check for. If any fail to match, the frame will be skipped<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags).
 
-&nbsp;
+
 ## Usage
 This property is unique to Solid Foundations, allowing for special behaviors when used with the following building properties:
 Property | Description
@@ -26,3 +26,8 @@ Property | Description
 
     a. Backported custom building features can be read about on the [official Stardew Valley wiki](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_buildings).
 2. <a name="extendedFeature"> This property is provided by Solid Foundations.
+
+
+&nbsp;
+# Details
+## Dialogue
