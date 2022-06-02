@@ -1,7 +1,7 @@
 `SpecialAction` has the following properties:
 Property | Required | Description
 ------------ | ------------- | -------------
-`BroadcastAction` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Broadcast).
+`Broadcast` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Broadcast).
 `ConditionalActions` | `false` | A list of `SpecialAction` which executes the first one that is true for their `Condition` and `ModDataFlags`.
 `Dialogue` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Dialogue)
 `DialogueWithChoices` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#DialogueWithChoices)
@@ -44,8 +44,8 @@ Example usage:
 ```jsonc
 {
 ...
-  "Dialogue": {
-    "Text": "[LocalizedText Strings\\StringsFromCSFiles:ShopMenu.cs.11488] This is raw text"
+  "Broadcast": {
+    "Message": "Arbitrary text here!"
   }
 }
 ```
