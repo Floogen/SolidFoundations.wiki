@@ -4,6 +4,7 @@ The framework may experience changes in its required structure or logic, in orde
 
 Some features will not be backported, either due to limitations of the framework or being out of scope for the required changes needed to backport the feature. The properties [affected can be found here](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#properties-not-backported).
 
+&nbsp;
 # What does Forward Compatibility really mean?
 By matching the upcoming custom building changes in Stardew Valley v1.6, Solid Foundations helps ensure that any SF packs made will be compatible with the game's v1.6 update.
 
