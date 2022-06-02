@@ -2,7 +2,7 @@ Solid Foundations was built with the idea of being forward compatible with the u
 
 The framework may experience changes in its required structure or logic, in order to match against any changes made in SDV's v1.6 alpha/beta. Any breaking changes will be worked around to prevent existing SF packs from breaking.
 
-Some features will not be backported, either due to limitations of the framework or being out of scope for the required changes needed to backport the feature. The properties [affected can be found here](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#properties-not-backported).
+Some features will not be backported, either due to limitations of the framework or being out of scope for the required changes needed to backport the feature. The properties [affected can be found here](https://github.com/Floogen/SolidFoundations/wiki/Framework-Limitations).
 
 &nbsp;
 # What does Forward Compatibility really mean?
