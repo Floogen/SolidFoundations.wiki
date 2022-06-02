@@ -35,7 +35,7 @@ Property | Description
 ## Broadcast
 Broadcasts a message to any SMAPI mod hooked into the Solid Foundation's `BroadcastSpecialActionTriggered` [API event](https://github.com/Floogen/SolidFoundations/wiki/Solid-Foundations-API).
 
-`Dialogue` accepts the following properties:
+`Broadcast` accepts the following **optional** property:
 Property | Description
 ------------ | -------------
 `Message` | An arbitrary string value to be sent to any hooked-in SMAPI mods.
