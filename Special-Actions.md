@@ -52,19 +52,19 @@ Example usage:
 
 
 ## Dialogue
-Displays simple message according to the given `Text` property.
+Displays a series of text according to the given `Text` property.
 
 `Dialogue` accepts the following properties:
 Property | Description
 ------------ | -------------
-`Text` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
+`Text` | Accepts a list of [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
 
 Example usage:
 ```jsonc
 {
 ...
   "Dialogue": {
-    "Text": "[LocalizedText Strings\\StringsFromCSFiles:ShopMenu.cs.11488] This is raw text"
+    "Text": [ "[LocalizedText Strings\\StringsFromCSFiles:ShopMenu.cs.11488] This is raw text" ]
   }
 }
 ```
