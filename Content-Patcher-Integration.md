@@ -49,6 +49,8 @@ Example of a `content.json` targeting the [Balloon](https://github.com/Floogen/S
 }
 ```
 
+More examples can be found in the [Content Patcher portion of the example pack](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BCP%5D%20Example%20Pack/content.json).
+
 ### About `Data/BuildingsData`
 You'll note in the above example that the Content Patcher `content.json` is targeting `Data/BuildingsData`. This path contains the list of all custom buildings added by Solid Foundations.
 
