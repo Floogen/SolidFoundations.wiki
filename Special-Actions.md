@@ -39,7 +39,7 @@ Broadcasts a message to any SMAPI mod hooked into the Solid Foundation's `Broadc
 Property | Description
 ------------ | -------------
 `Message` | An arbitrary string value to be sent to any hooked-in SMAPI mods.
-`SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute.
+`SpecialAction` | An optional [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute.
 
 Example usage:
 ```jsonc
