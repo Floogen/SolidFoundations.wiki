@@ -45,8 +45,8 @@ Property | Required | Description | Default
 `Frame` | `true` | The index of the frame (zero-indexed) to play.<br/>Can utilize `FramesPerRow` to which frames are played. | `N/A`
 `Duration` | `true` | The duration that each frame will be played at in milliseconds. | `N/A`
 `Condition` | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which determines if the frame will be played or skipped. | `N/A`
-`ModDataFlags` | `false` | A list of arbitrary flags to check for. If any fail to match, the frame will be skipped<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags). | `N/A`
-`ModifyFlags` | `false` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyFlags) which allows for the setting of arbitrary building flags. | `N/A`
+`ModDataFlags` | `false` | A list of arbitrary building flags to check for. If any fail to match, the frame will be skipped<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags). | `N/A`
+`ModifyFlags` | `false` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyFlags) which allows for the manipulation of arbitrary flags associated to the building. | `N/A`
 
 &nbsp;
 ## ModDataFlags
