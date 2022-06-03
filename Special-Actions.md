@@ -39,6 +39,7 @@ Broadcasts a message to any SMAPI mod hooked into the Solid Foundation's `Broadc
 Property | Description
 ------------ | -------------
 `Message` | An arbitrary string value to be sent to any hooked-in SMAPI mods.
+`SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute.
 
 Example usage:
 ```jsonc
@@ -58,6 +59,7 @@ Displays simple message according to the given `Text` property.
 Property | Description
 ------------ | -------------
 `Text` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
+`SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute.
 
 Example usage:
 ```jsonc
@@ -168,6 +170,7 @@ Property | Description
 ------------ | -------------
 `Text` | Accepts a [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
 `Icon` | The `MessageType` to display before the message.
+`SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute.
 
 ### MessageType
 `MessageType` can be one of the following options:
@@ -226,6 +229,7 @@ Property | Description | Default
 `Quantity` | Determines the amount of the item to give or take.<br/>Overrides `MinCount` and `MaxCount` if given. | `0`
 `Quality` | Determines the "star" value of the item and can be one of the following values:<br/>0 (no star)<br/>1 (silver)<br/>2 (gold)<br/>4 (iridium) | `0`
 `Operation` | Can either be `Add` (to add the item) or `Remove` (to remove the item). | `Add`
+`SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute. | `N/A`
 
 Example usage (adds 1 to 5 gold quality [Starfruits](https://stardewvalleywiki.com/Starfruit)):
 ```jsonc
@@ -264,6 +268,7 @@ Property | Description | Default
 ------------ | ------------- | -------------
 `Name` | The name of the shop to open.<br/>[See this section for a list of vanilla shop names](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Vanilla-Shop-Names) | `N/A`
 `Type` | Can either be `Vanilla` (for vanilla shops) or `STF` (for Shop Tile Framework shops).  | `Vanilla`
+`SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute. | `N/A`
 
 
 ### Vanilla Shop Names
@@ -310,6 +315,7 @@ Property | Description | Default
 `Map` | The name of map to warp to. | `N/A`
 `DestinationTile` | The tile to warp to.  | `0, 0`
 `FacingDirection` | The direction the player will face after warping.  | `1`
+`SpecialAction` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute. | `N/A`
 
 Example usage (teleports the player to the Mountain):
 ```jsonc
