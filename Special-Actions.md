@@ -58,6 +58,7 @@ Displays a series of text according to the given `Text` property.
 Property | Description
 ------------ | -------------
 `Text` | Accepts a list of [tokenizable string](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Tokenizable_string_format) to display.
+`ActionAfterDialogue` | Optional [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute after the dialogue box closes.
 
 Example usage:
 ```jsonc
