@@ -2,7 +2,7 @@
 Property | Required | Description
 ------------ | ------------- | -------------
 `Broadcast` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Broadcast).
-`ConditionalActions` | `false` | A list of `SpecialAction` which executes the first one that is true for their `Condition` and `ModDataFlags`.
+`ConditionalActions` | `false` | A list of `SpecialActions` which executes the first one that is true for their `Condition` and `ModDataFlags`.
 `Dialogue` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Dialogue)
 `DialogueWithChoices` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#DialogueWithChoices)
 `Message` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Message)
