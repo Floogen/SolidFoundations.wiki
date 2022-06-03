@@ -214,6 +214,8 @@ Example usage:
 }
 ```
 
+**Note:** `ModifyFlags` is always executed first, if paired with other `SpecialActions`.
+
 ## ModifyInventory
 Can give or take items to the player who triggers the `SpecialAction`.
 
