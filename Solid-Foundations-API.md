@@ -2,15 +2,25 @@
 The API allows mod authors to hook into the [Broadcast](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Broadcast) `SpecialAction`, enabling SMAPI mods to integrate with custom buildings to add interesting behaviors.
 
 ## Connecting to the API
-To utilize Solid Foundations's API, you will need to create a SMAPI mod. From there, copy [Solid Foundations API's interface](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Framework/Interfaces/Internal/Api.cs) to your project.
+To utilize [Solid Foundations's API](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Framework/Interfaces/Internal/Api.cs), you will need to create a SMAPI mod. Next you'll need to [download the latest version]() of Solid Foundations and add it to your mod folder. 
 
-You can find more detailed instructions on [Stardew Valley's wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Integrations#Using_an_API).
+From there, add a reference to the downloaded `SolidFoundations.dll` in Visual Studio by right clicking "Dependencies" and selecting "Add Project Reference".
+
+![](https://imgur.com/7j8Ot1C.png)
+
+Lastly, you'll want to right click the imported reference `SolidFoundations` and click "Properties". In the aforementioned "Properties" window, set the "Copy Local" to "No".
+
+![](https://imgur.com/92MdUyL.png)
+
+You can more details on [Stardew Valley's wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Integrations#Using_an_API).
 
 ## Using the API
 Once you've connected to the API, you can simply hook into any of the events and methods found in the interface.
 
 For example, hooking into the `BroadcastSpecialActionTriggered` event allows mod authors to detect when the [Broadcast](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Broadcast) `SpecialAction` is called:
 ```csharp
+using SolidFoundations.Framework.Interfaces.Internal;
+
 public void HookIntoAPI()
 {
     var api = Helper.ModRegistry.GetApi<IApi>(this.ModManifest.UniqueID);
