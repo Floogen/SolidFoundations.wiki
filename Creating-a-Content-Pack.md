@@ -1,5 +1,12 @@
 A content pack for **Solid Foundations** (SF) allows mod authors to create custom buildings with the following benefits:
-* ...
+* Dynamic, animation-supported texture overlays, with optional conditions
+* Custom interiors
+* Item production via user-defined rules
+* Building skin variation
+* Custom material cost and build rules
+* Custom exterior collision
+* Dynamic "touch" and "walk" player actions (such as warping when player walks on a tile)
+* ...and much more!
 
 Solid Foundations content packs are compatible with other SF packs, meaning you can have as many custom buildings as you would like!
 
