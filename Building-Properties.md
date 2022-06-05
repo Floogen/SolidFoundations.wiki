@@ -15,6 +15,7 @@ Property | Required | Description | Default
 `AnimalDoorCloseSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is closed. Disabled by default. | `N/A`
 `AnimalDoorOpenDuration` <sup>[1](#backported)</sup> | `false` | The duration of the open animation for the animal door, measured in milliseconds. If omitted, the door switches to the open state instantly.  | `N/A`
 `AnimalDoorOpenSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is opened. Disabled by default. | `N/A`
+`AuxiliaryHumanDoors` <sup>[3](#extendedFeature)</sup> | `false` | Accepts a list of positions that can be clicked to warp into the building interior.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AuxiliaryHumanDoors) | `N/A`  | `0`
 `BuildCondition` <sup>[1](#backported)</sup> | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which indicates if the building should be available in the construction menu. Defaults to always available. | `N/A`
 `BuildCost` <sup>[1](#backported)</sup> | `false` | The gold required to construct the building. | `0`
 `BuildDays` <sup>[1](#backported)</sup> | `false` | The days required to construct the building. If using 0, the building will be built immediately. | `0`
@@ -40,6 +41,7 @@ Property | Required | Description | Default
 `MaxOccupants` | `false` |  The maximum number of animals who can live in this building. | `20`
 `Metadata` <sup>[1](#backported)</sup> | `false` | A list of custom properties applied to the building on construction, which can optionally be overridden per-skin in the Skins field. | `N/A`
 `ModData` <sup>[1](#backported)</sup> | `false` | A dictionary of string to string values, which are attached when the building is constructed. | `N/A`
+`NonInstancedIndoorLocation` <sup>[1](#backported)</sup> | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#NonInstancedIndoorLocation) | `N/A`
 `SeasonOffset` <sup>[1](#backported)</sup> | `false` |  A pixel offset to apply each season. This is applied to the SourceRect position by multiplying the offset by 0 (spring), 1 (summer), 2 (fall), or 3 (winter). Default 0, so all seasons use the same source rect.  | `0, 0`
 `Skins` <sup>[1](#backported)</sup> | `false` | A list of alternative appearances for the building, which can be selected via Robin's construction menu.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/Skins-Properties) | `N/A`
 `SortTileOffset` <sup>[1](#backported)</sup> | `false` | The Y tile offset applied when figuring out render layering (e.g. a value of 2.5 will treat the building as if it was 2.5 tiles further up the screen for the purposes of layering). | `0`
@@ -189,6 +191,30 @@ Example usage of `DefaultAction`, utilizing the vanilla `Dialogue` `Action`:
   "DefaultAction": "Dialogue This is a buildable air balloon. Neat!"
 }
 ```
+
+
+### AuxiliaryHumanDoors
+Accepts a list of positions that can be clicked to teleport the player inside.
+
+If `HumanDoor` is defined, it will be used as the exit point when leaving the building.
+
+If `HumanDoor` is **not** defined, then the first point in `AuxiliaryHumanDoors` will be used as the exit point.
+
+Exmaple usage:
+```jsonc
+{
+...
+  "HumanDoor": {
+    "X": 1,
+    "Y": 7
+  },
+  "AuxiliaryHumanDoors": [
+    {
+      "X": 2,
+      "Y": 7
+    }
+  ],
+}
 
 
 ### BuildMaterials
@@ -548,6 +574,36 @@ Example usage:
   }
 }
 ```
+
+### NonInstancedIndoorLocation
+The name to give the building's interior to be used as a non-instance, like `FarmHouse` and `Greenhouse` for their buildings.
+
+Each `NonInstancedIndoorLocation` can only be used by one building. If the location is already in use (e.g. because the player has two of this building), each subsequent building will use the `IndoorMap` and `IndoorMapType` instead.
+
+For example, the first greenhouse will use the global Greenhouse location, and any subsequent greenhouse will use a separate instanced location. 
+
+Example usage:
+```jsonc
+{
+  "Name": "Witch Hut",
+  "Description": "...",
+  "DrawShadow": true,
+
+  "Size": {
+    "X": 7,
+    "Y": 3
+  },
+
+  "IndoorMap": "IslandWitchHouse",
+  "NonInstancedIndoorLocation": "IslandWitchHouse",
+  "HumanDoor": {
+    "X": 3,
+    "Y": 3
+  }
+}
+```
+
+**Note** If using this property, you must also define the IndoorMap` and `IndoorMapType` properties.
 
 
 ### TileProperties   
