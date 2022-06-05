@@ -553,8 +553,8 @@ An incomplete list of location classes are as follows:
 * StardewValley.Locations.DecoratableLocation
 * StardewValley.Locations.FarmCave
 * StardewValley.Locations.FarmHouse
-* StardewValley.Locations.Shed
-* StardewValley.Locations.SlimeHutch
+* StardewValley.Shed
+* StardewValley.SlimeHutch
 
 Example usage:
 ```jsonc
