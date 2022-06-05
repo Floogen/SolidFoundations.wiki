@@ -107,7 +107,7 @@ Example usage (Changes the dialogue for the example Worn Down Building to state 
 }
 ```
 
-For vanilla buildings, you can specify the name instead of the `UniqueID_BuildingName` convention like so:
+For vanilla buildings, you can specify just the building's name instead like so:
 `{{PeacefulEnd.SolidFoundations/IsBuildingHere:Mill@LocationName}}`
 
 ### Update Rates
