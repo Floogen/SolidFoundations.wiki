@@ -8,6 +8,9 @@
   * [Multiple Skins Example][skins_example]
   * [Factory Example][factory_example]
 * [Content Patcher Integration][content_patcher]
+  * [Making Property Changes][making_property_changes]
+  * [Editing a Building's Sprite][edit_building_sprite_token]
+  * [Checking if a Building Exists][check_if_exists_token]
 
 # Building Properties
   * [Overview][building_overview]
@@ -42,6 +45,10 @@
 
 
 [content_pack]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack
+[making_property_changes]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration#making-property-changes
+[edit_building_sprite_token]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration#editing-the-buildings-sprite
+[check_if_exists_token]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration#checking-if-a-building-exists
+
 [pack_file_structure]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#structure
 [required_properties]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#adding-the-building
 [basic_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#basic-json-example
