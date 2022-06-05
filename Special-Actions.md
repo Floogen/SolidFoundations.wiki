@@ -8,6 +8,7 @@ Property | Required | Description
 `Message` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Message)
 `ModifyFlags` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyFlags)
 `ModifyInventory` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyInventory)
+`ModifyMailFlags` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyMailFlags)
 `OpenShop` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#OpenShop)
 `Warp` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Warp)
 `Condition` | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which determines if the frame will be played or skipped.
@@ -257,6 +258,41 @@ Example usage (adds 1 to 5 gold quality [Starfruits](https://stardewvalleywiki.c
   }
 }
 ```
+
+## ModifyMailFlags
+Accepts a list of `ModifyMailFlagAction`.
+
+These flags differ from `ModifyFlags`, as they utilize the game's [mail flags system](https://stardewvalleywiki.com/Modding:Mail_data#Mail_flag).
+
+`ModifyMailFlagAction` accepts the following properties:
+Property | Description
+------------ | -------------
+`Name` | The arbitrary name of the mail flag to change.
+`Operation` | Can either be `Add` (to add the mail flag) or `Remove` (to remove the mail flag).
+
+Example usage:
+```jsonc
+{
+...
+  "SpecialAction": {
+    "ModifyMailFlags": [
+      {
+        "Name": "TestMailFlag",
+        "Operation": "Add"
+      },
+      {
+        "Name": "RemoveThisMailFlag",
+        "Operation": "Remove"
+      }
+    ],
+    "Dialogue": {
+      "Text": "Well done!"
+    }
+  }
+}
+```
+
+**Note:** `ModifyMailFlags` is always executed first (second to `ModifyFlags`), if paired with other `SpecialActions`.
 
 
 ## OpenShop
