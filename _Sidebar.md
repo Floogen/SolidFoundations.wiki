@@ -50,9 +50,9 @@
 [skins_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#skins-json-example
 [factory_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#factory-json-example
 
-[additional_placement_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AuxiliaryHumanDoors
 [building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties
 [additional_placement_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AdditionalPlacementTiles
+[auxiliary_human_doors]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AuxiliaryHumanDoors
 [build_materials]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials
 [building_to_upgrade]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildingToUpgrade
 [indoor_map]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMap
