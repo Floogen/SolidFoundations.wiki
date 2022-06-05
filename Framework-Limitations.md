@@ -4,5 +4,4 @@ The features not currently backported:
 * [Building Anywhere](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Build_anywhere)
 
 The building properties not currently backported:
-* NonInstancedIndoorLocation (use `IndoorMap` and `IndoorMapType` instead)
 * HayCapacity
