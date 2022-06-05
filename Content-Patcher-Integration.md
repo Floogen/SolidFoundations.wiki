@@ -107,5 +107,8 @@ Example usage (Changes the dialogue for the example Worn Down Building to state 
 }
 ```
 
+For vanilla buildings, you can specify the name instead of the `UniqueID_BuildingName` convention like so:
+`{{PeacefulEnd.SolidFoundations/IsBuildingHere:Mill@LocationName}}`
+
 ### Update Rates
 You can use any of the update rates available to Content Patcher and Solid Foundations will detect them accordingly.
