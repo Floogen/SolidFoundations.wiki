@@ -581,7 +581,7 @@ The name to give the building's interior to be used as a non-instance, like `Far
 
 Each `NonInstancedIndoorLocation` can only be used by one building. If the location is already in use (e.g. because the player has two of this building), each subsequent building will use the `IndoorMap` and `IndoorMapType` instead.
 
-For example, the first greenhouse will use the global Greenhouse location, and any subsequent greenhouse will use a separate instanced location. 
+For example, the first greenhouse building will use the global `Greenhouse` location, and any subsequent greenhouse buildings will use a separate instanced location. 
 
 Example usage:
 ```jsonc
@@ -604,7 +604,7 @@ Example usage:
 }
 ```
 
-**Note** If using this property, you must also define the IndoorMap` and `IndoorMapType` properties.
+**Note** If using this property, you must also define the `IndoorMap` and `IndoorMapType` properties.
 
 
 ### TileProperties   
