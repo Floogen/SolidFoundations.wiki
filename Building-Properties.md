@@ -3,6 +3,7 @@ Property | Required | Description | Default
 `Name` <sup>[1](#backported)</sup> | `true` | Name of the building, which **can** contain spaces. | `N/A`
 `Description` <sup>[1](#backported)</sup> | `true` | The description of the building. | `N/A`
 `Size` <sup>[1](#backported)</sup> | `true` | The "physical" dimensions of the building, measured in tiles. | `N/A`
+`Id` <sup>[1](#backported)</sup> | `true`<sup>[4](#idNote)</sup> | The ID of the building, which **can not** contain spaces.<br/>This value **must be unique** across all SF packs.<br/>The framework populates this if not given in the following format `PACK.UNIQUE.ID_BuildingNameNoSpaces` | `N/A`
 `SourceRect` <sup>[1](#backported)</sup> | `true`<sup>[2](#optionallyRequired)</sup> | The building's base texture in pixels, given in the form "x y width height" (e.g. "0 0 112 128"). | The size of `building.png`
 `ActionTiles` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of tiles which the player can click to trigger an `Action` map tile property or a [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles) | `N/A`
 `AddMailOnBuild` <sup>[1](#backported)</sup> | `false` | A list of [letter IDs](https://stardewvalleywiki.com/Modding:Mail_data) to send to all players when the building is constructed for the first time. | `N/A`
@@ -53,6 +54,7 @@ Property | Required | Description | Default
     a. Backported custom building features can be read about on the [official Stardew Valley wiki](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_buildings).
 2. <a name="optionallyRequired"> Only required if the `building.png` contains more sprites than the building's base sprite (i.e. it contains any animations or overlays). Otherwise `SourceRect` will default to the total size of `building.png`.
 3. <a name="extendedFeature"> This backported property contains features that are extended by Solid Foundations.
+4. <a name="idNote"> This property is only required if needing to change `Name` for translations, as Solid Foundations will populate otherwise based on the `Name` property.
 
 
 # Property Details
