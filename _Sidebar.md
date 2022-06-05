@@ -13,6 +13,7 @@
   * [Overview][building_overview]
     * [ActionTiles][action_tiles]
     * [AdditionalPlacementTiles][additional_placement_tiles]
+    * [AuxiliaryHumanDoors][auxiliary_human_doors]
     * [BuildMaterials][build_materials]
     * [BuildingToUpgrade][building_to_upgrade]
     * [EventTiles][event_tiles]
@@ -20,6 +21,7 @@
     * [IndoorItemMoves][indoor_item_moves]
     * [IndoorMap][indoor_map]
     * [IndoorMapType][indoor_map_type]
+    * [NonInstancedIndoorLocation][non_instanced_indoor_location]
     * [TileProperties][tile_properties]
 #### Detailed Pages
   * [Collision Map][collision_map]
@@ -48,6 +50,7 @@
 [skins_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#skins-json-example
 [factory_example]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#factory-json-example
 
+[additional_placement_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AuxiliaryHumanDoors
 [building_overview]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties
 [additional_placement_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AdditionalPlacementTiles
 [build_materials]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials
@@ -56,6 +59,7 @@
 [indoor_map_type]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType
 [indoor_item_moves]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves
 [indoor_items]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItems
+[non_instanced_indoor_location]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#NonInstancedIndoorLocation
 [chests]: https://github.com/Floogen/SolidFoundations/wiki/Chests-Property
 [action_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ActionTiles
 [tile_properties]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties
