@@ -343,7 +343,7 @@ Example usage (opens the `DwarfShop`):
 ## Warp
 Teleports the player who triggers the `SpecialAction`.
 
-`OpenShop` accepts the following properties:
+`Warp` accepts the following properties:
 Property | Description | Default
 ------------ | ------------- | -------------
 `Map` | The name of map to warp to. | `N/A`
