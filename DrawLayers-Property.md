@@ -6,7 +6,7 @@ Property | Required | Description | Default
 `SourceRect` <sup>[1](#backported)</sup> | `true` | The overlay texture in pixels, given in the form "x y width height".<br/>If FrameCount is greater than 1, this is the area of the first frame.  | `N/A`
 `DrawPosition` <sup>[1](#backported)</sup> | `true` | The tile position at which to draw the layer's texture, relative to the building's top-left corner tile. | `N/A`
 `AnimalDoorOffset` <sup>[1](#backported)</sup> | `false` | A pixel offset applied to the draw layer when the animal door is open.<br/>While the door is opening, the percentage open is applied to the offset (e.g. 50% open = 50% offset). | `0, 0`
-`Condition` <sup>[2](#extendedFeature)</sup> | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which determines if the overlay will be played or skipped.  | `N/A`
+`Condition` <sup>[2](#extendedFeature)</sup> | `false` | A [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which determines if the overlay will be played or skipped.  | `N/A`
 `DrawBehindBase` <sup>[2](#extendedFeature)</sup> | `false` | If true, this layer will be drawn behind the base building sprite. | `false`
 `DrawInBackground` <sup>[1](#backported)</sup> | `false` | If true, this layer will be drawn in the background (similar to flooring). | `false`
 `FrameCount` <sup>[1](#backported)</sup> | `false` | If greater than 1, then the overlay will be animated automatically. | `1`
@@ -44,7 +44,7 @@ Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Frame` | `true` | The index of the frame (zero-indexed) to play.<br/>Can utilize `FramesPerRow` to which frames are played. | `N/A`
 `Duration` | `true` | The duration that each frame will be played at in milliseconds. | `N/A`
-`Condition` | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which determines if the frame will be played or skipped. | `N/A`
+`Condition` | `false` | A [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which determines if the frame will be played or skipped. | `N/A`
 `ModDataFlags` | `false` | A list of arbitrary building flags to check for. If any fail to match, the frame will be skipped<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags). | `N/A`
 `ModifyFlags` | `false` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyFlags) which allows for the manipulation of arbitrary flags associated to the building. | `N/A`
 
