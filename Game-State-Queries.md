@@ -1,4 +1,4 @@
-Game state queries are a [backported feature from Stardew Valley v1.6](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which allow for a vanilla way to test various conditions for different parts of the game.
+Game state queries are a [backported feature from Stardew Valley v1.6](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which allow for a vanilla way to test various conditions of the game.
 
 Solid Foundations provides hooks into the backported game state queries for certain properties, such as the custom building's [BuildCondition](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties) or [DrawLayer](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property), allowing mod authors to implement special behaviors depending on select game's current state. Game statue queries can also be used in conjunction with the framework's [ModDataFlags](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags) (where applicable), allowing for additional logic checks.
 
