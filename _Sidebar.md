@@ -30,6 +30,7 @@
   * [Collision Map][collision_map]
   * [Draw Layer][draw_layer]
   * [Chests][chests]
+  * [Game State Queries][game_state_queries]
   * [Item Conversions][item_conversions]
   * [Skins][skins]
   * [Special Actions][special_actions]
@@ -77,6 +78,7 @@
 [skins]: https://github.com/Floogen/SolidFoundations/wiki/Skins-Properties
 [item_conversions]: https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property
 [special_actions]: https://github.com/Floogen/SolidFoundations/wiki/Special-Actions
+[game_state_queries]: https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries
 
 [content_patcher]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration
 [smapi_reload]: https://github.com/Floogen/SolidFoundations/wiki/SMAPI-Commands#reloading
