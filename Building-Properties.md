@@ -16,7 +16,7 @@ Property | Required | Description | Default
 `AnimalDoorOpenDuration` <sup>[1](#backported)</sup> | `false` | The duration of the open animation for the animal door, measured in milliseconds. If omitted, the door switches to the open state instantly.  | `N/A`
 `AnimalDoorOpenSound` <sup>[1](#backported)</sup> | `false` | The sound which is played once each time the animal door is opened. Disabled by default. | `N/A`
 `AuxiliaryHumanDoors` <sup>[3](#extendedFeature)</sup> | `false` | Accepts a list of positions that can be clicked to warp into the building interior.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#AuxiliaryHumanDoors) | `N/A`  | `0`
-`BuildCondition` <sup>[1](#backported)</sup> | `false` | A comma separated [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which indicates if the building should be available in the construction menu. Defaults to always available. | `N/A`
+`BuildCondition` <sup>[1](#backported)</sup> | `false` | A comma separated [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which indicates if the building should be available in the construction menu. Defaults to always available. | `N/A`
 `BuildCost` <sup>[1](#backported)</sup> | `false` | The gold required to construct the building. | `0`
 `BuildDays` <sup>[1](#backported)</sup> | `false` | The days required to construct the building. If using 0, the building will be built immediately. | `0`
 `Builder` <sup>[1](#backported)</sup> | `false` | The NPC from whom you can request construction (either Carpenter or Wizard). If omitted, it won't appear in any menu.  | `Carpenter`
