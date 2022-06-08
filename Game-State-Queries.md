@@ -8,6 +8,8 @@ The framework also adds some additional custom queries, in addition to the vanil
 See the [official wiki for a full list](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) of the default game state queries.
 
 ## Solid Foundation's Game State Queries
+Solid Foundation adds the following custom game state queries, in addition to the backported vanilla queries.
+
 ### IS_PLAYER_HOLDING_ITEM
 This query will return `true` if the specified [player](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Target_player) is holding the given unqualified item id (e.g. 112 for the Rusty Cog).
 
