@@ -11,7 +11,7 @@ Property | Required | Description
 `ModifyMailFlags` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyMailFlags)
 `OpenShop` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#OpenShop)
 `Warp` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Warp)
-`Condition` | `false` | A [game state query](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) which determines if the frame will be played or skipped.
+`Condition` | `false` | A [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which determines if the frame will be played or skipped.
 `ModDataFlags` | `false` | A list of arbitrary flags to check for. If any fail to match, the frame will be skipped<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags).
 
 
