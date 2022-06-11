@@ -1,10 +1,12 @@
 # What does Solid Foundations's API do?
 The API allows mod authors to hook into the [Broadcast](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Broadcast) `SpecialAction`, enabling SMAPI mods to integrate with custom buildings to add interesting behaviors.
 
+The API also contains other events and methods that can be used to modify, check and perform other actions on custom buildings.
+
 ## Connecting to the API
 To utilize [Solid Foundations's API](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Framework/Interfaces/Internal/Api.cs), you will need to create a SMAPI mod. Next you'll need to [download the latest version]() of Solid Foundations and add it to your mod folder. 
 
-From there, add a reference to the downloaded `SolidFoundations.dll` in Visual Studio by right clicking "Dependencies" and selecting "Add Project Reference".
+If using the `BroadcastSpecialActionTriggered` event, you'll need to add a reference to the downloaded `SolidFoundations.dll` in Visual Studio by right clicking "Dependencies" and selecting "Add Project Reference".
 
 ![](https://imgur.com/7j8Ot1C.png)
 
