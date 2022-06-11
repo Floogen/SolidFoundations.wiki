@@ -7,6 +7,11 @@ The framework also adds some additional custom queries, in addition to the vanil
 ## Vanilla Game State Queries
 See the [official wiki for a full list](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Game_state_queries) of the default game state queries.
 
+### A Note On Case-Sensitivity
+Many arguments for the game state queries (vanilla or otherwise) are **case-sensitive**.
+
+For example, with the `<player>` argument, using "ANY" instead of "Any" will result in the check failing.
+
 ## Solid Foundation's Game State Queries
 Solid Foundation adds the following custom game state queries, in addition to the backported vanilla queries.
 
