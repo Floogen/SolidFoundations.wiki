@@ -47,6 +47,7 @@ Property | Required | Description | Default
 `Condition` | `false` | A [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which determines if the frame will be played or skipped. | `N/A`
 `ModDataFlags` | `false` | A list of arbitrary building flags to check for. If any fail to match, the frame will be skipped<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags). | `N/A`
 `ModifyFlags` | `false` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyFlags) which allows for the manipulation of arbitrary flags associated to the building. | `N/A`
+`PlaySound` | `false` | A [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#PlaySound) which plays a given in-game sound, with optional pitch. | `N/A`
 
 &nbsp;
 ## ModDataFlags
