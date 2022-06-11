@@ -10,6 +10,7 @@ Property | Required | Description
 `ModifyInventory` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyInventory)
 `ModifyMailFlags` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyMailFlags)
 `OpenShop` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#OpenShop)
+`PlaySound` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#PlaySound)
 `Warp` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Warp)
 `Condition` | `false` | A [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which determines if the frame will be played or skipped.
 `ModDataFlags` | `false` | A list of arbitrary flags to check for. If any fail to match, the frame will be skipped<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags).
@@ -335,6 +336,40 @@ Example usage (opens the `DwarfShop`):
       "Name": "DwarfShop",
       "Type": "Vanilla"
     }
+  }
+}
+```
+
+
+## PlaySound
+Plays a specified sound, with optional pitching.
+
+See the [fan-maintained sound ID bank](https://docs.google.com/spreadsheets/d/1CpDrw23peQiq-C7F2FjYOMePaYe0Rc9BwQsj3h6sjyo/edit#gid=239695361) for an incomplete list of sound names.
+
+`PlaySound` accepts the following properties:
+Property | Description | Default
+------------ | ------------- | -------------
+`Sound` | The name of the sound to play. | `N/A`
+`Pitch` | The optional value to pitch the sound at. | `-1`
+`MinPitchRandomness` | The optional minimum value to randomize the given pitch. | `0`
+`MaxPitchRandomness` | The optional maximum value to randomize the given pitch. | `0`
+
+
+Example usage (plays the sound `dog_bark`):
+```jsonc
+{
+...
+  "SpecialAction": {
+    "PlaySound": {
+      "Sound": "dog_bark"
+    },
+    "ModifyFlags": [
+      {
+        "Name": "PlayerNearby",
+        "Type": "Temporary",
+        "Operation": "Add"
+      }
+    ]
   }
 }
 ```
