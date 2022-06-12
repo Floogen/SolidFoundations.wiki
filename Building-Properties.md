@@ -72,6 +72,12 @@ Property | Required | Description | Default
 `Action` | `false` | The vanilla map tile [Action](https://stardewvalleywiki.com/Modding:Maps#Tile_properties). | `N/A`
 `SpecialAction` | `false` | See [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions). | `N/A`
 
+#### Backported Actions
+These `Action` properties were backported from Stardew Valley v1.6:
+Action Name | Arguments | Description
+------------ | ------------- | -------------
+`BuildingChest` | `<chest_name>` | The chest name to open, load or collect from.
+
 Example usage of `ActionTiles`, utilizing the vanilla `Dialogue` `Action`:
 ```jsonc
 {
