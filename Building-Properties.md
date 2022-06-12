@@ -38,8 +38,9 @@ Property | Required | Description | Default
 `IndoorItemMoves` <sup>[1](#backported)</sup> | `false` | When this building is built as upgrade, interior items will be moved according to the given values.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves) | `N/A`
 `IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InteriorMap) | `N/A`
 `IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType) | `StardewValley.GameLocation`
-`LoadChestTiles` <sup>[3](#extendedFeature)</sup> | `false` | A list of chest names and tiles, which can be used to "load" items into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chest-Tiles) | `N/A`
 `ItemConversions` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) | `N/A`
+`InputFilters` <sup>[3](#extendedFeature)</sup>  | `false` | A list of filters that can restrict the quantity of items which be inputted into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InputFilters) | `N/A`
+`LoadChestTiles` <sup>[3](#extendedFeature)</sup> | `false` | A list of chest names and tiles, which can be used to "load" items into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chest-Tiles) | `N/A`
 `MaxOccupants` | `false` |  The maximum number of animals who can live in this building. | `20`
 `Metadata` <sup>[1](#backported)</sup> | `false` | A list of custom properties applied to the building on construction, which can optionally be overridden per-skin in the Skins field. | `N/A`
 `ModData` <sup>[1](#backported)</sup> | `false` | A dictionary of string to string values, which are attached when the building is constructed. | `N/A`
@@ -659,6 +660,91 @@ Example usage:
     "X": 1,
     "Y": 7
   }
+}
+```
+
+### InputFilters
+A list of filters that can restrict the quantity of items which be inputted into the building.
+
+Each item under `InputFilters` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`RestrictedItems` | `true` | A list of `RestrictedItem` which define the [context tags](https://stardewvalleywiki.com/Modding:Items#Context_tags) and other filter properties. | `N/A`
+`FilteredItemMessage` | `false` | The message to display when the inputted item is rejected due to the filter. | `N/A`
+`InputChest` | `true` | The name of the chest to check against the filter rules against. | `N/A`
+
+Each item under `RestrictedItem` has the following properties:
+Property | Required | Description | Default
+------------ | ------------- | ------------- | -------------
+`RequiredTags` | `true` | A list of [context tags](https://stardewvalleywiki.com/Modding:Items#Context_tags) that the input item must have to be filtered. | `N/A`
+`MaxAllowed` | `false` | The maximum quantity of the item to be allowed for storage in the `Load` chest. | `0`
+
+Example usage:
+```jsonc
+{
+  "Name": "Wine Maker",
+  "Description": "...",
+
+  "Chests": [
+    {
+      "Name": "Input",
+      "Type": "Load",
+      "Sound": "Ship",
+      "InvalidItemMessage": "The wine maker can't process this.",
+      "InvalidCountMessage": "You don't have the minimum required amount for this to be processed.",
+      "ChestFullMessage": "The wine maker is full.",
+      "DisplayTile": "-1, -1",
+      "DisplayHeight": 0.0
+    },
+    {
+      "Name": "Output",
+      "Type": "Collect",
+      "Sound": null,
+      "InvalidItemMessage": null,
+      "InvalidCountMessage": null,
+      "ChestFullMessage": null,
+      "DisplayTile": "2.9, 2",
+      "DisplayHeight": 1.5
+    }
+  ],
+  "InputFilters": [
+    {
+      "InputChest": "Input",
+      "RestrictedItems": [
+        {
+          "RequiredTags": [
+            "category_fruits"
+          ],
+          "MaxAllowed": 40
+        }
+      ],
+      "FilteredItemMessage": "The wine maker can't process anymore items."
+    }
+  ],
+  "ItemConversions": [
+    {
+      "RequiredTags": [
+        "category_fruits"
+      ],
+      "RequiredCount": 10,
+      "MaxDailyConversions": 40,
+      "MinutesPerConversion": 10,
+      "RefreshMaxDailyConversions": true,
+      "SourceChest": "Input",
+      "DestinationChest": "Output",
+      "ProducedItems": [
+        {
+          "ItemID": "348",
+          "MinCount": 1,
+          "MaxCount": 5,
+          "Chance": 1.0,
+          "PreserveType": "Wine",
+          "PreserveID": "DROP_IN",
+          "Condition": null
+        }
+      ]
+    }
+  ]
 }
 ```
 
