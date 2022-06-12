@@ -670,7 +670,7 @@ Each item under `InputFilters` has the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `RestrictedItems` | `true` | A list of `RestrictedItem` which define the [context tags](https://stardewvalleywiki.com/Modding:Items#Context_tags) and other filter properties. | `N/A`
-`FilteredItemMessage` | `false` | The message to display when the inputted item is rejected due to the filter. | `N/A`
+`FilteredItemMessage` | `false` | The tile position to which to move the item, starting from the top-left of the building. | `N/A`
 `InputChest` | `true` | The name of the chest to check against the filter rules against. | `N/A`
 
 Each item under `RestrictedItem` has the following properties:
