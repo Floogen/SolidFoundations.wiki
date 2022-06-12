@@ -270,6 +270,7 @@ Example usage, which upgrades from the "Camping Tent" in the example pack:
 }
 ```
 
+**Note:** You can also specify the building's ID instead, like so: `PeacefulEnd.SolidFoundations.ExamplePack_CampingTent`.
 
 ### EventTiles
 A list of tiles (which trigger upon walking on) that utilize the vanilla `Action` map tile properties and Solid Framework's [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).
