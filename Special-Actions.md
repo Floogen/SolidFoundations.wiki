@@ -11,6 +11,7 @@ Property | Required | Description
 `ModifyMailFlags` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyMailFlags)
 `OpenShop` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#OpenShop)
 `PlaySound` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#PlaySound)
+`UseChest` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#UseChest)
 `Warp` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Warp)
 `Condition` | `false` | A [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which determines if the frame will be played or skipped.
 `ModDataFlags` | `false` | A list of arbitrary flags to check for. If any fail to match, the frame will be skipped<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags).
@@ -370,6 +371,28 @@ Example usage (plays the sound `dog_bark`):
         "Operation": "Add"
       }
     ]
+  }
+}
+```
+
+
+## UseChest
+Opens, attempts to load the held item or collect from a chest with the given name.
+
+`UseChest` accepts the following properties:
+Property | Description | Default
+------------ | ------------- | -------------
+`Name` | The name of the chest, which needs to be defined under the [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property) property. | `N/A`
+
+
+Example usage (collects items from the chest with the name of `Output`):
+```jsonc
+{
+...
+  "SpecialAction": {
+    "UseChest": {
+      "Name": "Output"
+    }
   }
 }
 ```
