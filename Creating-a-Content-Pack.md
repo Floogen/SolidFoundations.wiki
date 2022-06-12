@@ -38,7 +38,9 @@ A **Solid Foundations** content pack consists of the following structure:
 │   ├── Camping Tent
 │   │   ├── building.json
 │   │   ├── building.png
+│   │   ├── paint_mask.png
 │   │   └── Skins
+│   │       ├── custom_paint_mask.png
 │   │       ├── example_skin_1.png
 │   │       ├── SkinNamesCanBeAnything.png
 │   │       └── other_skin_example.png
@@ -385,10 +387,12 @@ The building's folder structure:
     └── Camping Tent
         ├── building.json
         ├── building.png
+        ├── paint_mask.png
         └── Skins
             ├── skin_1.png
             ├── skin_2.png
-            └── skin_3.png
+            ├── skin_3.png
+            └── custom_paint_mask.png
 ```
 
 **Note:** The file name of the skin doesn't matter, so long as it matches to the given `Skins.Texture` value (excluding file extensions).
