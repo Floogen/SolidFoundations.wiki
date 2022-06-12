@@ -112,7 +112,6 @@ Property | Required | Description | Default
 `MultiplyPrice`<sup>[2](#extendedFeature)</sup> | `false` | The factor to multiply the product's price by. | `1.0`
 `PreserveType` <sup>[2](#extendedFeature)</sup> | `false` | The product's preserved item type, if applicable.<br/>The valid values are `Jelly`, `Juice`, `Pickle`, `Roe` or `AgedRoe`, and `Wine`.<br/><br/>Must be used with `PreserveID`. | `N/A`
 `PreserveID` <sup>[2](#extendedFeature)</sup> | `false` | The unqualified item id to use as the preserve.<br/>For example, using Blueberry's id `258` will produce [Blueberry Wine](https://stardewvalleywiki.com/Wine).<br/><br/>You can use `DROP_IN` instead of an id to automatically detect the id, based on which input item (fruit, vegetable or roe) it finds first within `RequiredTags`. | `N/A`
-
 `Quality` <sup>[2](#extendedFeature)</sup> | `false` | Determines the "star" value of the item and can be one of the following values:<br/>0 (no star)<br/>1 (silver)<br/>2 (gold)<br/>4 (iridium) | `0`
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
