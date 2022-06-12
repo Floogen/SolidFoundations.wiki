@@ -15,7 +15,7 @@ Property | Required | Description | Default
 `MinutesPerConversion`<sup>[2](#extendedFeature)</sup> | `false` | If given, this will be processed every X in-game minutes (in intervals of 10).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#MinutesPerConversion) | `-1`
 `MultiplyPrice` <sup>[2](#extendedFeature)</sup> | `false` | The factor to multiply the product's price by. | `1.0`
 `PreserveType` <sup>[2](#extendedFeature)</sup> | `false` | The product's preserved item type, if applicable.<br/>The valid values are `Jelly`, `Juice`, `Pickle`, `Roe` or `AgedRoe`, and `Wine`. | `N/A`
-`PreserveID` <sup>[2](#extendedFeature)</sup> | `false` | The unqualified item id to use as the preserve.<br/>For example, using Blueberry's id `258` will produce [Blueberry Wine](https://stardewvalleywiki.com/Wine).<br/>You can specify `DROP_IN` to automatically detect the id, based on which produce item (fruit, vegetable or roe) it finds first within `RequiredTags`. | `N/A`
+`PreserveID` <sup>[2](#extendedFeature)</sup> | `false` | The unqualified item id to use as the preserve.<br/>For example, using Blueberry's id `258` will produce [Blueberry Wine](https://stardewvalleywiki.com/Wine).<br/><br/>You can specify `DROP_IN` to automatically detect the id, based on which produce item (fruit, vegetable or roe) it finds first within `RequiredTags`. | `N/A`
 `RefreshMaxDailyConversions`<sup>[2](#extendedFeature)</sup> | `false` | If true, this `ItemConversions` will refresh once `MaxDailyConversions` has been reached.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#RefreshMaxDailyConversions) | `false`
 
 
