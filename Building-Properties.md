@@ -42,6 +42,7 @@ Property | Required | Description | Default
 `Metadata` <sup>[1](#backported)</sup> | `false` | A list of custom properties applied to the building on construction, which can optionally be overridden per-skin in the Skins field. | `N/A`
 `ModData` <sup>[1](#backported)</sup> | `false` | A dictionary of string to string values, which are attached when the building is constructed. | `N/A`
 `NonInstancedIndoorLocation` <sup>[1](#backported)</sup> | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#NonInstancedIndoorLocation) | `N/A`
+`PaintMasks` <sup>[3](#extendedFeature)</sup> | `false` | Accepts a list of paint mask data, to allow for custom painting of the building by the user.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#PaintMasks) | `N/A`
 `SeasonOffset` <sup>[1](#backported)</sup> | `false` |  A pixel offset to apply each season. This is applied to the SourceRect position by multiplying the offset by 0 (spring), 1 (summer), 2 (fall), or 3 (winter). Default 0, so all seasons use the same source rect.  | `0, 0`
 `Skins` <sup>[1](#backported)</sup> | `false` | A list of alternative appearances for the building, which can be selected via Robin's construction menu.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/Skins-Properties) | `N/A`
 `SortTileOffset` <sup>[1](#backported)</sup> | `false` | The Y tile offset applied when figuring out render layering (e.g. a value of 2.5 will treat the building as if it was 2.5 tiles further up the screen for the purposes of layering). | `0`
@@ -606,6 +607,112 @@ Example usage:
 ```
 
 **Note** If using this property, you must also define the `IndoorMap` and `IndoorMapType` properties.
+
+
+## PaintMasks
+A list of paint masks to use for color overlays, via the painting menu and according to the user's preference.
+
+For the buildings themselves, a `paint_mask.png` must exist under the building's folder.
+
+For building skins, you can optionally specify individual paint masks via the `PaintMaskTexture` property. These individual paint masks must exist within the `Skins` subfolder.
+
+If not using individual paint masks for building skins, they will instead use the building's default paint mask (if given).
+
+### Mask Color Codes
+Paint masks consist of three different colors, which the game will use to overlay user choosen colors.
+
+These paint masks use specific colors and are used in the following order:
+Color Name | RGB
+------------ | -------------
+`Red` | `255, 0, 0`
+`Green` | `0, 255, 0`
+`Blue` | `0, 0, 255`
+
+These colors must be used as they are defined, otherwise the game won't detect them while applying the overlays.
+
+See the paint mask from the [Expanded Barn](https://github.com/Floogen/SolidFoundations/tree/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Expanded%20Barn), in the example pack.
+!()[https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Expanded%20Barn/paint_mask.png]
+
+You aren't required to use all the colors. If your `PaintMasks` only defines two layers, you only need to use `Red` and `Green` as your overlay.
+See the paint mask from the [Camping Tent](https://github.com/Floogen/SolidFoundations/tree/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Camping%20Tent), in the example pack.
+!()[https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Camping%20Tent/paint_mask.png]
+
+Example usage:
+```jsonc
+{
+  "Name": "Camping Tent",
+  "Description": "A camping tent.",
+  "DrawShadow": false,
+
+  "Size": {
+    "X": 3,
+    "Y": 4
+  },
+  "CollisionMap": "XXX\nXXX\nXXX\nXOX",
+
+  "PaintMasks": [
+    {
+      "Name": "Flare"
+    },
+    {
+      "Name": "Stakes",
+      "MinBrightness": -10,
+      "MaxBrightness": 5
+    }
+  ],
+  "Skins": [
+    {
+      "ID": "Stardrop",
+      "Name": "Stardrop Camping Tent",
+      "Description": "First skin.",
+      "Texture": "skin_1",
+      "PaintMaskTexture": "special_mask",
+      "PaintMasks": [
+        {
+          "Name": "Flare"
+        },
+        {
+          "Name": "Stakes",
+          "MinBrightness": -10,
+          "MaxBrightness": 5
+        }
+      ]
+    },
+    {
+      "ID": "Leather",
+      "Name": "Leather Camping Tent",
+      "Description": "...",
+      "Texture": "skin_2",
+      "PaintMasks": [
+        {
+          "Name": "Flare"
+        },
+        {
+          "Name": "Stakes",
+          "MinBrightness": -10,
+          "MaxBrightness": 5
+        }
+      ]
+    },
+    {
+      "ID": "Monster",
+      "Name": "Monster Leather Camping Tent",
+      "Description": "...",
+      "Texture": "skin_3",
+      "PaintMasks": [
+        {
+          "Name": "Flare"
+        },
+        {
+          "Name": "Stakes",
+          "MinBrightness": -10,
+          "MaxBrightness": 5
+        }
+      ]
+    }
+  ]
+}
+```
 
 
 ### TileProperties   
