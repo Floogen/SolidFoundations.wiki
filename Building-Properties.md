@@ -23,6 +23,7 @@ Property | Required | Description | Default
 `BuildingToUpgrade` <sup>[1](#backported)</sup> | `false` | The ID of the building for which this is an upgrade, or omit to allow constructing it as a new building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildingToUpgrade) | `N/A`
 `BuildMaterials` <sup>[1](#backported)</sup> | `false` | The materials required to construct the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials) | `N/A`
 `Chests` <sup>[1](#backported)</sup> | `false` | The input/output inventories that can be accessed from a tile on the building exterior.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property) | `N/A`
+`CollectChestTiles` <sup>[3](#extendedFeature)</sup> | `false` | A list of chest names and tiles, which can be used to "collect" items from the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ChestTiles) | `N/A`
 `CollisionMap` <sup>[1](#backported)</sup> | `false` | An ASCII text block which indicates which of the building's tiles the players can walk onto, where each character can be `X` (blocked) or `O` (passable).<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/CollisionMap-Property) | All tiles blocked
 `DefaultAction` <sup>[1](#backported)</sup> | `false` | The default Action map tile property to trigger if the clicked tile isn't in `ActionTiles`. | `N/A`
 `DefaultSpecialAction` | `false` | The default [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) if the clicked tile isn't in `ActionTiles`. | `N/A`
@@ -37,6 +38,7 @@ Property | Required | Description | Default
 `IndoorItemMoves` <sup>[1](#backported)</sup> | `false` | When this building is built as upgrade, interior items will be moved according to the given values.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves) | `N/A`
 `IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InteriorMap) | `N/A`
 `IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType) | `StardewValley.GameLocation`
+`LoadChestTiles` <sup>[3](#extendedFeature)</sup> | `false` | A list of chest names and tiles, which can be used to "load" items into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#ChestTiles) | `N/A`
 `ItemConversions` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) | `N/A`
 `MaxOccupants` | `false` |  The maximum number of animals who can live in this building. | `20`
 `Metadata` <sup>[1](#backported)</sup> | `false` | A list of custom properties applied to the building on construction, which can optionally be overridden per-skin in the Skins field. | `N/A`
@@ -278,6 +280,82 @@ Example usage, which upgrades from the "Camping Tent" in the example pack:
 ```
 
 **Note:** You can also specify the building's ID instead, like so: `PeacefulEnd.SolidFoundations.ExamplePack_CampingTent`.
+
+
+### Chest Tiles
+A list of chest names and tiles to load or collect from the building.
+
+The chest names given must be defined in the [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property) property and must match their respective types (i.e. `LoadChestTiles` must use `Type.Load`).
+
+Example usage, which places the load and collect chests on the same tiles:
+```jsonc
+{
+  "Name": "Forge",
+  "Description": "...",
+
+  "Size": {
+    "X": 10,
+    "Y": 10
+  },
+
+  "LoadChestTiles": [
+    {
+      "Tile": {
+        "X": 4,
+        "Y": 3
+      },
+      "Name": "Input"
+    },
+    {
+      "Tile": {
+        "X": 5,
+        "Y": 3
+      },
+      "Name": "Input"
+    }
+  ],
+  "CollectChestTiles": [
+    {
+      "Tile": {
+        "X": 4,
+        "Y": 3
+      },
+      "Name": "Output"
+    },
+    {
+      "Tile": {
+        "X": 5,
+        "Y": 3
+      },
+      "Name": "Output"
+    }
+  ],
+  "Chests": [
+    {
+      "Name": "Input",
+      "Type": "Load",
+      "Sound": "Ship",
+      "InvalidItemMessage": "The forge can't process this.",
+      "InvalidCountMessage": "You don't have the minimum required amount for this to be processed.",
+      "ChestFullMessage": "The forge is full.",
+      "DisplayTile": "-1, -1",
+      "DisplayHeight": 0.0
+    },
+    {
+      "Name": "Output",
+      "Type": "Collect",
+      "Sound": null,
+      "InvalidItemMessage": null,
+      "InvalidCountMessage": null,
+      "ChestFullMessage": null,
+      "DisplayTile": "4.4, 3.5",
+      "DisplayHeight": 1.5
+    }
+  ]
+}
+```
+
+**Note:** If `LoadChestTiles` and `CollectChestTiles` are on the same tile, `LoadChestTiles` will be registered first but only if the player is currently holding an item. Otherwise `CollectChestTiles will be registered.
 
 ### EventTiles
 A list of tiles (which trigger upon walking on) that utilize the vanilla `Action` map tile properties and Solid Framework's [SpecialActions](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).
