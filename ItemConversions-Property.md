@@ -12,7 +12,6 @@ Property | Required | Description | Default
 `RequiredCount` <sup>[1](#backported)</sup> | `false` | The number of the input item to consume. | `1`
 `MaxDailyConversions`<sup>[2](#backported)</sup> | `false` | The maximum number of the input item which can be processed each day.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#MaxDailyConversions) | `1`
 `MinutesPerConversion`<sup>[2](#extendedFeature)</sup> | `false` | If given, this will be processed every X in-game minutes (in intervals of 10).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#MinutesPerConversion) | `-1`
-
 `RefreshMaxDailyConversions`<sup>[2](#extendedFeature)</sup> | `false` | If true, this `ItemConversions` will refresh once `MaxDailyConversions` has been reached.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#RefreshMaxDailyConversions) | `false`
 
 
