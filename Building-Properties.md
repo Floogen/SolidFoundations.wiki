@@ -635,6 +635,7 @@ See the paint mask from the [Expanded Barn](https://github.com/Floogen/SolidFoun
 ![](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Expanded%20Barn/paint_mask.png)
 
 You aren't required to use all the colors. If your `PaintMasks` only defines two layers, you only need to use `Red` and `Green` as your overlay.
+
 See the paint mask from the [Camping Tent](https://github.com/Floogen/SolidFoundations/tree/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Camping%20Tent), in the example pack.
 
 ![](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/Buildings/Camping%20Tent/paint_mask.png)
