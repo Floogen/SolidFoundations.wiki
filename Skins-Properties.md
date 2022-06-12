@@ -8,6 +8,8 @@ Property | Required | Description | Default
 `Description` | `true` | The description to be displayed in the construction menu. | `N/A`
 `Texture` | `true` | The name of the texture to use, located under the `Skins` folder.<br/>The name must omit any file extensions. | `N/A`
 `Metadata` | `true` | A list of custom properties applied to the building on construction. | `N/A`
+`PaintMasks` | `false` | Accepts a list of paint mask data, to allow for custom painting of the building by the user.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#PaintMasks) | `N/A`
+`PaintMaskTexture` | `false` | The name of the paint mask texture to optionally use, located under the `Skins` folder.<br/>The name must omit any file extensions.<br/><br/>If not given, the skin will use the building's `paint_mask.png` (if it exists). | `N/A`
 
 Example usage:
 ```jsonc
