@@ -110,7 +110,7 @@ Property | Required | Description | Default
 `AddPrice` <sup>[1](#extendedFeature)</sup> | `false` | The flat number to increase (or decrease, if given a negative number) the price of the product. | `0`
 `Chance` <sup>[1](#backported)</sup> | `false` | The probability that the item will be produced, as a value between 0.0 (never drops) and 1.0 (always drops). | `1.0`
 `Condition`<sup>[1](#backported)</sup> | `false` | A [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which determines if the output should be created. Defaults to always available. | `N/A`
-`MultiplyPrice` <sup>[2](#extendedFeature)</sup> | `false` | The factor to multiply the product's price by. | `1.0`
+`MultiplyPrice`<sup>[2](#extendedFeature)</sup> | `false` | The factor to multiply the product's price by. | `1.0`
 `PreserveType` <sup>[2](#extendedFeature)</sup> | `false` | The product's preserved item type, if applicable.<br/>The valid values are `Jelly`, `Juice`, `Pickle`, `Roe` or `AgedRoe`, and `Wine`.<br/><br/>Must be used with `PreserveID`. | `N/A`
 `PreserveID` <sup>[2](#extendedFeature)</sup> | `false` | The unqualified item id to use as the preserve.<br/>For example, using Blueberry's id `258` will produce [Blueberry Wine](https://stardewvalleywiki.com/Wine).<br/><br/>You can use `DROP_IN` instead of an id to automatically detect the id, based on which input item (fruit, vegetable or roe) it finds first within `RequiredTags`. | `N/A`
 
