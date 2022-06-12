@@ -10,8 +10,12 @@ Property | Required | Description | Default
 `DestinationChest` <sup>[1](#backported)</sup> | `true` | The name of the inventory defined in `Chests` to store output items. | `N/A`
 `ProducedItems` <sup>[1](#backported)</sup> | `true` | The output items produced when an input item is converted.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#ProducedItems) | `N/A`
 `RequiredCount` <sup>[1](#backported)</sup> | `false` | The number of the input item to consume. | `1`
-`MaxDailyConversions`<sup>[1](#backported)</sup> | `false` | The maximum number of the input item which can be processed each day.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#MaxDailyConversions) | `1`
+`AddPrice` <sup>[1](#extendedFeature)</sup> | `false` | The flat number to increase (or decrease, if given a negative number) the price of the product. | `0`
+`MaxDailyConversions`<sup>[2](#backported)</sup> | `false` | The maximum number of the input item which can be processed each day.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#MaxDailyConversions) | `1`
 `MinutesPerConversion`<sup>[2](#extendedFeature)</sup> | `false` | If given, this will be processed every X in-game minutes (in intervals of 10).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#MinutesPerConversion) | `-1`
+`MultiplyPrice` <sup>[2](#extendedFeature)</sup> | `false` | The factor to multiply the product's price by. | `1.0`
+`PreserveType` <sup>[2](#extendedFeature)</sup> | `false` | The product's preserved item type, if applicable.<br/>The valid values are `Jelly`, `Juice`, `Pickle`, `Roe` or `AgedRoe`, and `Wine`. | `N/A`
+`PreserveID` <sup>[2](#extendedFeature)</sup> | `false` | The unqualified item id to use as the preserve.<br/>For example, using Blueberry's id `258` will produce [Blueberry Wine](https://stardewvalleywiki.com/Wine).<br/>You can specify `DROP_IN` to automatically detect the id, based on which produce item (fruit, vegetable or roe) it finds first within `RequiredTags`. | `N/A`
 `RefreshMaxDailyConversions`<sup>[2](#extendedFeature)</sup> | `false` | If true, this `ItemConversions` will refresh once `MaxDailyConversions` has been reached.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property#RefreshMaxDailyConversions) | `false`
 
 
