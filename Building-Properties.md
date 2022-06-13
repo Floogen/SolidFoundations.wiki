@@ -38,7 +38,7 @@ Property | Required | Description | Default
 `IndoorItemMoves` <sup>[1](#backported)</sup> | `false` | When this building is built as upgrade, interior items will be moved according to the given values.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves) | `N/A`
 `IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InteriorMap) | `N/A`
 `IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType) | `StardewValley.GameLocation`
-`InputFilters` <sup>[3](#extendedFeature)</sup>  | `false` | A list of filters that can restrict the quantity of items which be inputted into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InputFilters) | `N/A`
+`InputFilters` <sup>[3](#extendedFeature)</sup>  | `false` | A list of filters that can restrict the items which be inputted into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InputFilters) | `N/A`
 `ItemConversions` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) | `N/A`
 `LoadChestTiles` <sup>[3](#extendedFeature)</sup> | `false` | A list of chest names and tiles, which can be used to "load" items into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chest-Tiles) | `N/A`
 `MaxConcurrentConversions` | `false` |  The maximum number of [ItemConversions](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) to process at the same time.<br/>Use `-1` for unlimited, `0` for none or any other positive value (e.g. `2` will only allow two to run at the same time). | `-1`
@@ -665,7 +665,7 @@ Example usage:
 ```
 
 ### InputFilters
-A list of filters that can restrict the quantity of items which be inputted into the building.
+A list of filters that can restrict the items which be inputted into the building.
 
 Each item under `InputFilters` has the following properties:
 Property | Required | Description | Default
@@ -678,7 +678,10 @@ Each item under `RestrictedItem` has the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `RequiredTags` | `true` | A list of [context tags](https://stardewvalleywiki.com/Modding:Items#Context_tags) that the input item must have to be filtered. | `N/A`
-`MaxAllowed` | `false` | The maximum quantity of the item to be allowed for storage in the `Load` chest. | `0`
+`MaxAllowed` | `false` | The maximum quantity of the item to be allowed for storage in the `Load` chest.<br/>Use a value greater or equal to 0 to enable this check. | `-1`
+`RejectWhileProcessing` | `false` | If this is `true`, then the input will be rejected while the building is processing items. | `false`
+`Condition` | `false` | A [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which determines if the input should be rejected. | `N/A`
+`ModDataFlags` | `false` | A list of arbitrary building flags to check for. If any match, the input will be rejected.<br/>[See this section for details](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#ModDataFlags). | `N/A`
 
 Example usage:
 ```jsonc
