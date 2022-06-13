@@ -1,4 +1,6 @@
-This property consists of a list of rules which define how to process input items and output converted items into invetories defined by the [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property) property.
+This property consists of a list of rules which define how to process input items and output converted items into inventories defined by the [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property) property.
+
+Input items can be filtered via `RequiredTags` or further filtered by using the [InputFilter](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InputFilters) property.
 
 **Note:** By default (without using `MinutesPerConversion`), items are converted at the start of each game day.
 
