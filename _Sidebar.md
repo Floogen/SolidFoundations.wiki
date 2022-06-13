@@ -24,6 +24,7 @@
     * [IndoorItemMoves][indoor_item_moves]
     * [IndoorMap][indoor_map]
     * [IndoorMapType][indoor_map_type]
+    * [InputFilters][input_filters]
     * [NonInstancedIndoorLocation][non_instanced_indoor_location]
     * [PaintMasks][paint_masks]
     * [TileProperties][tile_properties]
@@ -74,6 +75,7 @@
 [tile_properties]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties
 [event_tiles]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles
 [paint_masks]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#PaintMasks
+[input_filters]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InputFilters
 
 [collision_map]: https://github.com/Floogen/SolidFoundations/wiki/CollisionMap-Property
 [draw_layer]: https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property
