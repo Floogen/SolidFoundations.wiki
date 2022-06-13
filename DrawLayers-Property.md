@@ -17,7 +17,7 @@ Property | Required | Description | Default
 `OnlyDrawIfChestHasContents`<sup>[1](#backported)</sup> | `false` | Accepts a name of a chest within [Chests](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property).<br/>If the given chest doesn't have items, then this layer will be skipped. | `N/A`
 `Sequences` <sup>[2](#extendedFeature)</sup> | `false` | A list of [Sequences](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#Sequences), which can be used for more control of the frames played (overrides `FrameCount`). | `0`
 `SortTileOffset` <sup>[1](#backported)</sup> | `false` | Applies a Y tile offset when rendering the layer (e.g. using a value of 1.1 will treat the layer as if it were 1.1 tiles up the screen). | `0`
-`Texture` <sup>[1](#backported)</sup> | `false` | The optional name of the texture to use (without the file extension).<br/>If not given, it will utilize the building's base texture.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#layer-texture) | `N/A`
+`Texture` <sup>[1](#backported)</sup> | `false` | The optional name of the texture to use (without the file extension).<br/>If not given, it will utilize the building's texture.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#layer-texture) | `N/A`
 
 1. <a name="backported"> This property is backported from Stardew Valley v1.6 and is [forward compatible](https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility).
 
