@@ -407,6 +407,7 @@ Property | Description | Default
 `Map` | The name of map to warp to. | `N/A`
 `DestinationTile` | The tile to warp to.  | `0, 0`
 `FacingDirection` | The direction the player will face after warping.  | `1`
+`IsMagic` | If `true`, the magic warp animation will play before teleporting.  | `false`
 
 Example usage (teleports the player to the Mountain):
 ```jsonc
