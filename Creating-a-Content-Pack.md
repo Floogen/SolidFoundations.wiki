@@ -141,7 +141,7 @@ An overview of the required properties for `building.json`:
 
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Id` | **Optional**<sup>[1](#idOptional)</sup>  | The unique ID of the building, which **cannot** contain spaces.<br/>Required if using translations<br/><br/>If not given, the framework will automatically set it like so:<br/> `PACK.UNIQUE.ID_BuildingNameNoSpaces`. | `N/A`
+`Id` | **Optional**<sup>[1](#idOptional)</sup>  | The ID of the building, which **must not** contain spaces and **must be unique** across all SF packs.<br/>Required if using translations.<br/>If not given, the framework will automatically set it like so:<br/> `PACK.UNIQUE.ID_BuildingNameNoSpaces`. | `N/A`
 `Name` | **Required** | Name of the building, which **can** contain spaces. | `N/A`
 `Description` | **Required** | The description of the building. | `N/A`
 `Size` | **Required** | The "physical" dimensions of the building, measured in tiles. | `N/A`
