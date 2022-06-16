@@ -12,6 +12,7 @@
   * [Editing a Building's Sprite][edit_building_sprite_token]
   * [Checking if a Building Exists][check_if_exists_token]
 * [Adding Translations][translations]
+  * [Unsupported Properties][unsupported_translation_properties]
 
 # Building Properties
   * [Overview][building_overview]
@@ -53,6 +54,7 @@
 [edit_building_sprite_token]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration#editing-the-buildings-sprite
 [check_if_exists_token]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration#checking-if-a-building-exists
 [translations]: https://github.com/Floogen/SolidFoundations/wiki/Adding-Translations
+[unsupported_translation_properties]: https://github.com/Floogen/SolidFoundations/wiki/Adding-Translations#unsupported-properties
 
 [pack_file_structure]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#structure
 [required_properties]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#adding-the-building
