@@ -207,7 +207,7 @@ Property | Description | Default
 `DurationInMilliseconds` | The amount of milliseconds for the buff to last for. | `1000`
 `Glow` | The optional color to overlay on the player while the buff is active. | `{R: 255, G: 255, B: 255, A: 255}`
 `Level` | The amount of levels to give for the buff. | `1`
-`SubBuffs` | A list of `ModifyBuff` to apply in addition to the base `Buff`.<br/>Note that only `Buff` and `Level` are used for sub-buffs. | `N/A`
+`SubBuffs` | A list of `ModifyBuff` to apply in addition to the base `Buff`.<br/><br/>**Note:** that only `Buff` and `Level` are used for sub-buffs. | `N/A`
 
 
 ### BuffType
