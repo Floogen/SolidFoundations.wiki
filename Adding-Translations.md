@@ -55,7 +55,7 @@ An example of a `default.json`:
 }
 ```
 
-The `"Building.Name.Balloon"` value is the key, which will be shared across the different translation files (such as `ko.json`).
+The `"Building.Name.Balloon"` value is one of the keys, which will be shared across the different translation files (such as `ko.json`).
 
 For more details on configuring the i18n files or adding translation, see the [Stardew Valley's Wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Translation).
 
