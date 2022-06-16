@@ -36,7 +36,7 @@ Example:
     └── StripedTent.tmx
 ```
 
-Under the `i18n` folder, you will need to create the `default.json` file, which will hold the default keys and values of the translatable text.
+Under the `i18n` folder, you will need to create the `default.json` file which will hold the default keys and values of the translatable text.
 
 An example of a `default.json`:
 ```jsonc
@@ -55,7 +55,7 @@ An example of a `default.json`:
 }
 ```
 
-The `"Building.Name.Balloon"` value is one of the keys, which will be shared across the different translation files (such as `ko.json`).
+The `"Building.Name.Balloon"` value is one of the keys which will be shared across the different translation files (such as `ko.json`).
 
 For more details on configuring the i18n files or adding translation, see the [Stardew Valley's Wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Translation).
 
