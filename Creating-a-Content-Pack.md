@@ -13,7 +13,7 @@ Solid Foundations content packs are compatible with other SF packs, meaning you 
 ### TL;DR Edition
 1. Create a parent folder with the content pack's name.
 
-    a. Optionally create a `i18n` folder under the parent folder to host the mod's [translation files](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Translation).
+    a. Optionally create a `i18n` folder under the parent folder to host the mod's [translations](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Translation).
 2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
 3. Create a `Buildings` folder, add it under the content pack's main folder.
 
