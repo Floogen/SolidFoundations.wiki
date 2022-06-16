@@ -11,6 +11,7 @@
   * [Making Property Changes][making_property_changes]
   * [Editing a Building's Sprite][edit_building_sprite_token]
   * [Checking if a Building Exists][check_if_exists_token]
+* [Adding Translations][translations]
 
 # Building Properties
   * [Overview][building_overview]
@@ -39,7 +40,6 @@
 
 # Resources
   * [Solid Foundations API][api]
-  * [Adding Translations][translations]
   * [Forward Compatibility][forward_compatibility]
   * [Framework Limitations][framework_limitations]
 
