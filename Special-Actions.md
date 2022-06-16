@@ -5,7 +5,9 @@ Property | Required | Description
 `ConditionalActions` | `false` | A list of `SpecialActions` which executes the first one that is true for their `Condition` and `ModDataFlags`.
 `Dialogue` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Dialogue)
 `DialogueWithChoices` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#DialogueWithChoices)
+`Fade` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Fade)
 `Message` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#Message)
+`ModifyBuff` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyBuff)
 `ModifyFlags` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyFlags)
 `ModifyInventory` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyInventory)
 `ModifyMailFlags` | `false` | [See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions#ModifyMailFlags)
@@ -164,6 +166,26 @@ Example usage:
 ```
 
 
+## Fade
+Fades the player's screen, similar to when teleporting or walking to a different location.
+
+`Fade` accepts the following properties:
+Property | Description | Default
+------------ | ------------- | -------------
+`Speed` | The speed at which to fade the screen. | `0.02`
+`ActionAfterFade` | The [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute after the screen fades. | `N/A`
+
+### MessageType
+`MessageType` can be one of the following options:
+Name | Description
+------------ | -------------
+`Achievement` | Displays a golden star.
+`Quest` | Displays a gold "!" symbol.
+`Error` | Displays a red "X" symbol.
+`Stamina` | Displays a green "+" symbol.
+`Health` | Displays a red "+" symbol.
+
+
 ## Message
 Displays a message with an icon, similar to what appears when picking up an item.
 
@@ -182,6 +204,66 @@ Name | Description
 `Error` | Displays a red "X" symbol.
 `Stamina` | Displays a green "+" symbol.
 `Health` | Displays a red "+" symbol.
+
+
+## ModifyBuff
+Adds a buff (and optional sub-buffs) to the player.
+
+`ModifyBuff` accepts the following properties:
+Property | Description | Default
+------------ | ------------- | -------------
+`Buff` | Accepts a `BuffType` to use as the base buff. | `N/A`
+`Description` | The optional description to display. | `N/A`
+`DurationInMilliseconds` | The amount of milliseconds for the buff to last for. | `1000`
+`Glow` | The optional color to overlay on the player while the buff is active. | `{R: 255, G: 255, B: 255, A: 255}`
+`Level` | The amount of levels to give for the buff. | `1`
+`SubBuffs` | A list of `ModifyBuff` to apply in addition to the base `Buff`.<br/>Note that only `Buff` and `Level` are used for sub-buffs. | `N/A`
+
+
+### BuffType
+`BuffType` can be one of the following options:
+Name | Description
+------------ | -------------
+`Farming` | Affects the farming skill.
+`Fishing` | Affects the fishing skill.
+`Mining` | Affects the mining skill.
+`Luck` | Affects the luck skill.
+`Foraging` | Affects the foraging skill.
+`Stamina` | Affects the player's maximum stamina.
+`MagneticRadius` | Affects the how far away players gather items.
+`Speed` | Affects the player's speed.
+`Defense` | Affects the player's defense.
+`Attack` | Affects the player's attack.
+`Frozen` | Freezes the player in place and display a frozen sprite.
+`YobaBlessing` | Makes the player temporarily invincible.
+`Nauseous` | Makes the player temporarily unable to eat or drink.
+`Darkness` | Darkens the player's screen.
+
+Example usage:
+```jsonc
+{
+...
+  "DefaultSpecialEventAction": {
+    "ModifyBuff": {
+      "Buff": "Speed",
+      "Description": "The music makes your feet move with swiftness.",
+      "Level": 5,
+      "DurationInMilliseconds": 5000,
+      "Glow": {
+        "R": 50,
+        "G": 120,
+        "B": 50
+      },
+      "SubBuffs": [
+        {
+          "Buff": "Attack",
+          "Level": 2
+        }
+      ]
+    }
+  }
+}
+```
 
 
 ## ModifyFlags
