@@ -29,7 +29,7 @@ Property | Required | Description | Default
 `DefaultSpecialAction` | `false` | The default [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) if the clicked tile isn't in `ActionTiles`. | `N/A`
 `DefaultSpecialEventAction` | `false` | The default [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) if the walked on tile isn't in `EventTiles`. | `N/A`
 `DrawLayers` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup> | `false` | A list of textures to draw over or under the base sprite of the building, which can include conditional animations.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property) | `N/A`
-`DrawOffset` <sup>[1](#backported)</sup> | `false` | A pixel offset applied to the building sprite's placement in the world. | `0,0`
+`DrawOffset` <sup>[1](#backported)</sup> | `false` | A pixel offset applied to the building sprite's placement in the world. | `0, 0`
 `DrawShadow` <sup>[1](#backported)</sup> | `false` | If true, the building will be drawn with the vanilla shadow according to its `Size.X` property. Otherwise if false, no shadow will be drawn. | `false`
 `EventTiles` | `false` | A list of tiles which the player can walk on to trigger an `Action` map tile property or a [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions).<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#EventTiles) | `N/A`
 `FadeWhenBehind` <sup>[1](#backported)</sup> | `false` | If true, the building will fade partially when the player is behind it. | `true`
@@ -52,7 +52,7 @@ Property | Required | Description | Default
 `SortTileOffset` <sup>[1](#backported)</sup> | `false` | The Y tile offset applied when figuring out render layering (e.g. a value of 2.5 will treat the building as if it was 2.5 tiles further up the screen for the purposes of layering). | `0`
 `TileProperties` <sup>[1](#backported)</sup> | `false` | The map tile properties to set.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#TileProperties) | `N/A`
 `TunnelDoors` | `false` | A list of points which, if walked on, will warp the player into the building interior. Masured in tiles relative to the top-left corner tile. | `N/A`
-`UpgradeSignHeight` <sup>[1](#backported)</sup> | `false` | The pixel height of the upgrade sign when Robin is building an upgrade. | `0`
+`UpgradeSignHeight` <sup>[1](#backported)</sup> | `false` | The pixel height of the upgrade sign when Robin is building an upgrade. | `0.0`
 `UpgradeSignTile` <sup>[1](#backported)</sup> | `false` | The tile position relative to the top-left corner of the building where the upgrade sign will be placed when Robin is building an upgrade, in the form "x, y". | `0, 0`
 `ValidOccupantTypes` <sup>[1](#backported)</sup> | `false` | A list of building IDs whose animals to allow in this building too (e.g. [ "Barn", "Coop" ] will allow barn and coop animals). | `N/A`
 
