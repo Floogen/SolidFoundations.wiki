@@ -64,7 +64,7 @@ For more details on configuring the i18n files or adding translation, see the [S
 ## Using i18n
 To use the translatable text, simply add the key's value to the supported properties values.
 
-For example, you can set the `Name` and `Description` within `building.json`:
+For example, you can set the `Name` and `Description` properties within `building.json`:
 ```jsonc
 {
   "Name": "Building.Name.ForgottenShrine",
