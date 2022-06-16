@@ -39,6 +39,7 @@
 
 # Resources
   * [Solid Foundations API][api]
+  * [Adding Translations][translations]
   * [Forward Compatibility][forward_compatibility]
   * [Framework Limitations][framework_limitations]
 
@@ -51,6 +52,7 @@
 [making_property_changes]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration#making-property-changes
 [edit_building_sprite_token]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration#editing-the-buildings-sprite
 [check_if_exists_token]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration#checking-if-a-building-exists
+[translations]: https://github.com/Floogen/SolidFoundations/wiki/Adding-Translations
 
 [pack_file_structure]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#structure
 [required_properties]: https://github.com/Floogen/SolidFoundations/wiki/Creating-a-Content-Pack#adding-the-building
