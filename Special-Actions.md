@@ -175,16 +175,6 @@ Property | Description | Default
 `Speed` | The speed at which to fade the screen. | `0.02`
 `ActionAfterFade` | The [SpecialAction](https://github.com/Floogen/SolidFoundations/wiki/Special-Actions) to execute after the screen fades. | `N/A`
 
-### MessageType
-`MessageType` can be one of the following options:
-Name | Description
------------- | -------------
-`Achievement` | Displays a golden star.
-`Quest` | Displays a gold "!" symbol.
-`Error` | Displays a red "X" symbol.
-`Stamina` | Displays a green "+" symbol.
-`Health` | Displays a red "+" symbol.
-
 
 ## Message
 Displays a message with an icon, similar to what appears when picking up an item.
