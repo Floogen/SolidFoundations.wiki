@@ -426,15 +426,32 @@ Property | Description | Default
 `Pitch` | The optional value to pitch the sound at. | `-1`
 `MinPitchRandomness` | The optional minimum value to randomize the given pitch. | `0`
 `MaxPitchRandomness` | The optional maximum value to randomize the given pitch. | `0`
+`Volume` | A decimal value between `0.0` to `1.0`, which modifies how audible the sound is. | `1.0`
+`AmbientSettings` | If given, enables the ambient sound logic to only plays sound near the given building / tile. | `N/A`
 
 
-Example usage (plays the sound `dog_bark`):
+### AmbientSettings
+`AmbientSettings` can be one of the following options:
+Name | Description | Default
+------------ | ------------- | -------------
+`Source` | The tile from where the sound should originate from. | `0, 0`
+`MaxDistance` | The maximum distance (in pixels) that the sound can be heard from.<br/>To get the distance in pixels from tiles, simply multiply the number of tiles by 16 (e.g. a value of `512` can be heard roughly 8 tiles away). | `1024`
+
+Example usage (plays the sound `crystal`):
 ```jsonc
 {
 ...
   "SpecialAction": {
     "PlaySound": {
-      "Sound": "dog_bark"
+      "Sound": "crystal",
+      "Pitch": 1000,
+      "MinPitchRandomness": -500,
+      "MaxPitchRandomness": 500,
+      "Volume": 0.8,
+      "AmbientSettings": {
+        "Source": "0, 0",
+        "MaxDistance": 1024
+      }
     },
     "ModifyFlags": [
       {
