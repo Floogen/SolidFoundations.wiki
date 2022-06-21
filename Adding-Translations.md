@@ -70,6 +70,8 @@ For example, you can set the `Name` and `Description` properties within `buildin
 }
 ```
 
+**Note:** Translation keys are case-sensitive.
+
 ## Unsupported Properties
 These are the properties that are currently not supported for i18n translations.
 * `DefaultAction` (`DefaultSpecialAction` is supported)
