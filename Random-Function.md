@@ -1,4 +1,3 @@
-# Random Function
 Random values can be generated or selected for certain properties.
 
 ### Supported Properties
