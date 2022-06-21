@@ -38,6 +38,7 @@
   * [Item Conversions][item_conversions]
   * [Skins][skins]
   * [Special Actions][special_actions]
+  * [Random Function][random_function]
 
 # Resources
   * [Solid Foundations API][api]
@@ -90,6 +91,7 @@
 
 [content_patcher]: https://github.com/Floogen/SolidFoundations/wiki/Content-Patcher-Integration
 [smapi_reload]: https://github.com/Floogen/SolidFoundations/wiki/SMAPI-Commands#reloading
+[random_function]: https://github.com/Floogen/SolidFoundations/wiki/Random-Function
 
 [api]: https://github.com/Floogen/SolidFoundations/wiki/Solid-Foundations-API
 [forward_compatibility]: https://github.com/Floogen/SolidFoundations/wiki/Forward-Compatibility
