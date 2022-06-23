@@ -38,6 +38,7 @@ Property | Required | Description | Default
 `IndoorItemMoves` <sup>[1](#backported)</sup> | `false` | When this building is built as upgrade, interior items will be moved according to the given values.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves) | `N/A`
 `IndoorMap` <sup>[1](#backported)</sup> | `false` | The name of the map to load, without any file extension.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InteriorMap) | `N/A`
 `IndoorMapType` <sup>[1](#backported)</sup> | `false` | The full name of the C# location class which will manage the building's interior location.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType) | `StardewValley.GameLocation`
+`IndoorMapTypeAssembly` <sup>[1](#backported)</sup> | `false` | The name of the assembly (DLL) file. Must be given in when using a custom map type via `IndoorMapType`.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapTypeAssembly) | `Stardew Valley`
 `InputFilters` <sup>[3](#extendedFeature)</sup>  | `false` | A list of filters that can restrict the items which be inputted into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InputFilters) | `N/A`
 `ItemConversions` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) | `N/A`
 `LoadChestTiles` <sup>[3](#extendedFeature)</sup> | `false` | A list of chest names and tiles, which can be used to "load" items into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chest-Tiles) | `N/A`
@@ -634,7 +635,7 @@ Example of using a map loaded via the `Interiors` folder:
 ### IndoorMapType
 The full name of the C# location class which will manage the building's interior location. The default value is "StardewValley.GameLocation".
 
-An incomplete list of location classes are as follows:
+An incomplete list of `StardewValley` location classes are as follows:
 * StardewValley.AnimalHouse
 * StardewValley.Locations.Cabin
 * StardewValley.Locations.Cellar
@@ -643,6 +644,7 @@ An incomplete list of location classes are as follows:
 * StardewValley.Locations.FarmHouse
 * StardewValley.Shed
 * StardewValley.SlimeHutch
+
 
 Example usage:
 ```jsonc
@@ -663,6 +665,53 @@ Example usage:
   }
 }
 ```
+
+#### Custom Map Classes
+You can utilize custom map classes by specifying the full class name. For example, a custom class (that inherits from GameLocation) with the name of `TestMapLocation` and a namespace of `ExampleMod.Locations` would look like so:
+```jsonc
+{
+  "Name": "Test Building",
+  "Description": "...",
+
+  "Size": {
+    "X": 3,
+    "Y": 3
+  },
+
+  "IndoorMap": "test_map_file_name",
+  "IndoorMapType": "ExampleMod.Locations.TestMapLocation",
+  "IndoorMapTypeAssembly": "ExampleModAssemblyName"
+}
+```
+
+**Note:** If using a custom map class, you must also populate `IndoorMapTypeAssembly` with the assembly name from which the class comes from.
+
+
+### IndoorMapTypeAssembly
+The assembly name, which is used in conjunction with the `IndoorMapType` property.
+
+By default, `IndoorMapTypeAssembly` is set to "Stardew Valley".
+
+
+Example usage:
+```jsonc
+{
+  "Name": "Test Building",
+  "Description": "...",
+
+  "Size": {
+    "X": 3,
+    "Y": 3
+  },
+
+  "IndoorMap": "test_map_file_name",
+  "IndoorMapType": "ExampleMod.Locations.TestMapLocation",
+  "IndoorMapTypeAssembly": "ExampleModAssemblyName"
+}
+```
+
+**Note:** If using a custom map class for `IndoorMapType`, you must also populate `IndoorMapTypeAssembly` with the assembly name from which the class comes from.
+
 
 ### InputFilters
 A list of filters that can restrict the items which be inputted into the building.
