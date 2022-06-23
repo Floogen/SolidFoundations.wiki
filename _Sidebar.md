@@ -26,6 +26,7 @@
     * [IndoorItemMoves][indoor_item_moves]
     * [IndoorMap][indoor_map]
     * [IndoorMapType][indoor_map_type]
+    * [IndoorMapTypeAssembly][indoor_map_type_assembly]
     * [InputFilters][input_filters]
     * [NonInstancedIndoorLocation][non_instanced_indoor_location]
     * [PaintMasks][paint_masks]
@@ -72,6 +73,7 @@
 [building_to_upgrade]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildingToUpgrade
 [indoor_map]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMap
 [indoor_map_type]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapType
+[indoor_map_type_assembly]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorMapTypeAssembly
 [indoor_item_moves]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItemMoves
 [indoor_items]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#IndoorItems
 [non_instanced_indoor_location]: https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#NonInstancedIndoorLocation
