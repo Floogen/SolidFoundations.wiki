@@ -19,7 +19,7 @@ Property | Required | Description | Default
 `BuildCondition` <sup>[1](#backported)</sup> | `false` | A comma separated [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which indicates if the building should be available in the construction menu. Defaults to always available. | `N/A`
 `BuildCost` <sup>[1](#backported)</sup> | `false` | The gold required to construct the building. | `0`
 `BuildDays` <sup>[1](#backported)</sup> | `false` | The days required to construct the building. If using 0, the building will be built immediately. | `0`
-`Builder` <sup>[1](#backported)</sup> | `false` | The NPC from whom you can request construction (either Carpenter or Wizard). If omitted, it won't appear in any menu.  | `Carpenter`
+`Builder` <sup>[1](#backported)</sup> | `false` | The NPC from whom you can request construction (either Robin or Wizard). If omitted, it won't appear in any menu.  | `Robin`
 `BuildingToUpgrade` <sup>[1](#backported)</sup> | `false` | The ID of the building for which this is an upgrade, or omit to allow constructing it as a new building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildingToUpgrade) | `N/A`
 `BuildMaterials` <sup>[1](#backported)</sup> | `false` | The materials required to construct the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#BuildMaterials) | `N/A`
 `Chests` <sup>[1](#backported)</sup> | `false` | The input/output inventories that can be accessed from a tile on the building exterior.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/Chests-Property) | `N/A`
@@ -42,6 +42,7 @@ Property | Required | Description | Default
 `InputFilters` <sup>[3](#extendedFeature)</sup>  | `false` | A list of filters that can restrict the items which be inputted into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#InputFilters) | `N/A`
 `ItemConversions` <sup>[1](#backported)</sup> <sup>[3](#extendedFeature)</sup>  | `false` | A list of rules which define how to process input items.<br/>[See this page for details.](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) | `N/A`
 `LoadChestTiles` <sup>[3](#extendedFeature)</sup> | `false` | A list of chest names and tiles, which can be used to "load" items into the building.<br/>[See this section for details.](https://github.com/Floogen/SolidFoundations/wiki/Building-Properties#Chest-Tiles) | `N/A`
+`MagicalConstruction` | `false` | Whether the building completes the construction instantly when placed. | `false`
 `MaxConcurrentConversions` | `false` |  The maximum number of [ItemConversions](https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property) to process at the same time.<br/>Use `-1` for unlimited, `0` for none or any other positive value (e.g. `2` will only allow two to run at the same time). | `-1`
 `MaxOccupants` | `false` |  The maximum number of animals who can live in this building. | `20`
 `Metadata` <sup>[1](#backported)</sup> | `false` | A list of custom properties applied to the building on construction, which can optionally be overridden per-skin in the Skins field. | `N/A`
