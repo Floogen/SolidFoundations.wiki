@@ -37,6 +37,7 @@
   * [Chests][chests]
   * [Game State Queries][game_state_queries]
   * [Item Conversions][item_conversions]
+  * [Lights][lights]
   * [Skins][skins]
   * [Special Actions][special_actions]
   * [Random Function][random_function]
@@ -88,6 +89,7 @@
 [draw_layer]: https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property
 [skins]: https://github.com/Floogen/SolidFoundations/wiki/Skins-Properties
 [item_conversions]: https://github.com/Floogen/SolidFoundations/wiki/ItemConversions-Property
+[lights]: https://github.com/Floogen/SolidFoundations/wiki/Light-Property
 [special_actions]: https://github.com/Floogen/SolidFoundations/wiki/Special-Actions
 [game_state_queries]: https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries
 
