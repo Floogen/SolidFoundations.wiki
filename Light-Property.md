@@ -1,6 +1,6 @@
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`TextureID` | `true` | Determines which texture the light will use.<br/>[See here for a list of light textures](https://github.com/Floogen/SolidFoundations/wiki/Light-Properties/#light-textures). | `4`
+`TextureID` | `true` | Determines which texture the light will use.<br/>[See here for a list of light textures](https://github.com/Floogen/SolidFoundations/wiki/Light-Property#light-textures). | `4`
 `Tile` | `true` | Where the light appears relative to the building. | `0, 0`
 `TileOffsetInPixels` | `true` | Offsets the `Tile` value in pixels.<br/>For example, specifying `8, 4` would offset the light's position on `Tile` by 8 pixels to the right and 4 pixels down. | `0, 0`
 `Color` | `false` | The RGBA color to use for the light. | `[ 255, 255, 255, 255 ]`
