@@ -2,6 +2,8 @@ Random values can be generated or selected for certain properties.
 
 ### Supported Properties
 * [DrawLayers.Sequence.Duration](https://github.com/Floogen/SolidFoundations/wiki/DrawLayers-Property#sequences)
+* [Light.Radius](https://github.com/Floogen/SolidFoundations/wiki/Light-Property)
+* [Light.UpdateIntervalMilliseconds](https://github.com/Floogen/SolidFoundations/wiki/Light-Property)
 
 **Note:** Random values are recalculated after each successful call.
 
