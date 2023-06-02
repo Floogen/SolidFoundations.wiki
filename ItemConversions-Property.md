@@ -179,7 +179,7 @@ For example, this converts 1 [Iron Ore](https://stardewvalleywiki.com/Iron_Ore) 
       "DestinationChest": "Output",
       "ProducedItems": [
         {
-          "ItemID": "(O)ExampleAuthor.Objects.TestObject",
+          "ItemID": "(O)ExampleAuthor.Objects.TestObject", // This is a JSON Asset object
           "MinCount": 1,
           "MaxCount": 1,
           "Chance": 1.0,
