@@ -7,7 +7,7 @@ Property | Required | Description | Default
 `DrawPosition` <sup>[1](#backported)</sup> | `true` | The tile position at which to draw the layer's texture, relative to the building's top-left corner tile. | `0, 0`
 `AnimalDoorOffset` <sup>[1](#backported)</sup> | `false` | A pixel offset applied to the draw layer when the animal door is open.<br/>While the door is opening, the percentage open is applied to the offset (e.g. 50% open = 50% offset). | `0, 0`
 `Condition` <sup>[2](#extendedFeature)</sup> | `false` | A [game state query](https://github.com/Floogen/SolidFoundations/wiki/Game-State-Queries) which determines if the overlay will be played or skipped.  | `N/A`
-`DrawBehindBase` <sup>[2](#extendedFeature)</sup> | `false` | If true, this layer will be drawn behind the base building sprite. | `false`
+`DrawBehindBase` <sup>[2](#extendedFeature)</sup> | `false` | Obsolete, use `DrawInBackground` instead. | `false`
 `DrawInBackground` <sup>[1](#backported)</sup> | `false` | If true, this layer will be drawn in the background (similar to flooring). | `false`
 `FrameCount` <sup>[1](#backported)</sup> | `false` | If greater than 1, then the overlay will be animated automatically. | `1`
 `FrameDuration` <sup>[1](#backported)</sup> | `false` | The duration that each frame will be played at in milliseconds. | `90`
