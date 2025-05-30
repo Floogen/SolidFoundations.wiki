@@ -105,7 +105,7 @@ Example usage (converts 1 [Iron Ore](https://stardewvalleywiki.com/Iron_Ore) int
 ## ProducedItems
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`ItemID` <sup>[1](#backported)</sup> | `true` | An [object id](https://stardewcommunitywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items).<br/>This supports [Json Asset](https://www.nexusmods.com/stardewvalley/mods/1720) objects IDs.  | `N/A`
+`ItemID` <sup>[1](#backported)</sup> | `true` | An [object id](https://stardewvalleywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items).<br/>This supports [Json Asset](https://www.nexusmods.com/stardewvalley/mods/1720) objects IDs.  | `N/A`
 `MinCount` <sup>[1](#backported)</sup> | `true` | The minimum of the item to produce. | `0`
 `MaxCount` <sup>[1](#backported)</sup> | `true` | The maximum of the item to produce. | `0`
 `AddPrice` <sup>[1](#extendedFeature)</sup> | `false` | The flat number to increase (or decrease, if given a negative number) the price of the product. | `0`

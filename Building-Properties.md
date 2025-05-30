@@ -233,7 +233,7 @@ Exmaple usage:
 
 
 ### BuildMaterials
-A list of materials required to construct the building. Note that the given `ItemID` values must be an [object id](https://stardewcommunitywiki.com/Modding:Object_data) as [qualified ids](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items) are not supported for `BuildMaterials` until Stardew Valley v1.6.
+A list of materials required to construct the building. Note that the given `ItemID` values must be an [object id](https://stardewvalleywiki.com/Modding:Object_data) as [qualified ids](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items) are not supported for `BuildMaterials` until Stardew Valley v1.6.
 
 Each value under `BuildMaterials` has the following properties:
 Property | Required | Description | Default
@@ -537,7 +537,7 @@ A list of items to place (in the building's interior) when construction or upgra
 Each item under `IndoorItems` has the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`ItemID` | `true` | An [object id](https://stardewcommunitywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items). | `N/A`
+`ItemID` | `true` | An [object id](https://stardewvalleywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items). | `N/A`
 `Tile` | `true` | The tile position to which to move the item, starting from the top-left of the building. | `0, 0`
 `Indestructible` | `false` | If true, prevents the player from destroying, picking up or moving the item. Only applicable to BigCraftables. | `false`
 

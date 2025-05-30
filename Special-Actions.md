@@ -298,7 +298,7 @@ Can give or take items to the player who triggers the `SpecialAction`.
 `ModifyInventory` accepts the following properties:
 Property | Description | Default
 ------------ | ------------- | -------------
-`ItemId` | An [object id](https://stardewcommunitywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items). | `N/A`
+`ItemId` | An [object id](https://stardewvalleywiki.com/Modding:Object_data) or [qualified item id](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items). | `N/A`
 `MinCount` | The minimum of the item to produce. | `1`
 `MaxCount` | The maximum of the item to produce. | `1`
 `Quantity` | Determines the amount of the item to give or take.<br/>Overrides `MinCount` and `MaxCount` if given. | `0`

@@ -13,8 +13,8 @@ Solid Foundations content packs are compatible with other SF packs, meaning you 
 ### TL;DR Edition
 1. Create a parent folder with the content pack's name.
 
-    a. Optionally create a `i18n` folder under the parent folder to host the mod's [translations](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Translation).
-2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
+    a. Optionally create a `i18n` folder under the parent folder to host the mod's [translations](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Translation).
+2. Create and fill in `manifest.json` as a [content pack](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Manifest).
 3. Create a `Buildings` folder, add it under the content pack's main folder.
 
     a. Optionally create an `Interiors` folder besides the `Buildings` folder, to store any maps (TMX) files.
@@ -70,7 +70,7 @@ If this is your first time creating a content pack, it may be useful to read the
 # First Steps
 The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[SF] Example Pack`.
 
-After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/manifest.json) as a reference.
+After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/manifest.json) as a reference.
 
 For example:
 ```
